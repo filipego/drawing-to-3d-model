@@ -33,3 +33,13 @@ Copy into working notes and fill only applicable rows.
 | Delivery | Source and export versions, runtime capture, playback speeds, tests run, remaining uncertainty |
 
 Keep numerical tolerances tied to character scale, intended stretch and visible pixel error. Report unresolved differences plainly. Preserve earlier approvals and promote only reusable findings into shared guidance.
+
+## Did an export silently change the surface?
+
+For two uncompressed GLB 2.0 files with unique mesh names, embedded positions and triangle lists, run the optional local check from the skill directory with Python 3 and NumPy.
+
+```sh
+python3 scripts/check_surface.py before.glb after.glb
+```
+
+The JSON lists added, missing and changed meshes. Exit code 0 means the named triangle surfaces match exactly in mesh-local coordinates. A difference returns 1 with a report. Treat errors or absent reports as unverified. After an intentional edit, compare the changed list against the intended regions. A paint-only pass should leave the surface unchanged. Reordered triangles and duplicate vertices at UV seams are allowed. Tiny rounding changes and retriangulation can flag a difference. This check ignores winding, transforms, materials, normals, UVs, skinning and morph targets. Check those independently, then compare actual poses in the engine.

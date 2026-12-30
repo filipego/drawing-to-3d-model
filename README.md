@@ -12,7 +12,7 @@ A front render can match the drawing while the profile reveals a flat cheek, the
 
 ## What you need
 
-The skill supplies instructions, review checklists and a local image comparison script. Your assistant needs access to the reference images, a working folder and the software required for the task. The modeling instructions use Blender and the runtime checks cover Godot. The skill does not install those applications or generate a mesh on its own.
+The skill supplies instructions, review checklists and local image and mesh comparison scripts. Your assistant needs access to the reference images, a working folder and the software required for the task. The modeling instructions use Blender and the runtime checks cover Godot. The skill does not install those applications or generate a mesh on its own.
 
 For a first build, provide the approved full-resolution image. If available, include side and rear views, a scale chart, relevant movement footage, the target camera and the desired action. For a revision, include the editable model and identify what must stay unchanged. A single drawing leaves some depth and rear details open to interpretation. The assistant should record those choices and check them in rotation.
 
@@ -70,7 +70,7 @@ Attach your own files or give the assistant their paths. Use the invocation for 
 
 1. [Match proportions and build the volume](painted-character-3d/references/model.md). Establish the floor, scale, camera and pose. Measure both sides independently. Separate the visible edges of garments from the joints underneath.
 2. [Compare against the original](painted-character-3d/references/overlay.md) at blockout, during refinement and after export. Correct registration before reshaping the model. Inspect details at full resolution and game size.
-3. [Check the complete turn](painted-character-3d/references/turnaround.md). Inspect 24 angles at 15° intervals and watch the continuous rotation, including the loop seam. Examine both hands digit by digit and check hidden areas with props removed.
+3. [Check the complete turn](painted-character-3d/references/turnaround.md). Inspect the front, back, both sides, crown and underside. Compare the facial contour against each available profile drawing. Inspect 24 angles at 15° intervals and watch the continuous rotation, including the loop seam. Examine both hands digit by digit and check hidden areas with props removed.
 4. [Test the rig and acting](painted-character-3d/references/rig.md). Coordinate eyes, head, neck and shoulders. Check joint paths against visible skin, then test [walking, weight transfer and object contacts](painted-character-3d/references/action.md).
 5. [Fit hair, fur and accessories](painted-character-3d/references/hair.md). Establish the resting shape against the finished clothing before adding lag, lift and settling. Use the [movement studies](painted-character-3d/references/studies.md) to choose references.
 6. [Verify the export](painted-character-3d/references/review.md). Compare the source and runtime at the same times. Watch the encoded performance and inspect contacts frame by frame.
@@ -99,6 +99,17 @@ Use **same-size, aligned sRGB PNGs** with matching pose, camera, scale and floor
 To inspect a region, append `--crop 100 80 350 310` and choose another output folder. These example coordinates select the same rectangle in both images, measured from the top left with the right and bottom boundaries excluded. Use `--threshold` to change the alpha cutoff from 128. Keep it consistent across revisions.
 
 **A score cannot approve a model.** A silhouette can overlap perfectly while the eyes point in different directions. Inspect the actual images and motion. The helper only compares two images and cannot judge hidden geometry or certify likeness.
+
+## Check a GLB revision locally
+
+If a paint or UV edit accidentally changes the shape, the optional surface checker lists which meshes changed, disappeared or were added. Run it in the Python environment above.
+
+```sh
+python -m pip install numpy
+python painted-character-3d/scripts/check_surface.py before.glb after.glb
+```
+
+Use uncompressed GLB 2.0 files with embedded triangle geometry and unique mesh names. The checker compares exact mesh-local triangle coordinates while allowing vertex reordering and duplicated seam vertices. Review the JSON report against the parts you meant to change. A clean result still needs a visual review of materials, normals, transforms, rigging and motion. See the [export checks](painted-character-3d/references/review.md) for limitations.
 
 ## What a finished presentation contains
 
