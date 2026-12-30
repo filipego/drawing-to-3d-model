@@ -1,0 +1,4 @@
+interface:
+  display_name: "Painted Character 3D"
+  short_description: "Match a painting in 3D and verify organic animation"
+  default_prompt: "Use $painted-character-3d to compare my character against the approved art and check its movement in the target camera."

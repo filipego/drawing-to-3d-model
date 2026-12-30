@@ -1,0 +1,32 @@
+# Register once, compare repeatedly
+
+At blockout, near completion and after export, save the original, render, camera settings, pose and revision. Keep reference left, render right. For a painted action pose, make a dedicated pose and include the correct props. Keep a separate relaxed rig pose. Exclude scenery, guides, shadows and overlays from both masks. Preserve holes between fingers and curls. Check transparency against black and white. A painted checkerboard is opaque.
+
+## Match the camera
+
+- Use the same pixel canvas, pixel aspect, orientation and color transform. Record projection, lens and sensor or orthographic scale, camera transform, shift, crop, floor row and horizontal anchor. Fix pose, yaw, pitch and roll using centerline, sole plane, visible top surfaces and overlap order. Perspective changes near/far ratios. If the drawing compresses depth, try orthographic first.
+- Set uniform scale from the approved height with the same endpoints. For a square-pixel portrait camera using vertical fit, world height in frame equals subject height in world units times canvas height divided by subject height in pixels. Confirm with a render. Translate the planted sole and a stable horizontal landmark into register. Use a third landmark to detect error. Do not stretch axes, align each feature separately or auto-fit each new bounding box.
+- If all edges double in the same direction, check registration. Opposing drift above and below the anchor suggests scale. A near hand too large with the far hand too small suggests lens or pose. Once calibrated, freeze the camera. If the camera must change, re-render the baseline too.
+
+## Compare
+
+In an editor, stack the render over the original at half opacity. Blink the top layer, inspect Difference mode and toggle back to normal color. Or use Python 3 with Pillow installed in an isolated environment. From the skill folder, substitute your own paths and a fresh output directory.
+
+```sh
+python3 scripts/overlay.py original.png render.png checks/v1
+python3 scripts/overlay.py original.png render.png checks/v1-face --crop 100 80 350 310
+```
+
+Use same-size sRGB PNGs. Crop coordinates run from top left to exclusive bottom right and apply to both. The helper preserves registration. Inspect pair.png, overlay.png and difference.png on neutral gray. For usable alpha masks, silhouette.png shows missing shape in red and excess in cyan. Black includes both shared shape and empty space. metrics.json reports pixel counts, intersection divided by union and mean absolute RGB channel error on shared foreground in 8-bit values. Null means unavailable. Opaque inputs still give visual comparisons. Check masks manually for stray marks and use the same --threshold across revisions (default 128). Color error includes lighting and stroke changes.
+
+## Revise
+
+Trace residuals in order of impact. Compare head, negative spaces, shoulder slope and stance, then lids, mouth corners, wrist creases, finger gaps, hems, curl hooks and sole thickness. Record region, direction, size in pixels, suspected cause, change and retest. For example, a red strip above a cuff and cyan below may mean a low cuff. Check the wrist center before shortening the arm. A black silhouette with a doubled pupil calls for a face check.
+
+Keep a profile or rear three-quarter out of the fit. Review it after each large correction and again in motion. If used for tuning, reserve another angle. Without independent art, judge volume, construction and continuity there and call the hidden design inferred. Always compare revisions back to the approved original.
+
+## Required decision before presentation
+
+For every approved view, inspect the actual half-opacity overlay, toggle between layers and inspect the difference image. Generating files alone does not count. Check the whole figure and matching crops of the face, hair, hands, clothing, footwear and signature details. Recheck color, paint, line weight and expression with the overlay hidden. Confirm the model renders independently with reference planes disabled.
+
+Keep a private record for each view with the revision, original, render, overlay, difference image, regions inspected and unresolved discrepancies. Repeat after any change affecting appearance. If a comparison is missing or a visible discrepancy remains, withhold the model and all previews. No percentage authorizes presentation. Only show a verified visual match after the other requested delivery checks pass.

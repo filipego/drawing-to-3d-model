@@ -1,0 +1,40 @@
+# Mandatory 360° inspection
+
+Every exposed surface must hold up at the same viewing distance as the front. Apply this at blockout, after the front fit, after surfacing and on the final exported revision. Keep the extra inspections private. A beautiful front or eight good stills cannot clear the turn.
+
+## Establish depth before fine detail
+
+- Gather approved side and rear drawings when available. Otherwise use a real person in one pose photographed from multiple angles with comparable build, posture and clothing. Compare the same landmarks across neighboring angles. For example, follow the near cheek as it becomes the silhouette and the far eye disappears behind the nose. Use anatomy to infer volume while preserving the drawing's stylization and individual proportions. Record which surfaces were inferred. Never claim unseen sides match an unseen original.
+- Lock a common floor and vertical axis. In Blender compare front, both profiles, back and obliques in orthographic view, then repeat with the delivery projection. Inspect horizontal sections through brow, cheeks, skull, ribs, waist, pelvis and thighs. A front contour extruded straight backward gives a slab. Shape the cross sections around the actual masses and blend changes of depth along their length. Preserve intentional planes and hard edges.
+- Look from slightly above and below. Isolate the body beneath hair and removable clothing, then restore each layer. Temporarily move arms away from the sides to expose armpits, side seams and hands. Test the same areas in the final pose. Never use camera cropping, darkness or accessories to conceal a defect.
+
+## Inspect each region through rotation
+
+| Region | What must survive the turn |
+|---|---|
+| Head | Carry the forehead into temples, skull vault and rounded rear skull down to the nape. Seat eyes in sockets with lids wrapping the globe. Check brow depth, bridge, nose underside, cheek-to-jaw transition, muzzle or lip projection, chin and both ear attachments. Trace the far eyelid and lip corner into natural occlusion. Fix features that float, slide, stretch or disappear early. |
+| Neck, shoulders and back | Connect skull base through neck into collarbones and the sloping upper back. Shape shoulder caps around sockets. Let shoulder blades follow the rib cage under skin or clothing. Check the back of the ribs, waist, pelvis, seat and thigh transitions in both profiles and rear obliques. Preserve body-specific posture and soft tissue under fabric. |
+| Arms and hands | Inspect each hand separately, palm, back, thumb edge, little-finger edge and fingertips. Count the designed digits on each side. Trace every digit from base through bends to a finished tip. Check thumb opposition, webbing, knuckle arc, palm thickness, pads, side surfaces and wrist-to-cuff continuity. Spread, relax and grip, then remove the prop. Distinguish a digit hidden by another from missing, fused or collapsing geometry. Check gloves and mechanical digits against their design. |
+| Legs and feet | Follow seat into thigh, kneecap into shin, calf into ankle and heel into sole. Inspect inner legs, back of knees, outsole, tread, toe lift and foot contact. Check both boots under the hems. |
+| Costume and equipment | Follow every visible strap, fastening, hem, fold, cuff and material change around the sides to a plausible ending. Finish rear hardware, undersides and exposed interiors. Match front-side brush scale, line quality and material response. Preserve quiet areas in the design without leaving blank or smeared surfaces. |
+| Hair | Check crown, temples, behind both ears, nape and the underside of locks. From both rear obliques and profiles follow the inner hair over the dressed shoulders and back. Test a head turn, raised shoulder, nod and release using the [hair contact procedure](hair.md). Repair unsupported gaps, buried locks, flat sheets, sudden cuts and rigid sliding. Preserve intentional air at loose ends. |
+
+## Separate mesh faults from paint faults
+
+1. **Silhouette and form.** Orbit with a plain silhouette, then Solid shading with a single neutral color under Studio light or MatCap. Sweep the light across the form. Where highlights collapse or buckle, inspect the section, topology and normals. Fix depth before adding painted shadows. Compare with and without subdivision.
+2. **Missing surfaces.** Inspect Face Orientation and test with the target backface culling. In Edit Mode use Select All by Trait to locate non-manifold and loose geometry. Check boundaries, disconnected parts, flipped faces, duplicate shells and coincident surfaces individually. Preserve designed openings and intentional separate parts. Avoid blanket welding or filling. Inspect evaluated modifiers and skinning if the base mesh is intact.
+3. **Surface continuity.** Inspect a UV checker around the head, finger sides, seams and back. Compare unlit color, final shading and ink separately. Limit image projection to visible surfaces, repaint grazing and hidden regions from suitable angles, and extend color beyond UV island edges. Check mipmaps at game size. If a line jumps as a surface turns, check outline hulls, alpha sorting, depth conflicts and view-dependent switches.
+4. **Runtime parity.** If a part vanishes only after export, compare the identical pose and angle in Blender and the engine. Inspect exported selection, visibility, materials, culling, skin weights, bounds and distance-based detail changes. Fix the responsible layer and repeat the turn in the actual viewer.
+
+## Release decision
+
+- Review a continuous, evenly lit revolution of the same model. On the final eight-second, 60 fps export, watch the complete 480-frame sequence at normal speed and slowly, including frame 479 back to 0. Follow face, hands, back, hair and clothing in separate passes. Scrub each transition in both directions. No jump cuts or substitution of still images.
+- Supplement the eight presentation angles with a private sheet every 15 degrees, frames 0, 20, …, 460. Compare the two intervening views between each pair of 45-degree poses. Step through every frame around a pop, thinning surface or disappearing detail. Verify at full resolution and game size. A sheet or automated frame count alone cannot establish continuity.
+- Record revision, reference or inference, angle range, region, first bad frame, cause, correction and retest. Repeat the front overlay after depth changes and rerun the full turn after the final correction. Check acting separately because a rigid rotation does not test deformation.
+- **Withhold the entire presentation** if a surface looks unfinished, a part is missing, the transition breaks, the rear or either side has lower finish, or the required review could not be performed. Give text-only status until corrected and verified.
+
+## Reference shelf
+
+- [Live-model turntables](https://croquis.cafe/) and [multi-angle figure photography](https://artmodels360.com/) for observing overlap and changes of silhouette. Use available authorized references.
+- Proko on [head planes](https://www.proko.com/course-lesson/planes-and-forms-of-the-head), [torso construction](https://www.proko.com/course-lesson/how-to-draw-structure-in-the-body-robo-bean/) and [hand structure](https://www.proko.com/course-lesson/how-to-draw-expressive-hands).
+- Blender Manual on [viewport shading](https://docs.blender.org/manual/en/5.0/editors/3dview/display/shading.html), [selecting mesh defects](https://docs.blender.org/manual/en/5.0/modeling/meshes/selecting/all_by_trait.html) and [paint occlusion and seam bleed](https://docs.blender.org/manual/en/3.0/sculpt_paint/texture_paint/tool_settings/options.html). Control locations can vary by version.

@@ -1,0 +1,35 @@
+# Export and review
+
+Keep all captures private until the final [mandatory overlay check](overlay.md) and [complete presentation checklist](presentation.md) both pass. If likeness remains unresolved, report progress in text only.
+
+Require an independent [full-turn inspection](turnaround.md) in the delivery renderer. Log incomplete regions and transition faults even if the original-image comparison passed.
+
+## From Blender to Godot
+
+1. Save an editable source and a separate delivery copy. Record software versions, units, axes, rest pose, action names and ranges, effective fps, root owner and expected mesh/material variants. Pack or resolve textures. Remove reference planes and diagnostic geometry from the export selection.
+2. Evaluate constraints and drivers. Where runtime lacks equivalents, bake visual transforms to deform bones in the copy. Include required sockets, root tracks and shape keys. Ensure the baked copy plays with redundant drivers disabled. Check rotations across wraparound, corrective weights and first/last samples. Keep live and authored contributions explicit.
+3. Export a test glTF/GLB with skin, required animations, morphs and textures. Reimport into a clean viewer. In Godot inspect the skeleton hierarchy, bind pose, bone map, clip durations, root track, loop flags and animation blending. Rebuild custom ink and paint shaders where needed. Compare neutral, maximum bend, contact and release at identical seconds. Check missing tracks, axis flips, sRGB conversion, filtering, transparency and influence pruning before changing source art.
+4. Verify actual controller playback in the target scene. Check that procedural breathing, hair, joint helpers and root displacement each run once. For an orthographic viewport composite, lock the foot anchor, scale presentation for depth and sample down with area coverage. Inspect thin lines at the far end. Capture final posed meshes after modifiers.
+
+## Evidence to keep
+
+- Match the original camera for the final overlay. Compare the reserved view and turntable. Then hold the camera fixed while the character turns. Inspect both profiles, rear three-quarter and low angles that reveal palm or sole surfaces.
+- Watch the whole shot unguided at game size and normal speed. Can you identify the thought, supporting foot, effort and stop? Compare rhythm against footage. Replay the same captured frames slowly. Follow one chain at a time from eyes to shoulders, sleeve to fingers, belt to sole and root to curl tip.
+- Scrub before, at and after each contact, reversal, cut and control switch. Plot evaluated paths beside visible skin. Test suspected mesh pairs in common coordinates with triangle intersection checks. Narrow a sparse scan to every intervening frame around hits. Check containment, near misses, ink seams and apparent detachment visually. A sampled pass cannot certify unsampled frames.
+- Loop several cycles with no duplicated terminal sample. Compare pose and velocity across the seam. Interrupt mid-step, reverse, resume, stop on a slope and wait past the expected idle. Check the actual interactive path separately from recorded playback.
+- For video delivery decode the result. Check fps, duration, frame count, framing and unexpected freezes or jumps. Inspect flagged frames and watch the encoded result. Distinguish decoded counts, sampled visual checks and full-speed viewing.
+
+## Revision record
+
+Copy into working notes and fill only applicable rows.
+
+| Evidence | Record |
+|---|---|
+| Identity | Approved image/version, corrections, lineup, inferred views |
+| Fit | Camera, pose, floor, bilateral measurements, masks, crops, overlay and holdout |
+| Motion | Footage and time range, support events, rig map, action clock, travel owner |
+| Failure | First frame, view, measured drift or gap with units, visible symptom |
+| Repair | Changed control or surface, preserved behavior, before/after paths |
+| Delivery | Source and export versions, runtime capture, playback speeds, tests run, remaining uncertainty |
+
+Keep numerical tolerances tied to character scale, intended stretch and visible pixel error. Report unresolved differences plainly. Preserve earlier approvals and promote only reusable findings into shared guidance.

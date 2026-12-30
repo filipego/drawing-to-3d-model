@@ -1,0 +1,34 @@
+---
+name: painted-character-3d
+description: Build, refine, rig or animate a 3D character from generated concept art, a drawing or a painted reference. Require original-image overlays and withhold unfinished model previews. Use for Blender likeness overlays, stylized shading, organic hair, shoulder and gaze motion, gait, grasping, contact fixes and Godot playback review.
+---
+
+# Painted character in 3D
+
+## Mandatory before showing any model
+
+Keep every work in progress private. Before presenting a new or revised character, **superimpose the actual 3D render on the approved original at 50% opacity** using the [overlay procedure](references/overlay.md). Match camera, pose, scale and floor. Do this at blockout, during refinement and on the exact delivery revision after export. For an existing model, start with the current render. Inspect the composite and difference image yourself at full resolution and game size. Side-by-side viewing alone is insufficient.
+
+**Withhold all visuals and model links until the character looks identical in the supplied views.** This includes previews, comparisons, overlays, turntables, animations, opening a viewer for the user and sharing draft files. Even 100% silhouette overlap can hide different eyes, hands, colors or ink. If any visible likeness discrepancy remains, correct it and repeat the comparison privately. Check the result in rotation and motion for regressions.
+
+**The full 360° inspection is mandatory and independent of front likeness.** Follow [turnaround inspection](references/turnaround.md) from blockout through final export. Give both profiles, the back and every angle between them the same depth, detail and finish as the front. Inspect both hands digit by digit, hair against the dressed shoulders and back, and the entire continuous rotation including the loop seam. Withhold the complete presentation if any angle fails or remains unchecked.
+
+If evidence is missing, the overlay is unverified or a mismatch remains, keep working where possible. Give text-only progress or explain the specific blocker. Never present a provisional model as a way to request approval. Record the exact revision, reference views, checks and outcome privately before showing the result.
+
+## Mandatory presentation format
+
+Every finished character presentation, including revisions, must follow the [seven-part presentation checklist](references/presentation.md). Prepare six PNGs and two MP4s privately. Show them together in order only after all checks pass. Include the original-left comparison and separate 50% overlay, eight relaxed views, expression and hand close-ups, three full-body poses, a scale lineup, one 360-degree turn and a signature performance. Each video runs 8 seconds at 60 fps. Use the character's own name, props, actions and project scale references.
+
+## Workflow
+
+Start at the stage the user needs. For a review, diagnose before editing. For a full build, follow the sequence below. Keep approved files intact and give each experiment a new revision. Follow local art direction, delivery requirements and the latest approved corrections. Store measurements and tuning in that character's notes. Never transfer one cast member's dimensions or timings by default.
+
+1. **Establish the evidence.** Read [modeling and paint](references/model.md). Identify the approved original for identity, lineup for relative size, footage for mechanics, approved take for timing and deployment camera for readability. Record conflicts, unseen areas and inferred choices. Use existing rigs or a simple proxy to test movement when helpful. Keep proxy shapes out of the design.
+2. **Match the image early.** Before detailing limbs, measure both sides, build the major volumes and reproduce the painted pose. Run the [overlay procedure](references/overlay.md) at blockout. Correct camera and stance before anatomy. Reserve a second view or action for independent review.
+3. **Build and refine.** Finish depth, deformation topology, hands, clothing, UV paint and ink. Repeat the overlay when close, region by region. Check every important change in rotation. A high silhouette score cannot certify likeness.
+4. **Prove the rig.** Use [rig and acting](references/rig.md) to test both sides, a look and nod, reach and recovery. Then use [travel and interaction](references/action.md) for a start, turn, stop and weighted pickup, or the relevant requested shot. Block with loose parts quiet. Work in seconds, on a fixed camera.
+5. **Restore secondary motion.** Read [hair, fur and attachments](references/hair.md). Establish support at rest, then add follow-through group by group. Compare against the same body take.
+6. **Verify delivery.** Follow [export and review](references/review.md). Repeat the locked overlay on the final render and inspect the reserved view. Watch the performance in context. Report what you viewed, what was measured, what still differs and what could not be tested. If the engine or reference is missing, complete the available checks and keep the result private until verification is possible.
+7. **Present the complete set.** Verify the [filenames, shots and playback](references/presentation.md) against the final revision. Withhold partial or unverified sets and report progress in text only.
+
+For a correction, reproduce the first bad frame, identify which layer introduced it, change one cause and rerun its test and neighboring poses. Preserve the user's preferred parts of the performance. Use the [study index](references/studies.md) when choosing movement references. All paths here are relative to this skill.
