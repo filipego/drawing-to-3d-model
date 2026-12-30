@@ -1,0 +1,117 @@
+# Drawing to 3D Model
+
+**Painted Character 3D** is a skill for Codex, Claude Code, and other assistants that can read a skill folder. It guides an assistant through turning a drawing or generated character image into a fully modeled, rigged character, then checking the result from every angle and in motion.
+
+A front render can match the drawing while the profile reveals a flat cheek, the back has stretched paint, or a hand is missing a finger. The workflow checks three things separately.
+
+- **Likeness** — Superimpose the render on the original at 50% opacity. Inspect the outline, face, hands, colors and brushwork.
+- **Volume** — Inspect both sides, the back and the transitions between them. Check geometry without paint, then watch the finished model rotate.
+- **Movement** — Follow weight, gaze, hair, feet and hands through an action. Check the exported character in the intended viewer.
+
+[Read the skill](painted-character-3d/SKILL.md) · [Review the 360° checklist](painted-character-3d/references/turnaround.md) · [See the delivery format](painted-character-3d/references/presentation.md)
+
+## What you need
+
+The skill supplies instructions, review checklists and a local image comparison script. Your assistant needs access to the reference images, a working folder and the software required for the task. The modeling instructions use Blender and the runtime checks cover Godot. The skill does not install those applications or generate a mesh on its own.
+
+For a first build, provide the approved full-resolution image. If available, include side and rear views, a scale chart, relevant movement footage, the target camera and the desired action. For a revision, include the editable model and identify what must stay unchanged. A single drawing leaves some depth and rear details open to interpretation. The assistant should record those choices and check them in rotation.
+
+## Install
+
+Download [the repository ZIP](https://github.com/filipego/drawing-to-3d-model/archive/refs/heads/main.zip) and extract it, or clone the repository.
+
+```sh
+git clone https://github.com/filipego/drawing-to-3d-model.git
+cd drawing-to-3d-model
+```
+
+Copy the **entire** `painted-character-3d` folder into your personal skills directory. Keep the references, agent metadata and script beside `SKILL.md` in their original layout. The README stays outside the installed folder.
+
+| Assistant | Installed entry point | Invoke in chat |
+| --- | --- | --- |
+| Codex | `~/.agents/skills/painted-character-3d/SKILL.md` | `$painted-character-3d` |
+| Claude Code | `~/.claude/skills/painted-character-3d/SKILL.md` | `/painted-character-3d` |
+
+On macOS or Linux, run the block for your assistant from the repository root. These commands skip an existing installation.
+
+**Codex**
+
+```sh
+mkdir -p "$HOME/.agents/skills"
+test -e "$HOME/.agents/skills/painted-character-3d" || cp -R painted-character-3d "$HOME/.agents/skills/"
+```
+
+**Claude Code**
+
+```sh
+mkdir -p "$HOME/.claude/skills"
+test -e "$HOME/.claude/skills/painted-character-3d" || cp -R painted-character-3d "$HOME/.claude/skills/"
+```
+
+If both directories point to the same location, install once. Start a fresh session and check the skill list. To update, pull the latest repository changes, back up any local edits and replace the installed folder. For another assistant, import the skill folder or ask it to read `SKILL.md` and its linked references.
+
+## Try it
+
+Attach your own files or give the assistant their paths. Use the invocation for your assistant followed by a request like one of these.
+
+**Build from a drawing**
+
+> Use the attached painting as the identity reference. Build a character in Blender for Godot. Keep the asymmetrical jacket and the hairstyle. For the performance, have the character pick up a mug, take a sip and set it down. Keep drafts private until the full presentation passes review.
+
+**Repair a model**
+
+> The front looks right, but the cheek flattens in profile and the hair floats above the shoulders. Preserve the face and timing. Inspect the entire rotation, repair the forms, then repeat the original overlay and the turn.
+
+**Review without editing**
+
+> Review my model and exported turntable. Give me a text report with the first bad frame, affected angle, likely cause and suggested fix for each problem. Leave the files unchanged.
+
+## How the workflow works
+
+1. [Match proportions and build the volume](painted-character-3d/references/model.md). Establish the floor, scale, camera and pose. Measure both sides independently. Separate the visible edges of garments from the joints underneath.
+2. [Compare against the original](painted-character-3d/references/overlay.md) at blockout, during refinement and after export. Correct registration before reshaping the model. Inspect details at full resolution and game size.
+3. [Check the complete turn](painted-character-3d/references/turnaround.md). Inspect 24 angles at 15° intervals and watch the continuous rotation, including the loop seam. Examine both hands digit by digit and check hidden areas with props removed.
+4. [Test the rig and acting](painted-character-3d/references/rig.md). Coordinate eyes, head, neck and shoulders. Check joint paths against visible skin, then test [walking, weight transfer and object contacts](painted-character-3d/references/action.md).
+5. [Fit hair, fur and accessories](painted-character-3d/references/hair.md). Establish the resting shape against the finished clothing before adding lag, lift and settling. Use the [movement studies](painted-character-3d/references/studies.md) to choose references.
+6. [Verify the export](painted-character-3d/references/review.md). Compare the source and runtime at the same times. Watch the encoded performance and inspect contacts frame by frame.
+
+## Run the overlay helper yourself
+
+The written workflow can use an image editor. For reproducible comparisons, the included script uses Python 3 and Pillow. Run these commands from the repository root on macOS or Linux. Substitute your own image paths.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install Pillow
+python painted-character-3d/scripts/overlay.py original.png render.png checks/v1
+```
+
+Use **same-size, aligned sRGB PNGs** with matching pose, camera, scale and floor. The script preserves the alignment you give it. It refuses unequal canvas sizes and requires a new output directory for each run. Use genuine transparent backgrounds for silhouette measurements.
+
+| Output | How to read it |
+| --- | --- |
+| `pair.png` | Original on the left and render on the right. |
+| `overlay.png` | A 50/50 blend. Doubled edges reveal misalignment or shape differences. |
+| `difference.png` | Absolute color differences on neutral gray. Matching pixels are black. |
+| `silhouette.png` | With usable alpha masks, red marks missing shape and cyan marks excess. |
+| `metrics.json` | Mask overlap, pixel counts and mean RGB error on shared foreground when available. |
+
+To inspect a region, append `--crop 100 80 350 310` and choose another output folder. These example coordinates select the same rectangle in both images, measured from the top left with the right and bottom boundaries excluded. Use `--threshold` to change the alpha cutoff from 128. Keep it consistent across revisions.
+
+**A score cannot approve a model.** A silhouette can overlap perfectly while the eyes point in different directions. Inspect the actual images and motion. The helper only compares two images and cannot judge hidden geometry or certify likeness.
+
+## What a finished presentation contains
+
+Each complete delivery uses the character's name in place of `name`. The assistant keeps unfinished visuals private and gives text-only progress if the likeness, rotation or delivery checks remain unresolved.
+
+| Group | Files | Content |
+| --- | --- | --- |
+| 1 | `name-1.png` and `name-overlay.png` | Matched side-by-side comparison and separate 50% overlay |
+| 2 | `name-2.png` | Eight relaxed full-body views with empty hands |
+| 3 | `name-3.png` | Expressions and close-ups of both hands in action |
+| 4 | `name-4.png` | Signature action, relaxed carry and seated or supported rest |
+| 5 | `name-5.png` | Lineup using approved scale references |
+| 6 | `name-turn.mp4` | One full 360° revolution |
+| 7 | `name-moves.mp4` | A character-specific performance at normal speed |
+
+Each video is **8 seconds at 60 fps**, with 480 rendered frames. The additional 24-angle inspection sheet is for internal review. The [presentation checklist](painted-character-3d/references/presentation.md) explains how to adapt the poses and props to different characters.
