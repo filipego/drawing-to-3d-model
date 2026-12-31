@@ -69,6 +69,8 @@ Attach your own files or give the assistant their paths. Use the invocation for 
 
 ## How the workflow works
 
+The skill requires a [fresh review at every step](painted-character-3d/references/turnaround.md#checks-at-every-step), including retries and resumed work. The agent rereads the relevant guides before each change and checks the result afterward. Starting at blockout, it records both profiles, the back and how hair rests on the body. Even a perfect front overlay cannot clear a flat profile, unfinished back or floating hair. Failed or missing checks keep the step open until corrected and verified.
+
 1. [Match proportions and build the volume](painted-character-3d/references/model.md). Establish the floor, scale, camera and pose. Measure both sides independently. Separate the visible edges of garments from the joints underneath.
 2. [Compare against the original](painted-character-3d/references/overlay.md) at blockout, during refinement and after export. Correct registration before reshaping the model. Inspect details at full resolution and game size.
 3. [Check the complete turn](painted-character-3d/references/turnaround.md). Inspect the front, back, both sides, crown and underside. Compare the facial contour against each available profile drawing. Inspect 24 angles at 15° intervals and watch the continuous rotation, including the loop seam. Examine both hands digit by digit and check hidden areas with props removed.

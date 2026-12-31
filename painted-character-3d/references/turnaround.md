@@ -2,6 +2,28 @@
 
 Every exposed surface must hold up at the same viewing distance as the front. Apply this at blockout, after the front fit, after surfacing and on the final exported revision. Keep the extra inspections private. A beautiful front or eight good stills cannot clear the turn.
 
+## Checks at every step
+
+Use the matching row before starting and again before advancing. Split combined steps into separate checks. Apply the same process to revisions within the requested scope.
+
+| Workflow step | Evidence needed to advance |
+|---|---|
+| 1. Source review | Inventory supplied views and mark inferred surfaces. Identify profile landmarks, rear volumes, hair supports and a holdout angle. For an existing character capture its baseline first. For a new build record the camera plan until geometry exists. |
+| 2. Blockout | Inspect neutral clay with projected art, ink and textures disabled. Establish the face, rear skull, rib cage, pelvis and main hair masses in depth. Turn the model before adding detail. A flat face, slab back or unsupported hair mass fails here. |
+| 3. Sculpt, costume, hair and paint | Check each pass separately. Trace brow, eye socket, bridge, nose tip, lips, chin, jaw and ear into the nape on each side. Inspect the back beneath the hair, then restore it. Follow shoulder blades, garment seams and folds around the torso. Compare clay and finished shading so painted depth cannot conceal flat geometry. |
+| 4. Rig and acting | Inspect neutral, extremes and recovery from both sides and behind. Watch the jaw, neck, shoulders and back through turns and reaches. Check for collapsing volume or newly exposed holes. |
+| 5. Hair and secondary motion | Follow each supported lock from root to tip over the dressed shoulders and down the back. Check gravity, clearance and contact during a nod, head turn, shoulder lift and release. Require believable settling without hovering, clipping or sliding as one rigid shell. |
+| 6. Export | Repeat the checks on the actual runtime asset. Inspect all 24 angles, the continuous turn, holdout and moving contacts at close range and game size. Verify the overlay separately. |
+| 7. Presentation | Watch the encoded files and verify that every image and clip comes from the cleared revision. Any stale result or failed angle reopens the affected step. |
+
+From blockout onward, after every visible change render a fixed-scale sheet with front, both true profiles, back and all four three-quarter views. Inspect the intervening angles in rotation, especially where features disappear or locks meet clothing. Add close-ups of affected areas. Keep the full turn checks below. Judge the forms due at this stage, reserving finish checks for surfaced geometry. Use the actual design for bald, mechanical or intentionally planar forms.
+
+Keep a private record for each step and retry. Include concrete observations and frame or image locations. A checked box or a successful render command alone proves nothing.
+
+`revision | step | guides reread | evidence paths and frames | left profile | right profile | back | hair support and motion | defect and fix | pass or open`
+
+Mark a genuinely absent feature with the design reason. Missing views of an existing feature stay open. On resuming, compare the record to the current asset and repeat any unverified checks.
+
 ## Establish depth before fine detail
 
 - Gather approved side and rear drawings when available. Otherwise use a real person in one pose photographed from multiple angles with comparable build, posture and clothing. Compare the same landmarks across neighboring angles. For example, follow the near cheek as it becomes the silhouette and the far eye disappears behind the nose. Use anatomy to infer volume while preserving the drawing's stylization and individual proportions. Record which surfaces were inferred. Never claim unseen sides match an unseen original.

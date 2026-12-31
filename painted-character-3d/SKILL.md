@@ -5,6 +5,12 @@ description: Build, refine, rig or animate a 3D character from generated concept
 
 # Painted character in 3D
 
+## Mandatory at every step
+
+**Before each workflow step, subtask and correction**, reopen this SKILL.md, [the stage checks](references/turnaround.md#checks-at-every-step) and the linked guides for that work. Do this again after a resume, context reset or handoff. Identify the current revision, the last verified step and what must be visible to pass this one. A prior read or summary cannot clear a step.
+
+**After each step**, reread its criteria and inspect the actual evidence from this revision. Record separate findings for left profile, right profile, back and hair contact. A front overlay, even at 100%, cannot clear any of these. Stop advancement on missing evidence or a failed check. Repair the cause, render again and repeat until the step passes. Recheck any earlier or downstream result affected by the edit. If blocked, keep the step open and report the specific gap in text.
+
 ## Mandatory before showing any model
 
 **Keep revising until the likeness passes.** For character builds and likeness revisions, set a completion goal before modeling. Require at least **99.5% silhouette intersection over union (IoU) on every matched reference view**, plus verified visual likeness, the full turn and required motion checks. When the host supports a persistent task goal, use it within the authorized scope. Otherwise maintain a project-local progress record and resume it on continuation. Follow [the refinement loop](references/overlay.md#refinement-loop) after every failure. A low score, stalled approach, elapsed effort or iteration count never completes the task. Keep working while a useful authorized correction remains. Respect user stops and genuine blockers. Never claim a percentage for overall likeness.
