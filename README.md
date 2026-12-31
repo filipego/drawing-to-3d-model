@@ -82,6 +82,10 @@ A character can match the painting and still look stiff when the prop comes out 
 
 Thumbs and fingers must keep their natural size. The workflow measures each digit against the palm and checks how much remains visible in profile after posing and export. A thumb can look cut short even when its bones are unchanged. The assistant checks the pose and skin deformation before accepting the result.
 
+The [fingernail guide](painted-character-3d/references/nails.md) covers adult and child proportions, natural trims, manicures, Blender modeling and YouTube demonstrations. Each nail must fit its own fingertip and stay attached through a turn and a grip.
+
+For a finished character, try “Use the painted-character-3d nail guide on this character. Refine only exposed fingernails. Preserve the hands, animation and approved design. Compare matching close-ups and check the full turn and prop contacts after export.”
+
 ## Run the overlay helper yourself
 
 The written workflow can use an image editor. For reproducible comparisons, the included script uses Python 3 and Pillow. Run these commands from the repository root on macOS or Linux. Substitute your own image paths.

@@ -1,6 +1,6 @@
 ---
 name: painted-character-3d
-description: Build, refine, rig or animate a 3D character from generated concept art, a drawing or a painted reference. Require original-image overlays and withhold unfinished model previews. Use for Blender likeness overlays, stylized shading, organic hair, shoulder and gaze motion, gait, grasping, contact fixes and Godot playback review.
+description: Build, refine, rig or animate a 3D character from generated concept art, a drawing or a painted reference. Require original-image overlays and withhold unfinished model previews. Use for Blender likeness overlays, stylized shading, organic hair, shoulder and gaze motion, gait, fingernail modeling, hand proportions, grasping, contact fixes and Godot playback review.
 ---
 
 # Painted character in 3D
@@ -8,6 +8,8 @@ description: Build, refine, rig or animate a 3D character from generated concept
 ## Mandatory before showing any model
 
 **Inspect the source before any modeling, including the first blockout or revision.** Use the [ear and neck checks](references/model.md#ear-and-neck-checks). If ear placement or neck proportions look questionable after accounting for pose, ask the user whether to match the image exactly or correct the specific feature. Wait for their choice before building or editing the model. Only ask about flagged features and respect any decision already given. If neither is flagged, proceed without asking. Record the choice and verify it at blockout and after export.
+
+**Check every exposed fingernail.** Follow the [nail guide](references/nails.md) from blockout through export. Fit each plate to its own fingertip. Check profiles, surface attachment and nail contact during motion before delivery.
 
 **Preserve thumb and finger size.** Never shorten, shrink or bury a thumb or finger to solve a pose, silhouette or collision. Establish human proportions for each digit on both hands. Verify physical length, thickness and visible reach in both profiles and through the turn after posing, skinning and export. A correct bone length alone cannot pass this check.
 

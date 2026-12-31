@@ -2,6 +2,8 @@
 
 Use this checklist for every character from the first build and on revisions. Apply the human mechanics below to humanlike hands. For gloves, mechanical grippers, paws or a different digit count, preserve the approved design and use the corresponding joints, limits and contact surfaces. Check every hand independently.
 
+Apply the [fingernail workflow](nails.md) before fingertip detailing and repeat its checks after rigging. Include separate nail meshes in motion and contact tests.
+
 ## Before implementation
 
 Study real standing people from the front and side in relaxed poses and consult Blender hand-rigging references before modeling or changing the rig. Record the sources, viewing angles and observations. Use footage of the actual action for timing. Compare palm orientation, thumb direction, wrist line and finger curvature separately. If research is unavailable, record the missing evidence and keep the check open.
