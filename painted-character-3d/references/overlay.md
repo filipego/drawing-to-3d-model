@@ -23,7 +23,7 @@ Use same-size sRGB PNGs. Crop coordinates run from top left to exclusive bottom 
 
 Trace residuals in order of impact. Compare head, negative spaces, shoulder slope and stance, then lids, mouth corners, wrist creases, finger gaps, hems, curl hooks and sole thickness. Record region, direction, size in pixels, suspected cause, change and retest. For example, a red strip above a cuff and cyan below may mean a low cuff. Check the wrist center before shortening the arm. A black silhouette with a doubled pupil calls for a face check.
 
-Keep a profile or rear three-quarter out of the fit. Review it after each large correction and again in motion. If used for tuning, reserve another angle. Without independent art, judge volume, construction and continuity there and call the hidden design inferred. Always compare revisions back to the approved original.
+When side and back pictures exist, fit all of them and use the in-between angles of the turn as the independent check. Otherwise keep a profile or rear three-quarter out of the fit. Review it after each large correction and again in motion. If used for tuning, reserve another angle. Without independent art, judge volume, construction and continuity there and call the hidden design inferred. Always compare revisions back to the approved original.
 
 ## Account for anatomy corrections
 
@@ -41,6 +41,10 @@ A verified, user-approved correction counts as intentional. Preserve it through 
 
 ## Required decision before presentation
 
-For every approved view, inspect the actual half-opacity overlay, toggle between layers and inspect the difference image. Generating files alone does not count. Check the whole figure and matching crops of the face, hair, hands, clothing, footwear and signature details. Recheck color, paint, line weight and expression with the overlay hidden. Confirm the model renders independently with reference planes disabled.
+For every approved view and every checked [side or back picture](side-views.md), inspect the actual half-opacity overlay, toggle between layers and inspect the difference image. Generating files alone does not count. Check the whole figure and matching crops of the face, hair, hands, clothing, footwear and signature details. Recheck color, paint, line weight and expression with the overlay hidden. Confirm the model renders independently with reference planes disabled.
 
 Keep a private record for each view with the revision, original, render, overlay, difference image, regions inspected and unresolved discrepancies. Repeat after any change affecting appearance. If a comparison is missing or an unintended visible discrepancy remains, withhold the model and all previews. No percentage authorizes presentation. Only show a verified visual match after the other requested delivery checks pass.
+
+## Locate a silhouette error by height
+
+On the already registered masks, sample horizontal bands at the same image rows through important landmarks. Compare left edge, right edge, occupied width and gaps separately. Matching widths with both edges shifted in the same direction suggests a position error. Opposing shifts suggest a width error. Split disconnected regions such as an arm beside the torso before drawing conclusions. Verify the suspect area in profile and on a held-out view. Never crop, resize or recenter the two masks independently to improve the acceptance score.

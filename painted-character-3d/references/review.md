@@ -53,3 +53,9 @@ The JSON lists added, missing and changed meshes. Exit code 0 means the named tr
 - For continuous skin, compare neighboring samples on the same plane on both sides of the join. Match highlights and shadows separately. Blend locally across a narrow region that follows the joint. Preserve the skin tone, painted form, brushwork and nail contrast. Avoid flat color bands, visible seams and shading that slides during rotation.
 - Compare the outer contour with neighboring forms. If a thick arm meets faint fingers, test a softer forearm, a stronger hand and a gradual taper. Pick the treatment that connects the silhouette while preserving finger gaps and delicate nail edges. Keep values character-specific.
 - Repeat the matched comparison in the target viewer during the full turn, wrist twist, walk and contact poses. Check for flicker, double outlines or a visible jump. Record whether the fix lives in the asset or the viewer. Retest any other required export path independently.
+
+## Compare the export against an inventory
+
+Record expected dimensions, rig hierarchy, deform groups, material and image assignments, sockets, morphs, triangle budget and required clips before export. Inspect a fresh import in an empty scene. Compare counts and names with allowance for documented splits, merges and external runtime clips. Calculate clip time with the effective frame rate and verify events at matched seconds. Report unexpected differences even if the importer succeeds.
+
+For skinned meshes, count zero-weight vertices, weights outside the project's normalization tolerance, orphaned groups and vertices exceeding the target influence limit. Count only groups bound to deforming bones. Separate rigid attachments and intentional masks. Inspect suspect vertices before changing weights. Repeat after export since importers can prune or normalize them. Even perfect sums require visual tests at maximum flexion, twist and reach.
