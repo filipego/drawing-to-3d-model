@@ -5,6 +5,21 @@ description: Build, refine, rig or animate a 3D character from generated concept
 
 # Painted character in 3D
 
+## The goal: one real 3D person
+
+**Build one character who looks like a real person standing there while you walk around them.** Same person, same height, same hair and same clothes from every angle, turning smoothly with no jumps.
+
+**The character has to look like the pictures all the way around. That's different from matching each picture.** The pictures show the look: this nose, this hair, these clothes, this way of painting. Give the whole model that look, also at every angle that has no picture. Don't treat the pictures as separate images to hit one after another.
+
+When there are pictures of the sides and back, **don't try to match all of them exactly.** They never agree with each other perfectly, so a model that copies every one jumps from picture to picture. Take from each picture what it shows best, and join it into one body:
+
+- **The front** gives the face, the front of the clothes and the overall size. Match it exactly.
+- **The two 90 degree sides** give the profile, the depth of the body and the sides of the hair and clothes.
+- **The back** gives the back of the hair, head, clothes and body.
+- **The angles in between** are only for looking. They should follow by themselves when the front, sides and back are right.
+
+Where two pictures meet, make them run on as one thing. A wave of hair, a fold or a stripe that starts in the back continues into the side with the same size, direction, color and light, so nobody can see where one picture ends. The result should look almost identical to the pictures, and always like one solid person. If you can only have one of the two, choose the solid person.
+
 ## Don't stop until it's done
 
 **A failed check means keep working. It's never a reason to end your turn.** Set the finished character as your goal at the start, with the host's goal feature if it has one. After each round go straight on to the next: compare, fix the biggest difference, render, compare again. Don't stop to report progress, show a partial result, list what's left or ask whether to continue. If the host shows progress notes while you work, keep them to one line and carry on in the same turn.
@@ -50,7 +65,7 @@ Both ways end each side with the proportion double check in that guide. Don't as
 
 Use [height bands](references/overlay.md#locate-a-silhouette-error-by-height) to diagnose contour errors. Check [painted depth](references/model.md#local-depth-without-changing-the-painting) before adding shading and [compare the export inventory](references/review.md#compare-the-export-against-an-inventory) after reimport.
 
-**Keep revising until the likeness passes.** For character builds and likeness revisions, set a completion goal before modeling. Require at least **99.5% silhouette intersection over union (IoU) on the front and every other exact target**. Side and back pictures are guides and need 95%. Also require verified visual likeness, a smooth full turn and required motion checks. When the host supports a persistent task goal, use it within the authorized scope. Otherwise maintain a project-local progress record and resume it on continuation. Follow [the refinement loop](references/overlay.md#refinement-loop) after every failure. A low score, stalled approach, elapsed effort or iteration count never completes the task. Keep working while a useful authorized correction remains. Respect user stops and genuine blockers. Never claim a percentage for overall likeness.
+**Keep revising until the likeness passes.** For character builds and likeness revisions, set a completion goal before modeling. Require at least **99.5% silhouette intersection over union (IoU) on the front and every other exact target**. Side and back pictures are guides with [lower numbers](references/side-views.md#the-check-on-all-eight-views). Also require verified visual likeness, a smooth full turn and required motion checks. When the host supports a persistent task goal, use it within the authorized scope. Otherwise maintain a project-local progress record and resume it on continuation. Follow [the refinement loop](references/overlay.md#refinement-loop) after every failure. A low score, stalled approach, elapsed effort or iteration count never completes the task. Keep working while a useful authorized correction remains. Respect user stops and genuine blockers. Never claim a percentage for overall likeness.
 
 **Inspect the source before any modeling, including the first blockout or revision.** Use the [ear and neck checks](references/model.md#ear-and-neck-checks). If ear placement or neck proportions look questionable after accounting for pose, ask the user whether to match the image exactly or correct the specific feature. Wait for their choice before building or editing the model. Only ask about flagged features and respect any decision already given. If neither is flagged, proceed without asking. Record the choice and verify it at blockout and after export.
 

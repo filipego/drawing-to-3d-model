@@ -117,13 +117,13 @@ Use **same-size, aligned sRGB PNGs** with matching pose, camera, scale and floor
 
 To inspect a region, append `--crop 100 80 350 310` and choose another output folder. These example coordinates select the same rectangle in both images, measured from the top left with the right and bottom boundaries excluded. Use `--threshold` to change the alpha cutoff from 128. Keep it consistent across revisions.
 
-For a character build or likeness revision, the [refinement loop](painted-character-3d/references/overlay.md#refinement-loop) requires at least **99.5% silhouette overlap (IoU) from the front**. Side and back pictures are guides and need 95%. The assistant keeps correcting and rendering, changes approach if progress stalls and tracks the best version with a persistent goal where available or local notes otherwise. A blocked or unmeasurable view stays incomplete. Face, paint, hand detail and movement still need visual review.
+For a character build or likeness revision, the [refinement loop](painted-character-3d/references/overlay.md#refinement-loop) requires at least **99.5% silhouette overlap (IoU) from the front**. Side and back pictures are guides. The 90 degree sides and the back need 95%, the angles in between 90%. The assistant keeps correcting and rendering, changes approach if progress stalls and tracks the best version with a persistent goal where available or local notes otherwise. A blocked or unmeasurable view stays incomplete. Face, paint, hand detail and movement still need visual review.
 
 **A score cannot approve a model.** A silhouette can overlap perfectly while the eyes point in different directions. Inspect the actual images and motion. The helper only compares two images and cannot judge hidden geometry or certify likeness.
 
 ## Use side and back pictures as a guide
 
-Pictures of the sides and back help a lot, but they never agree with each other perfectly. A model that tries to copy every one of them ends up changing its shape or paint as it turns, so it jumps from picture to picture and tears when it moves. The skill builds [one solid model](painted-character-3d/references/side-views.md) with one shape and one paint, and uses the pictures to get the profile, hair, clothes and back right. The front stays the exact target.
+The character has to look like the pictures all the way around. That's different from matching each picture. Pictures of the sides and back help a lot, but they never agree with each other perfectly. A model that tries to copy every one of them ends up changing its shape or paint as it turns, so it jumps from picture to picture and tears when it moves. The skill builds [one solid model](painted-character-3d/references/side-views.md) with one shape and one paint, and takes from each picture what it shows best. The front stays the exact target. The two sides and the back guide the profile, hair, clothes and body. The angles in between are only for looking. The result should look like [one real 3D person](painted-character-3d/SKILL.md#the-goal-one-real-3d-person).
 
 Two scripts help check this. They need Pillow and NumPy, and the first one needs ffmpeg to read a video.
 

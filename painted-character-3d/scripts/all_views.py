@@ -9,7 +9,7 @@ new renders of the current model in the same pose. OUT must be a new folder.
 Clean floor lines and shadows out of the pictures first, they count as outline.
 Each pair gets the same treatment: crop to the figure, one uniform scale, one shift. Nothing is warped.
 Writes sides.png (pictures above, 3D below, overlap on each) and sides.json. Exits with an error until
-every view passes: 99.5% for the front, 95% for the rest. Never change shape or paint by viewing angle to pass.
+every view passes: 99.5% for the front, 95% for the sides and back, 90% in between. Never change shape or paint by viewing angle to pass.
 An outline that passes can still hide a wrong face, hair or paint, so look as well. Run smooth_turn.py too.
 Needs Pillow and NumPy.
 """
@@ -23,7 +23,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 ANGLES = ["000", "045", "090", "135", "180", "225", "270", "315"]
-FRONT, GUIDE = 99.5, 95.0
+NEEDED = {"000": 99.5, "090": 95.0, "180": 95.0, "270": 95.0}  # the angles in between: 90
 TALL = 900
 
 
@@ -89,7 +89,7 @@ def main():
         pic, ren = figure(a.pictures / f"{n}.png"), figure(a.renders / f"{n}.png")
         share, fitted, x, y = best(pic, ren)
         copy = n != "000" and same_art(pic, fitted, x, y)
-        ok = bool(share >= (FRONT if n == "000" else GUIDE) and not copy)
+        ok = bool(share >= NEEDED.get(n, 90.0) and not copy)
         rows[n] = {"overlap": round(float(share), 2), "passes": ok, "picture_is_a_render": copy,
                    "picture_sha256": hashlib.sha256((a.pictures / f"{n}.png").read_bytes()).hexdigest()}
         if not ok:

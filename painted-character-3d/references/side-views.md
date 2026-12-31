@@ -87,10 +87,12 @@ A view that passes these checks is now a **guide** for the shape and look of tha
 
 ## Way A: with side and back pictures
 
-**The side and back pictures are a guide for one solid model.** They show what shape it has from the side and behind. They aren't frames to switch between. Build one shape with one paint that stays the same from every angle, so the 360° turn is smooth all the way around. The front stays the exact target. From the sides and back, get as close to the pictures as one solid body can, and never trade the smooth turn for a higher number.
+**The side and back pictures are a guide for one solid model.** They show what shape it has from the side and behind. They aren't frames to switch between. Build one shape with one paint that stays the same from every angle, so the 360° turn is smooth all the way around. The front stays the exact target. From the sides and back, get as close to the pictures as one solid body can, and never trade the smooth turn for a higher number. Start with the [goal](../SKILL.md#the-goal-one-real-3d-person), which says what to take from which picture.
 
 **Never do this to match a picture:**
 
+- Change the height, size, pose or position by angle. Fix one of each before anything else, and scale the pictures to the model, never the model to a picture.
+- Average several paintings of the same spot. That turns it blotchy and doubles its lines. Choose the one picture that shows it best, and hide the borders in a seam, a hair edge or under a strap.
 - Change the shape by angle: corrections, shape keys, bones or parts that switch on or fade in as the model or camera turns.
 - Change the paint by angle: one painting per view that swaps or blends while it turns.
 - Use flat cutouts, or a separate model for each view.
@@ -133,9 +135,9 @@ Put the eight pictures and eight new renders of the current model in two folders
 python3 "$SKILL_DIR/scripts/all_views.py" PICTURES RENDERS OUT
 ```
 
-The front needs 99.5%. The other seven are a guide and need 95%, which still catches a flat face, a wrong profile or missing volume. Run it for the whole body, at the first blockout, after each round and on the final file. If there are eight head pictures, run it for the head too.
+The front needs 99.5%. Both 90 degree sides and the back need 95%. The four angles in between only need 90%, because they follow from the others. These numbers catch a flat face, a wrong profile or missing volume. They aren't a target to push up. Run it for the whole body, at the first blockout, after each round and on the final file. If there are eight head pictures, run it for the head too.
 
-If a side stays under 95% only because the pictures disagree with each other, keep the solid shape, leave the number as it is and tell the user which view and why. Never add an angle trick to pass.
+If a view stays under its number only because the pictures disagree with each other, keep the solid shape, leave the number as it is and tell the user which view and why. Never add an angle trick to pass.
 
 Only the model against the painted picture for that angle counts. These don't, so never report them as a match:
 
