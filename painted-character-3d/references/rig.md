@@ -8,6 +8,8 @@ Start with rigid assignments for hardware and blended weights for skin. Inspect 
 
 For each frame evaluate the dependency graph after constraints. Transform bone heads and tails into a common space. For each rigid segment log rest distance, maximum absolute fractional change and its frame. Measure intended coincident parent tail to child head independently. Exclude designed offsets and document stretch. Flag missing chains and zero lengths. Draw front and side paths over skin for eye, socket, elbow, wrist, pelvis, knee and sole. Use the project's skeleton checker when available. A bone endpoint may lie inside the glove. Inspect the surface too.
 
+Apply the [mandatory Blender hand setup](hands.md#rig-in-blender). Verify three articulated segments per human digit, mirrored local bends, independent thumb opposition and forearm twist before keying the relaxed pose.
+
 ## Shoulders and arms
 
 - Seat the collar end near the sternum. Carry each arm socket with the rib cage, clavicle and shoulder blade. In a forward reach slide the blade around the ribs. As elevation increases let the socket rise and rotate upward as needed. On return let it settle along the ribs. Match the actual gesture and load. Avoid a fixed shoulder-to-arm ratio.

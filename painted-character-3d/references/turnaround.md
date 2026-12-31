@@ -26,6 +26,8 @@ Every exposed surface must hold up at the same viewing distance as the front. Ap
 3. **Surface continuity.** Inspect a UV checker around the head, finger sides, seams and back. Compare unlit color, final shading and ink separately. Limit image projection to visible surfaces, repaint grazing and hidden regions from suitable angles, and extend color beyond UV island edges. Check mipmaps at game size. If a line jumps as a surface turns, check outline hulls, alpha sorting, depth conflicts and view-dependent switches.
 4. **Runtime parity.** If a part vanishes only after export, compare the identical pose and angle in Blender and the engine. Inspect exported selection, visibility, materials, culling, skin weights, bounds and distance-based detail changes. Fix the responsible layer and repeat the turn in the actual viewer.
 
+Complete the [mandatory hand review](hands.md#mandatory-release-check) on every turn. Check thumb direction and palm facing against the body as the viewpoint changes.
+
 ## Release decision
 
 - Review a continuous, evenly lit revolution of the same model. On the final eight-second, 60 fps export, watch the complete 480-frame sequence at normal speed and slowly, including frame 479 back to 0. Follow face, hands, back, hair and clothing in separate passes. Scrub each transition in both directions. No jump cuts or substitution of still images.

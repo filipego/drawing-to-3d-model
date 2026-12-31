@@ -12,6 +12,36 @@ Record image dimensions, top including headwear, crown, chin, eye line, floor an
 - Mark pelvis, hip centers, knees, ankles, heel, ball and toe. For a quadruped use species footage and include moving shoulder blades, carpi, stifles, hocks and pads. For mechanical parts use axle centers, travel limits and clearances.
 - Measure projected lengths between like landmarks. Resolve foreshortening with another angle. Check full reach against the sum of physical segments. A correct sum can hide a misplaced elbow.
 
+## Ear and neck checks
+
+### Before modeling
+
+Inspect the supplied image and any other approved views first. Account for camera angle, head tilt, pose, clothing and intentional stylization. If the image hides a landmark, mark it uncertain. Missing evidence alone is not a defect. Never start a blockout to decide whether to ask.
+
+If a concern remains, describe what looks unusual without assuming it is a mistake. Ask one short question before modeling. For example, “The ears appear close to the mouth and the neck looks unusually long for this build. Would you like me to match the drawing exactly, adjust both, or change just one?” Mention only the features in question. For a single issue, offer just the two relevant choices. A general request for pixel accuracy does not resolve a specific concern. A previous explicit choice about this feature does.
+
+Wait for an answer. Never silently correct the drawing or assume consent. If the user chooses an exact match, keep that feature as drawn and treat it as intentional through every review. If they choose a correction, change only what they approved. Record each decision with the reference version and carry it through future revisions. If nothing looks questionable, continue without interrupting the user.
+
+### During modeling and review
+
+For human or humanlike anatomy, inspect a neutral, level head with relaxed brows and shoulders from the front, both profiles and rear three-quarter. Use an eye-height camera and temporarily hide hair, jewelry and high collars. Compare other approved views and people with a similar build and posture. Distinguish a repeated design choice from a single inconsistent generation. Preserve deliberate nonhuman anatomy.
+
+### Place each ear on the skull
+
+- Mark both upper rims, ear canals and lobe bottoms separately. In a level view, use the top of the brow as a rough guide for the upper rim and the base of the nose for the lobe. Check the attachment just behind the jaw joint in profile. Keep natural differences between the two sides.
+- Flag ears that sit near mouth level on a neutral human head. Adjust attachment or scale only if the user chose that correction. Check pitch first. Looking up can make the ear appear lower in the image, and looking down can make it appear higher. A long lobe or dangling earring alone does not establish a misplaced ear. Use the skull as the anchor through expressions.
+- Carry the ear root, nearby hair, piercing anchors and painted shadows together. Inspect the back of the ear and its join to the head. Turn and nod to check that jewelry hangs freely and the ear stays fixed to the skull.
+
+### Fit the neck to this person
+
+- Mark the skull base, jaw corners, hollow between the collarbones, shoulder tips and nape. Compare visible length from jaw to collar, width just under the jaw and at the base, and side depth against this character’s head width and shoulder span. Record measurements in the character notes. Avoid a universal ratio.
+- Rule out a tucked chin, raised shoulder, foreshortening or a high collar before shortening or lengthening the neck. If the user chose a correction, adjust the stretched, compressed, excessively narrow or bulky neck to suit the build. Seat it under the skull behind the jaw, shape the throat and blend the nape into the upper back and shoulders. Check for a straight tube, a floating head or a jaw buried in the chest.
+- If the head moves, carry its attached features together. Check neck pivots, weights, collar fit, hair contact and overall height. Restore the costume and test a turn, nod, upward look and shoulder lift in the final renderer. The jaw needs clearance and the neck should retain volume without stretching or exposing seams.
+
+See the drawing studies on [ear placement and head tilt](https://www.proko.com/course-lesson/how-to-draw-ears-anatomy-and-structure) and [neck structure in motion](https://www.proko.com/course-lesson/how-to-draw-neck-muscles-form/).
+
+Before detailing either arm, complete the [hand blockout and rest checks](hands.md#blockout-and-rest). Check the narrow front silhouette, palm arch, thumb base and progressive finger curl on both sides.
+
 ## Build the volume
 
 1. Set scale, axes, floor and camera. Establish a neutral bind pose with space for skinning, then pose a duplicate or controls to the source. Start from pelvis, rib cage, skull and feet. Block negative spaces under arms, between legs and under hat brims. Run the early overlay.

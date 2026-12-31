@@ -4,6 +4,8 @@
 
 Watch footage of the specific action at real speed and frame by frame. Log reference fps, first frame, support changes, releases, reversals and holds. Use seconds = (frame − first frame) / fps. Put extra poses inside those intervals. Record intentional changes to the approved rhythm. Use a fixed camera to distinguish character motion from camera movement.
 
+Apply the [hand movement and contact checks](hands.md#movement-and-contact) throughout idle, walking, reach and release. Preserve active grips and keep the relaxed finger cascade through reversals.
+
 ## Walk from rest to a stop
 
 1. Choose the first swing foot. Move weight toward the other support, begin forward travel and clear the foot. Follow one foot from contact to its next contact. Count two steps per full biped cycle.

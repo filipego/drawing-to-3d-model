@@ -14,6 +14,8 @@ Use the project's character filename stem in place of NAME throughout. If none e
 6. **Relaxed turntable** — `NAME-turn.mp4`. Show one continuous, evenly paced 360-degree revolution in the same relaxed empty-handed pose as the eight-view sheet. Keep the camera, lighting, framing and floor stable. Begin facing front. Sample angle = 360 degrees × frame / 480 for frames 0 through 479. The next loop returns to front without a duplicate endpoint. Frames 0, 60, 120, 180, 240, 300, 360 and 420 can supply the eight views.
 7. **Full-body performance** — `NAME-moves.mp4`. At normal speed, prepare or lift the prop, perform a characteristic action with precise finger work and whole-body weight transfer, lower or release it, then look toward the viewer and smile or give an in-character response. For a prop-free subject use an equally specific action with anticipation, effort, recovery and a readable finish. Keep face, hands, feet and secondary motion visible. Use a fixed camera so the performance reads independently of camera movement.
 
+The [close-up hand turn](hands.md#mandatory-release-check) is a required private review alongside the full-body turn. Keep the standard delivery count unchanged.
+
 ## Check before sending
 
 - Complete the [360° inspection](turnaround.md) on the exact final revision. The eight-view sheet alone cannot pass the model. Keep the additional diagnostic views private.

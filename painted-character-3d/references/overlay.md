@@ -25,8 +25,14 @@ Trace residuals in order of impact. Compare head, negative spaces, shoulder slop
 
 Keep a profile or rear three-quarter out of the fit. Review it after each large correction and again in motion. If used for tuning, reserve another angle. Without independent art, judge volume, construction and continuity there and call the hidden design inferred. Always compare revisions back to the approved original.
 
+## Account for anatomy corrections
+
+Follow the user’s recorded choice for each flagged feature. If they chose the original proportions, preserve them even if unusual. Only user-approved corrections may depart from the reference. Keep the original unmodified and the camera locked. Compare the full overlay, including the corrected areas. Record the original landmark, intended replacement, reason and verified result in the character notes. For example, an ear raised from mouth level should leave a visible offset at the ear and its attachments. Verify the new position against the neutral head and profiles. If a neck correction moves the head, account for that displacement and check that the face itself kept its proportions. Never hide differences by warping the drawing, masking regions or changing the camera.
+
+A verified, user-approved correction counts as intentional. Preserve it through later fitting, explain it briefly at delivery and avoid claiming pixel identity. Investigate any unrelated drift under the usual likeness rules.
+
 ## Required decision before presentation
 
 For every approved view, inspect the actual half-opacity overlay, toggle between layers and inspect the difference image. Generating files alone does not count. Check the whole figure and matching crops of the face, hair, hands, clothing, footwear and signature details. Recheck color, paint, line weight and expression with the overlay hidden. Confirm the model renders independently with reference planes disabled.
 
-Keep a private record for each view with the revision, original, render, overlay, difference image, regions inspected and unresolved discrepancies. Repeat after any change affecting appearance. If a comparison is missing or a visible discrepancy remains, withhold the model and all previews. No percentage authorizes presentation. Only show a verified visual match after the other requested delivery checks pass.
+Keep a private record for each view with the revision, original, render, overlay, difference image, regions inspected and unresolved discrepancies. Repeat after any change affecting appearance. If a comparison is missing or an unintended visible discrepancy remains, withhold the model and all previews. No percentage authorizes presentation. Only show a verified visual match after the other requested delivery checks pass.

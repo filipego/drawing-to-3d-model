@@ -19,6 +19,8 @@ Require an independent [full-turn inspection](turnaround.md) in the delivery ren
 - Loop several cycles with no duplicated terminal sample. Compare pose and velocity across the seam. Interrupt mid-step, reverse, resume, stop on a slope and wait past the expected idle. Check the actual interactive path separately from recorded playback.
 - For video delivery decode the result. Check fps, duration, frame count, framing and unexpected freezes or jumps. Inspect flagged frames and watch the encoded result. Distinguish decoded counts, sampled visual checks and full-speed viewing.
 
+Run the [mandatory hand release check](hands.md#mandatory-release-check) before delivery. Record each hand separately at close range and full-body scale, including collision checks and matched before-and-after results.
+
 ## Revision record
 
 Copy into working notes and fill only applicable rows.

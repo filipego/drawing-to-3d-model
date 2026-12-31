@@ -2,9 +2,10 @@
 
 **Painted Character 3D** is a skill for Codex, Claude Code, and other assistants that can read a skill folder. It guides an assistant through turning a drawing or generated character image into a fully modeled, rigged character, then checking the result from every angle and in motion.
 
-A front render can match the drawing while the profile reveals a flat cheek, the back has stretched paint, or a hand is missing a finger. The workflow checks three things separately.
+A front render can match the drawing while the profile reveals a flat cheek, the back has stretched paint, or a hand is missing a finger. The workflow checks four things separately.
 
 - **Likeness** — Superimpose the render on the original at 50% opacity. Inspect the outline, face, hands, colors and brushwork.
+- **Anatomy** — Before modeling, the assistant checks ear placement and neck proportions. If either looks unusual after accounting for the pose, it asks whether to keep the drawing exactly as shown or adjust the flagged feature. It waits for your choice and uses it during the final overlay review.
 - **Volume** — Inspect both sides, the back and the transitions between them. Check geometry without paint, then watch the finished model rotate.
 - **Movement** — Follow weight, gaze, hair, feet and hands through an action. Check the exported character in the intended viewer.
 
@@ -74,6 +75,10 @@ Attach your own files or give the assistant their paths. Use the invocation for 
 4. [Test the rig and acting](painted-character-3d/references/rig.md). Coordinate eyes, head, neck and shoulders. Check joint paths against visible skin, then test [walking, weight transfer and object contacts](painted-character-3d/references/action.md).
 5. [Fit hair, fur and accessories](painted-character-3d/references/hair.md). Establish the resting shape against the finished clothing before adding lag, lift and settling. Use the [movement studies](painted-character-3d/references/studies.md) to choose references.
 6. [Verify the export](painted-character-3d/references/review.md). Compare the source and runtime at the same times. Watch the encoded performance and inspect contacts frame by frame.
+
+## Why the hands get a separate check
+
+A character can match the painting and still look stiff when the prop comes out of their hands. The [natural hands checklist](painted-character-3d/references/hands.md) starts at blockout. Relaxed palms face mostly toward the thighs, thumbs point forward and the fingers curl progressively toward the little finger. The assistant checks both hands throughout the full turn, close up and at game scale, then verifies that reaching, gripping and releasing still work. Existing approved grips stay separate from the relaxed pose.
 
 ## Run the overlay helper yourself
 

@@ -7,13 +7,17 @@ description: Build, refine, rig or animate a 3D character from generated concept
 
 ## Mandatory before showing any model
 
+**Inspect the source before any modeling, including the first blockout or revision.** Use the [ear and neck checks](references/model.md#ear-and-neck-checks). If ear placement or neck proportions look questionable after accounting for pose, ask the user whether to match the image exactly or correct the specific feature. Wait for their choice before building or editing the model. Only ask about flagged features and respect any decision already given. If neither is flagged, proceed without asking. Record the choice and verify it at blockout and after export.
+
+**Natural hands are mandatory from the first blockout.** Read [natural hands](references/hands.md) before implementation. Research real standing hands and Blender rigging, then resolve the empty-handed pose, palm volume, thumb opposition and individual finger bends before detailing. Preserve approved grips separately. Withhold completion until both hands pass a continuous 360° review close up and at full-body game scale, including movement and contact checks.
+
 Keep every work in progress private. Before presenting a new or revised character, **superimpose the actual 3D render on the approved original at 50% opacity** using the [overlay procedure](references/overlay.md). Match camera, pose, scale and floor. Do this at blockout, during refinement and on the exact delivery revision after export. For an existing model, start with the current render. Inspect the composite and difference image yourself at full resolution and game size. Side-by-side viewing alone is insufficient.
 
-**Withhold all visuals and model links until the character looks identical in the supplied views.** This includes previews, comparisons, overlays, turntables, animations, opening a viewer for the user and sharing draft files. Even 100% silhouette overlap can hide different eyes, hands, colors or ink. If any visible likeness discrepancy remains, correct it and repeat the comparison privately. Check the result in rotation and motion for regressions.
+**Withhold all visuals and model links until the character matches the supplied views apart from user-approved, verified anatomy corrections.** This includes previews, comparisons, overlays, turntables, animations, opening a viewer for the user and sharing draft files. Even 100% silhouette overlap can hide different eyes, hands, colors or ink. If any unintended likeness discrepancy remains, correct it and repeat the comparison privately. Check the result in rotation and motion for regressions.
 
 **The full 360° inspection is mandatory and independent of front likeness.** Follow [turnaround inspection](references/turnaround.md) from blockout through final export. Give both profiles, the back and every angle between them the same depth, detail and finish as the front. Check the crown and underside in addition to the horizontal turn. Inspect both hands digit by digit, hair against the dressed shoulders and back, and the entire continuous rotation including the loop seam. Withhold the complete presentation if any angle fails or remains unchecked.
 
-If evidence is missing, the overlay is unverified or a mismatch remains, keep working where possible. Give text-only progress or explain the specific blocker. Never present a provisional model as a way to request approval. Record the exact revision, reference views, checks and outcome privately before showing the result.
+If evidence is missing, the overlay is unverified or an unexplained mismatch remains, keep working where possible. Give text-only progress or explain the specific blocker. Never present a provisional model as a way to request approval. Record the exact revision, reference views, checks and outcome privately before showing the result.
 
 ## Mandatory presentation format
 
