@@ -104,6 +104,23 @@ New pictures of the sides mean the sides get rebuilt to match them. Compare ever
 
 Keep a table with one row for each view: overlap, face, hair, clothes, painted detail, and what still differs. Every row has to pass. Don't stop after one round, after the front, or because it looks better than before. "Closer" isn't done. If you truly can't continue, say plainly which views don't match yet, and never call it finished.
 
+### Work in big steps first
+
+With pictures from every side there's little left to guess. Use them directly:
+
+1. Set up one locked camera per picture, all around the same model and floor line.
+2. Shape the model until its outline fits the picture in every camera. Do the large forms first, then the head, hair, hands and clothes. Small edits can't save a wrong large form, so rebuild it.
+3. Paint each surface from the picture that sees it most directly. Blend where two pictures meet, and make sure no paint is stretched or smeared in between.
+4. Go through the cameras one by one, always fixing the worst view next.
+
+### The first look test
+
+Put each render next to its picture at normal viewing size, whole body and head. Look at it as somebody who sees it for the first time. **If anything looks wrong or different right away, it isn't ready to show.** Where the host allows it, have a fresh helper who hasn't seen the work do this look, with only the two images.
+
+- Any view below 90% outline overlap is nowhere near ready. Rebuild the part that's off.
+- Above 90% still isn't a pass. Keep going toward 100%. The usual limit of 99.5% applies, and the first look test has to pass as well.
+- Test the turn too. Nothing may look flat, smeared, broken or like another person between the pictures.
+
 ## Way B: with only the front
 
 Work as this skill always has. Design the sides and back yourself from the front, anatomy and research, following [model](model.md) and the [360° inspection](turnaround.md). Hold them to the same standard as the front, and do the same proportion double check. Say plainly in the report that the sides are invented.

@@ -55,7 +55,7 @@ Complete the [mandatory hand review](hands.md#mandatory-release-check) on every 
 - Review a continuous, evenly lit revolution of the same model. On the final eight-second, 60 fps export, watch the complete 480-frame sequence at normal speed and slowly, including frame 479 back to 0. Follow face, hands, back, hair and clothing in separate passes. Scrub each transition in both directions. No jump cuts or substitution of still images.
 - Supplement the eight presentation angles with a private sheet every 15 degrees, frames 0, 20, …, 460. Compare the two intervening views between each pair of 45-degree poses. Step through every frame around a pop, thinning surface or disappearing detail. Verify at full resolution and game size. A sheet or automated frame count alone cannot establish continuity.
 - Record revision, reference or inference, angle range, region, first bad frame, cause, correction and retest. Repeat the front overlay after depth changes and rerun the full turn after the final correction. Check acting separately because a rigid rotation does not test deformation.
-- **Withhold the entire presentation** if a surface looks unfinished, a part is missing, the transition breaks, the rear or either side has lower finish, or the required review could not be performed. Give text-only status until corrected and verified.
+- **Withhold the entire presentation** if a surface looks unfinished, a part is missing, the transition breaks, the rear or either side has lower finish, or the required review could not be performed. Keep correcting until it's verified.
 
 ## Reference shelf
 

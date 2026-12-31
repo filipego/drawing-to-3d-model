@@ -5,6 +5,18 @@ description: Build, refine, rig or animate a 3D character from generated concept
 
 # Painted character in 3D
 
+## Don't stop until it's done
+
+**A failed check means keep working. It's never a reason to end your turn.** Set the finished character as your goal at the start, with the host's goal feature if it has one. After each round go straight on to the next: compare, fix the biggest difference, render, compare again. Don't stop to report progress, show a partial result, list what's left or ask whether to continue. If the host shows progress notes while you work, keep them to one line and carry on in the same turn.
+
+You may end your turn only when:
+
+1. **It's finished.** It passes the [first look test](references/side-views.md#the-first-look-test) and the other delivery checks.
+2. **The user has to decide something** that this skill says to ask about, and you've finished everything that doesn't depend on it.
+3. **You truly can't continue,** such as a missing file or program. Say in one or two sentences what's missing. Difficult, slow or "good progress so far" doesn't count.
+
+If the session is cut off, save where you were and continue from there next time without asking.
+
 ## Keep the screen free
 
 Never take over Filipe's screen while working on a model. Do all the work in the background. Only open a window when Filipe asks to see something.
@@ -32,7 +44,7 @@ Both ways end each side with the proportion double check in that guide. Don't as
 
 **Before each workflow step, subtask and correction**, reopen this SKILL.md, [the stage checks](references/turnaround.md#checks-at-every-step) and the linked guides for that work. Do this again after a resume, context reset or handoff. Identify the current revision, the last verified step and what must be visible to pass this one. A prior read or summary cannot clear a step.
 
-**After each step**, reread its criteria and inspect the actual evidence from this revision. Record separate findings for left profile, right profile, back and hair contact. A front overlay, even at 100%, cannot clear any of these. Stop advancement on missing evidence or a failed check. Repair the cause, render again and repeat until the step passes. Recheck any earlier or downstream result affected by the edit. If blocked, keep the step open and report the specific gap in text.
+**After each step**, reread its criteria and inspect the actual evidence from this revision. Record separate findings for left profile, right profile, back and hair contact. A front overlay, even at 100%, cannot clear any of these. Stop advancement on missing evidence or a failed check. Repair the cause, render again and repeat until the step passes. Recheck any earlier or downstream result affected by the edit. If one part is blocked, keep its step open and work on the others.
 
 ## Mandatory before showing any model
 
@@ -58,7 +70,7 @@ Keep every work in progress private. Before presenting a new or revised characte
 
 **The full 360° inspection is mandatory and independent of front likeness.** Follow [turnaround inspection](references/turnaround.md) from blockout through final export. Give both profiles, the back and every angle between them the same depth, detail and finish as the front. Check the crown and underside in addition to the horizontal turn. Inspect both hands digit by digit, hair against the dressed shoulders and back, and the entire continuous rotation including the loop seam. Withhold the complete presentation if any angle fails or remains unchecked.
 
-If evidence is missing, the overlay is unverified or an unexplained mismatch remains, keep working where possible. Give text-only progress or explain the specific blocker. Never present a provisional model as a way to request approval. Record the exact revision, reference views, checks and outcome privately before showing the result.
+If evidence is missing, the overlay is unverified or an unexplained mismatch remains, keep working where possible. Don't end your turn over it unless you truly can't continue. Never present a provisional model as a way to request approval. Record the exact revision, reference views, checks and outcome privately before showing the result.
 
 ## Mandatory presentation format
 
@@ -74,6 +86,6 @@ Start at the stage the user needs. For a review, diagnose before editing. For a 
 4. **Prove the rig.** Use [rig and acting](references/rig.md) to test both sides, a look and nod, reach and recovery. Then use [travel and interaction](references/action.md) for a start, turn, stop and weighted pickup, or the relevant requested shot. Block with loose parts quiet. Work in seconds, on a fixed camera.
 5. **Restore secondary motion.** Read [hair, fur and attachments](references/hair.md). Establish support at rest, then add follow-through group by group. Compare against the same body take.
 6. **Verify delivery.** Follow [export and review](references/review.md). For GLB revisions, use the optional surface comparison in the review guide to isolate unintended mesh changes. Repeat the locked overlay on the final render and inspect the reserved view. Watch the performance in context. Report what you viewed, what was measured, what still differs and what could not be tested. If the engine or reference is missing, complete the available checks and keep the result private until verification is possible.
-7. **Present the complete set.** Verify the [filenames, shots and playback](references/presentation.md) against the final revision. Withhold partial or unverified sets and report progress in text only.
+7. **Present the complete set.** Verify the [filenames, shots and playback](references/presentation.md) against the final revision. Withhold partial or unverified sets and keep working until the set is complete.
 
 For a correction, reproduce the first bad frame, identify which layer introduced it, change one cause and rerun its test and neighboring poses. Preserve the user's preferred parts of the performance. Use the [study index](references/studies.md) when choosing movement references. All paths here are relative to this skill.

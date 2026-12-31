@@ -1,6 +1,6 @@
 # Export and review
 
-Keep all captures private until the final [mandatory overlay check](overlay.md) and [complete presentation checklist](presentation.md) both pass. If likeness remains unresolved, report progress in text only.
+Keep all captures private until the final [mandatory overlay check](overlay.md) and [complete presentation checklist](presentation.md) both pass. If likeness remains unresolved, keep working and show nothing.
 
 Require an independent [full-turn inspection](turnaround.md) in the delivery renderer. Log incomplete regions and transition faults even if the original-image comparison passed.
 
