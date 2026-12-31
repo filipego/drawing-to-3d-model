@@ -80,6 +80,8 @@ Attach your own files or give the assistant their paths. Use the invocation for 
 
 A character can match the painting and still look stiff when the prop comes out of their hands. The [natural hands checklist](painted-character-3d/references/hands.md) starts at blockout. Relaxed palms face mostly toward the thighs, thumbs point forward and the fingers curl progressively toward the little finger. The assistant checks both hands throughout the full turn, close up and at game scale, then verifies that reaching, gripping and releasing still work. Existing approved grips stay separate from the relaxed pose.
 
+Thumbs and fingers must keep their natural size. The workflow measures each digit against the palm and checks how much remains visible in profile after posing and export. A thumb can look cut short even when its bones are unchanged. The assistant checks the pose and skin deformation before accepting the result.
+
 ## Run the overlay helper yourself
 
 The written workflow can use an image editor. For reproducible comparisons, the included script uses Python 3 and Pillow. Run these commands from the repository root on macOS or Linux. Substitute your own image paths.

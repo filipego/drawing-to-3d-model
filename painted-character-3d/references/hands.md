@@ -20,6 +20,13 @@ Save the approved model, rig, paint, animations and contacts. Capture a matched 
 4. Shape a transverse arch across the palm, with a shallow cup, raised pads and a distinct mobile thumb base and web. Preserve the volume from the edge view. Give each digit its own length, thickness, joint spacing and natural gaps. Stagger knuckle heights and fingertip endpoints.
 5. Establish a relaxed cascade. Start with a softer bend in the index and increase the curl toward the little finger. Vary the middle and tip joints individually. Avoid straight parallel fingers, cloned bends, rigid spacing and a splayed fan. Check the silhouette during a rough turn before finishing the skin.
 
+## Mandatory digit measurements
+
+1. Before detailing, compare each hand with real hands of similar build in an open pose and a relaxed pose. Use matched front, side and oblique views at the same scale. Record palm length and width, each digit’s joint positions, segment lengths, pad thickness and tip shape. Compare each finger with its neighbors and palm. Check the thumb’s distinct base, web, two phalanges and tip reach relative to the index knuckle. Preserve individual variation and approved mechanical designs. Avoid universal ratios.
+2. Save a baseline on each side. Measure along the joints from base to tip in 3D and separately measure the visible reach from the web to the tip in matched renders. Check nail and pad volume. A projected distance can change with curl and perspective. Never use a single foreshortened drawing to set physical length. Flag conflicts with approved human anatomy before changing proportions.
+3. Never reduce thumb or finger length, girth or scale to clear a prop, hide clipping or simplify a silhouette. Keep pose scales at unity. If a digit looks stubby, inspect base placement, opposition, curl, camera angle, overlapping geometry and skin weights. Resolve the cause without stretching the digit or moving the joint outside its anatomical socket. Check the palm web for gaps and pinching.
+4. Repeat measurements after rigging and in the exported viewer. Compare previous and revised hands close up in both true profiles, adjacent angles and the full turn at game scale. Check rest, walking, grasp and release. Inspect the deformed surface even when every bone retains its length. Block delivery if any digit looks truncated, undersized or collapsed, or if any unexplained dimension change remains.
+
 ## Rig in Blender
 
 - For a new human hand place three articulated bones along each finger, one per phalanx. For the thumb use the mobile first metacarpal, proximal phalanx and distal phalanx. Give the thumb independent opposition, spread and flexion. Test thumb-to-fingertip contact and a wrap around a real handle.
