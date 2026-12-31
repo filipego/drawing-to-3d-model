@@ -133,7 +133,7 @@ python painted-character-3d/scripts/smooth_turn.py name-turn.mp4
 python painted-character-3d/scripts/all_views.py pictures renders checks/sides
 ```
 
-`smooth_turn.py` finds sudden jumps in the 360° turn. It can't see a slow blend between two shapes, so watch the turn as well. `all_views.py` compares eight pictures with eight renders, named `000.png` to `315.png` in steps of 45. If you built a character with an earlier version of this skill and it jumps while turning, update the skill and rebuild it as one solid model.
+`smooth_turn.py` finds sudden jumps in the 360° turn. It can't see a slow blend between two shapes, so watch the turn as well. `all_views.py` compares eight pictures with eight renders, named `000.png` to `315.png` in steps of 45.
 
 ## Check a GLB revision locally
 
