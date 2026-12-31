@@ -9,6 +9,8 @@ description: Build, refine, rig or animate a 3D character from generated concept
 
 **Inspect the source before any modeling, including the first blockout or revision.** Use the [ear and neck checks](references/model.md#ear-and-neck-checks). If ear placement or neck proportions look questionable after accounting for pose, ask the user whether to match the image exactly or correct the specific feature. Wait for their choice before building or editing the model. Only ask about flagged features and respect any decision already given. If neither is flagged, proceed without asking. Record the choice and verify it at blockout and after export.
 
+**Review hand shape and nails together.** Check [finger taper and webbing](references/hands.md#finger-taper-and-webbing) with final outlines enabled. Reject cylindrical fingers, dark seams across knuckles and undersized nail beds. If the user requests slimmer fingers, preserve joint lengths and refit each nail to the revised pad.
+
 **Check every exposed fingernail.** Follow the [nail guide](references/nails.md) from blockout through export. Fit each plate to its own fingertip. Check profiles, surface attachment and nail contact during motion before delivery.
 
 **Preserve thumb and finger size.** Never shorten, shrink or bury a thumb or finger to solve a pose, silhouette or collision. Establish human proportions for each digit on both hands. Verify physical length, thickness and visible reach in both profiles and through the turn after posing, skinning and export. A correct bone length alone cannot pass this check.

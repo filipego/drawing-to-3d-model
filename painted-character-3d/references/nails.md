@@ -12,6 +12,10 @@ Use the approved drawing first. Find a matching real hand from the back, true si
 
 ## Fit each plate in Blender
 
+Measure the width of the visible plate relative to its own pad and compare the attached length with the last joint-to-tip span. Use matching projections before and after. If a nail looks tiny, check for a buried root, an oversized pad or an overly short bed before adding overhang. Retain side folds. Review all five together at the same zoom. Use the character’s own proportions instead of fixed percentages.
+
+During bending, check the exposed plate separately from its tucked edge and underside. Look for skin breaking through the polish between keyframes. Compare the plate’s bone influence with the skin directly under it. Stabilize the bed locally on the last phalanx while preserving the joint crease and pad deformation.
+
 1. In each last finger bone’s local frame mark the base fold, side folds, end of attached bed, tip of pad and outer nail edge. Measure bed width against fingertip width, visible bed length against the last segment, and free edge separately. Compare all digits side by side. Fit the broader thumbnail in its own rotated frame. Never stamp five identical ovals or shorten a digit for clearance.
 2. Shape the fleshy pad first. In dorsal view give the root a soft arc and retain skin on both sides. In end view arch the plate across the finger. In profile use a shallow lengthwise curve with a thin rim. Tuck the base under the proximal fold. Keep the pad visibly rounded below it. Only the free edge should overhang.
 3. For continuous topology, inset a dorsal patch with enough loops for the folds, recess the bed slightly, then raise and gently bevel the plate. Keep the surrounding ridge subtle. For a separate plate, duplicate the fitted patch and refine the outline. If using Shrinkwrap, isolate the matching digit, limit projection to the bed, verify normals and use the smallest stable offset. Leave the projecting tip out of the wrap. Add thin edge thickness and inspect a cross-section. Avoid a bulky capsule, a floating decal or coplanar flicker.
