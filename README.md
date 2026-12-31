@@ -6,7 +6,7 @@ A front render can match the drawing while the profile reveals a flat cheek, the
 
 - **Likeness** — Superimpose the render on the original at 50% opacity. Inspect the outline, face, hands, colors and brushwork.
 - **Anatomy** — Before modeling, the assistant checks ear placement and neck proportions. If either looks unusual after accounting for the pose, it asks whether to keep the drawing exactly as shown or adjust the flagged feature. It waits for your choice and uses it during the final overlay review.
-- **Volume** — Inspect both sides, the back and the transitions between them. Check geometry without paint, then watch the finished model rotate.
+- **Volume** — Inspect both sides, the back and the transitions between them. Check geometry without paint, then watch the finished model rotate. Side and back pictures guide one solid model, so the turn stays smooth.
 - **Movement** — Follow weight, gaze, hair, feet and hands through an action. Check the exported character in the intended viewer.
 
 [Read the skill](painted-character-3d/SKILL.md) · [Review the 360° checklist](painted-character-3d/references/turnaround.md) · [See the delivery format](painted-character-3d/references/presentation.md)
@@ -117,9 +117,23 @@ Use **same-size, aligned sRGB PNGs** with matching pose, camera, scale and floor
 
 To inspect a region, append `--crop 100 80 350 310` and choose another output folder. These example coordinates select the same rectangle in both images, measured from the top left with the right and bottom boundaries excluded. Use `--threshold` to change the alpha cutoff from 128. Keep it consistent across revisions.
 
-For a character build or likeness revision, the [refinement loop](painted-character-3d/references/overlay.md#refinement-loop) requires at least **99.5% silhouette overlap (IoU) in each matched reference view**. The assistant keeps correcting and rendering, changes approach if progress stalls and tracks the best version with a persistent goal where available or local notes otherwise. A blocked or unmeasurable view stays incomplete. Face, paint, hand detail and movement still need visual review.
+For a character build or likeness revision, the [refinement loop](painted-character-3d/references/overlay.md#refinement-loop) requires at least **99.5% silhouette overlap (IoU) from the front**. Side and back pictures are guides and need 95%. The assistant keeps correcting and rendering, changes approach if progress stalls and tracks the best version with a persistent goal where available or local notes otherwise. A blocked or unmeasurable view stays incomplete. Face, paint, hand detail and movement still need visual review.
 
 **A score cannot approve a model.** A silhouette can overlap perfectly while the eyes point in different directions. Inspect the actual images and motion. The helper only compares two images and cannot judge hidden geometry or certify likeness.
+
+## Use side and back pictures as a guide
+
+Pictures of the sides and back help a lot, but they never agree with each other perfectly. A model that tries to copy every one of them ends up changing its shape or paint as it turns, so it jumps from picture to picture and tears when it moves. The skill builds [one solid model](painted-character-3d/references/side-views.md) with one shape and one paint, and uses the pictures to get the profile, hair, clothes and back right. The front stays the exact target.
+
+Two scripts help check this. They need Pillow and NumPy, and the first one needs ffmpeg to read a video.
+
+```sh
+python -m pip install Pillow numpy
+python painted-character-3d/scripts/smooth_turn.py name-turn.mp4
+python painted-character-3d/scripts/all_views.py pictures renders checks/sides
+```
+
+`smooth_turn.py` finds sudden jumps in the 360° turn. It can't see a slow blend between two shapes, so watch the turn as well. `all_views.py` compares eight pictures with eight renders, named `000.png` to `315.png` in steps of 45. If you built a character with an earlier version of this skill and it jumps while turning, update the skill and rebuild it as one solid model.
 
 ## Check a GLB revision locally
 
@@ -138,12 +152,14 @@ Each complete delivery uses the character's name in place of `name`. The assista
 
 | Group | Files | Content |
 | --- | --- | --- |
-| 1 | `name-1.png` and `name-overlay.png` | Matched side-by-side comparison and separate 50% overlay |
-| 2 | `name-2.png` | Eight relaxed full-body views with empty hands |
-| 3 | `name-3.png` | Expressions and close-ups of both hands in action |
-| 4 | `name-4.png` | Signature action, relaxed carry and seated or supported rest |
-| 5 | `name-5.png` | Lineup using approved scale references |
-| 6 | `name-turn.mp4` | One full 360° revolution |
+| 1 | `name-turn.mp4` | One full, smooth 360° revolution, always shown first |
+| 2 | `name-1.png` and `name-overlay.png` | Matched side-by-side comparison and separate 50% overlay |
+| 3 | `name-2.png` | Eight relaxed full-body views with empty hands |
+| 4 | `name-3.png` | Expressions and close-ups of both hands in action |
+| 5 | `name-4.png` | Signature action, relaxed carry and seated or supported rest |
+| 6 | `name-5.png` | Lineup using approved scale references |
 | 7 | `name-moves.mp4` | A character-specific performance at normal speed |
+
+With side and back pictures, the set also includes `name-sides.png`, which shows each picture above the model.
 
 Each video is **8 seconds at 60 fps**, with 480 rendered frames. The additional 24-angle inspection sheet is for internal review. The [presentation checklist](painted-character-3d/references/presentation.md) explains how to adapt the poses and props to different characters.

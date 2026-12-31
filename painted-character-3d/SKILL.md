@@ -11,7 +11,7 @@ description: Build, refine, rig or animate a 3D character from generated concept
 
 You may end your turn only when:
 
-1. **It's finished.** It passes the [first look test](references/side-views.md#the-first-look-test) and the other delivery checks.
+1. **It's finished.** It passes the [first look test](references/side-views.md#the-first-look-test) and the other delivery checks. The final message shows the 360° video first, then the [complete set](references/presentation.md).
 2. **The user has to decide something** that this skill says to ask about, and you've finished everything that doesn't depend on it.
 3. **You truly can't continue,** such as a missing file or program. Say in one or two sentences what's missing. Difficult, slow or "good progress so far" doesn't count.
 
@@ -35,7 +35,7 @@ Never take over Filipe's screen while working on a model. Do all the work in the
 
 **When the user supplies only a front picture for a build or likeness revision, one of your first messages asks whether they also have the angle views: both sides at 90 degrees, the angles in between and the back.** If they don't, make them with the image generator in use, or offer the user the ready-made prompt. Read [side and back views](references/side-views.md), then follow one way:
 
-- **With side and back pictures:** the model must look identical to every one of them, just like the front. Open the matching picture before building each side, overlay the render on it, and repeat until every view passes. Better than before isn't done. Depart from a picture only if it has a real fault, such as impossible anatomy, and then flag it and ask the user first.
+- **With side and back pictures:** The side and back pictures are a guide for one solid model. They show what shape it has from the side and behind. They aren't frames to switch between. Build one shape with one paint that stays the same from every angle, so the 360° turn is smooth all the way around. Never swap or blend shapes or paintings by viewing angle. Open the matching picture before building each side and overlay the render on it. Better than before isn't done. The [smooth turn check](references/side-views.md#the-smooth-turn-check) and the [check on all eight views](references/side-views.md#the-check-on-all-eight-views) have to pass, and the smooth turn wins over a higher number. A comparison of the model with itself, or only the front, never counts. Small differences needed to keep one solid body are fine. If a picture has a real fault, such as impossible anatomy, flag it and ask the user first.
 - **With only the front:** continue with the normal workflow and design the sides yourself.
 
 Both ways end each side with the proportion double check in that guide. Don't ask again if they were supplied or the user already answered.
@@ -50,7 +50,7 @@ Both ways end each side with the proportion double check in that guide. Don't as
 
 Use [height bands](references/overlay.md#locate-a-silhouette-error-by-height) to diagnose contour errors. Check [painted depth](references/model.md#local-depth-without-changing-the-painting) before adding shading and [compare the export inventory](references/review.md#compare-the-export-against-an-inventory) after reimport.
 
-**Keep revising until the likeness passes.** For character builds and likeness revisions, set a completion goal before modeling. Require at least **99.5% silhouette intersection over union (IoU) on every matched reference view**, including every checked side, angle and back picture, plus verified visual likeness, the full turn and required motion checks. When the host supports a persistent task goal, use it within the authorized scope. Otherwise maintain a project-local progress record and resume it on continuation. Follow [the refinement loop](references/overlay.md#refinement-loop) after every failure. A low score, stalled approach, elapsed effort or iteration count never completes the task. Keep working while a useful authorized correction remains. Respect user stops and genuine blockers. Never claim a percentage for overall likeness.
+**Keep revising until the likeness passes.** For character builds and likeness revisions, set a completion goal before modeling. Require at least **99.5% silhouette intersection over union (IoU) on the front and every other exact target**. Side and back pictures are guides and need 95%. Also require verified visual likeness, a smooth full turn and required motion checks. When the host supports a persistent task goal, use it within the authorized scope. Otherwise maintain a project-local progress record and resume it on continuation. Follow [the refinement loop](references/overlay.md#refinement-loop) after every failure. A low score, stalled approach, elapsed effort or iteration count never completes the task. Keep working while a useful authorized correction remains. Respect user stops and genuine blockers. Never claim a percentage for overall likeness.
 
 **Inspect the source before any modeling, including the first blockout or revision.** Use the [ear and neck checks](references/model.md#ear-and-neck-checks). If ear placement or neck proportions look questionable after accounting for pose, ask the user whether to match the image exactly or correct the specific feature. Wait for their choice before building or editing the model. Only ask about flagged features and respect any decision already given. If neither is flagged, proceed without asking. Record the choice and verify it at blockout and after export.
 
@@ -73,6 +73,8 @@ Keep every work in progress private. Before presenting a new or revised characte
 If evidence is missing, the overlay is unverified or an unexplained mismatch remains, keep working where possible. Don't end your turn over it unless you truly can't continue. Never present a provisional model as a way to request approval. Record the exact revision, reference views, checks and outcome privately before showing the result.
 
 ## Mandatory presentation format
+
+**Always end with the 360° video.** The final message shows it first, playing in the chat, then all the other views. A file left in a folder doesn't count, and the character isn't finished until the user can watch it turn.
 
 Every finished character presentation, including revisions, must follow the [seven-part presentation checklist](references/presentation.md). Prepare six PNGs and two MP4s privately. Show them together in order only after all checks pass. Include the original-left comparison and separate 50% overlay, eight relaxed views, expression and hand close-ups, three full-body poses, a scale lineup, one 360-degree turn and a signature performance. Each video runs 8 seconds at 60 fps. Use the character's own name, props, actions and project scale references.
 

@@ -83,43 +83,81 @@ Redo only the views that fail, naming the fault in the prompt. If you can't make
 
 If a real problem remains, such as a body no human could have, show the user that picture, name the problem in one sentence and ask whether to follow it or correct it. Do the same if you find one during the build, and carry on with the other views while you wait. Being hard to model isn't a problem with the picture.
 
-A view that passes these checks is now a **target**, exactly like the front.
+A view that passes these checks is now a **guide** for the shape and look of that side. The front stays the exact target.
 
 ## Way A: with side and back pictures
 
-**The 3D model must look identical to every picture, from every side, just as it must from the front.** The pictures aren't inspiration or a loose guide. Put the model at the picture's angle and it should look like the same picture: the same outline, face, nose, hair shapes, clothes, folds, seams, props, colors, line and painted detail.
+**The side and back pictures are a guide for one solid model.** They show what shape it has from the side and behind. They aren't frames to switch between. Build one shape with one paint that stays the same from every angle, so the 360° turn is smooth all the way around. The front stays the exact target. From the sides and back, get as close to the pictures as one solid body can, and never trade the smooth turn for a higher number.
 
-1. List all the views as targets, with the front. Keep them beside the model from the first blockout. Match crown, eyes, nose base, chin, shoulders, waist, knees and soles in height.
-2. Before shaping or painting a side, open its picture again. Build what is in it. Don't simplify it, invent something else or keep an old shape because it's already there.
-3. Render the model at the same angle, pose, height and scale. Lay it over the picture at half opacity with the [overlay procedure](overlay.md), first in plain gray and then painted. Do this separately for all the views, for the whole body and for the head up close.
-4. Fix the biggest difference, render again and compare again. Each view must reach the same 99.5% outline overlap as the front, and also match inside the outline. A good outline with a different nose, hair or painting fails.
-5. After a fix, check the neighboring views and the front again, so one side doesn't get better while another gets worse.
+**Never do this to match a picture:**
+
+- Change the shape by angle: corrections, shape keys, bones or parts that switch on or fade in as the model or camera turns.
+- Change the paint by angle: one painting per view that swaps or blends while it turns.
+- Use flat cutouts, or a separate model for each view.
+
+Outlines and lighting may react to the camera as in any drawn style, as long as nothing pops. Shape corrections for bent joints are fine, because they follow the pose and not the viewing angle.
+
+1. Keep all the pictures beside the model from the first blockout. Match crown, eyes, nose base, chin, shoulders, waist, knees and soles in height.
+2. Before shaping or painting a side, open its picture again. Take its shapes, profile, hair, clothes, folds and details from it. Don't flatten it, simplify it or keep an old wrong shape because it's already there.
+3. Render the model at the same angle, pose, height and scale. Lay it over the picture at half opacity with the [overlay procedure](overlay.md), first in plain gray and then painted. Do this for all the views, for the whole body and for the head up close.
+4. Fix the biggest difference in the one shared shape. Then check the neighboring views, the front and the turn, because every change shows from all sides.
+5. **When two pictures disagree,** the front wins, then what a real body and real clothes would do. Choose one shape that sits believably between them. Small differences from the pictures are fine. A jump, tear or double isn't.
 6. Do the proportion double check below.
 
 ### Changing a model that already exists
 
-New pictures of the sides mean the sides get rebuilt to match them. Compare every view first and list all the differences. If a part has the wrong shape, rebuild that part. Small tweaks or new paint on the old shape won't get there. Keep the approved front as it is.
+New pictures of the sides mean the sides get rebuilt with them as the guide. Compare every view first and list all the differences. If a part has the wrong shape, rebuild that part. Small tweaks or new paint on the old shape won't get there. Keep the approved front as it is.
+
+If the model already switches shapes or paintings as it turns, don't patch it. Rebuild it as one solid model, and use its best views as extra guides.
+
+### The smooth turn check
+
+This one comes first. Run it on the first painted version, after every round and on the final file:
+
+```sh
+python3 "$SKILL_DIR/scripts/smooth_turn.py" TURN
+```
+
+It finds sudden jumps. It can't see a slow blend, so also:
+
+- Watch the whole turn at normal speed and then slowly, whole body and head. Follow the nose, one buckle, one lock of hair and one hand all the way around. Each stays the same object with the same shape. Nothing doubles, fades, slides or changes size.
+- Look halfway between the pictures' angles, at 22, 67, 112, 157, 202, 247, 292 and 337 degrees. They have to look as good as the pictures' own angles.
+- Search the model and the viewer for anything driven by the camera or turn angle. Only outlines and lighting may use it.
+- Walk and bend the model. Nothing tears, because every part is whole.
+
+### The check on all eight views
+
+Put the eight pictures and eight new renders of the current model in two folders, named by angle, and run:
+
+```sh
+python3 "$SKILL_DIR/scripts/all_views.py" PICTURES RENDERS OUT
+```
+
+The front needs 99.5%. The other seven are a guide and need 95%, which still catches a flat face, a wrong profile or missing volume. Run it for the whole body, at the first blockout, after each round and on the final file. If there are eight head pictures, run it for the head too.
+
+If a side stays under 95% only because the pictures disagree with each other, keep the solid shape, leave the number as it is and tell the user which view and why. Never add an angle trick to pass.
+
+Only the model against the painted picture for that angle counts. These don't, so never report them as a match:
+
+- The model against another render of itself, or an export against the working file.
+- The front alone, or one special pose. All eight views use the same standing pose as the pictures.
+- An average of the views, or the best one.
+- Pictures that were changed to look like the model.
 
 ### When it's done
 
-Keep a table with one row for each view: overlap, face, hair, clothes, painted detail, and what still differs. Every row has to pass. Don't stop after one round, after the front, or because it looks better than before. "Closer" isn't done. If you truly can't continue, say plainly which views don't match yet, and never call it finished.
+The turn is smooth, the front matches, and every side clearly shows the same person, clothes and details as its picture. Keep a table with one row for each view: overlap, face, hair, clothes, painted detail, and what still differs. Don't stop after one round, after the front, or because it looks better than before. If you truly can't continue, say plainly what is still wrong, and never call it finished.
 
 ### Work in big steps first
 
-With pictures from every side there's little left to guess. Use them directly:
-
 1. Set up one locked camera per picture, all around the same model and floor line.
-2. Shape the model until its outline fits the picture in every camera. Do the large forms first, then the head, hair, hands and clothes. Small edits can't save a wrong large form, so rebuild it.
-3. Paint each surface from the picture that sees it most directly. Blend where two pictures meet, and make sure no paint is stretched or smeared in between.
-4. Go through the cameras one by one, always fixing the worst view next.
+2. Shape the one model until it fits in all the cameras together. Do the large forms first, then the head, hair, hands and clothes. Small edits can't save a wrong large form, so rebuild it.
+3. Paint one fixed set of textures. Take each surface from the picture that sees it most directly, and settle the places where two pictures meet in the texture itself. Make sure no paint is stretched, smeared or doubled there. The finished paint never changes with the angle.
+4. Go through the cameras one by one, always fixing the worst view next, and turn the model after each fix.
 
 ### The first look test
 
-Put each render next to its picture at normal viewing size, whole body and head. Look at it as somebody who sees it for the first time. **If anything looks wrong or different right away, it isn't ready to show.** Where the host allows it, have a fresh helper who hasn't seen the work do this look, with only the two images.
-
-- Any view below 90% outline overlap is nowhere near ready. Rebuild the part that's off.
-- Above 90% still isn't a pass. Keep going toward 100%. The usual limit of 99.5% applies, and the first look test has to pass as well.
-- Test the turn too. Nothing may look flat, smeared, broken or like another person between the pictures.
+Put each render next to its picture at normal viewing size, whole body and head, and watch the turn. Look at it as somebody who sees it for the first time. **If anything looks wrong right away, or anything jumps, it isn't ready to show.** Where the host allows it, have a fresh helper who hasn't seen the work do this look.
 
 ## Way B: with only the front
 
