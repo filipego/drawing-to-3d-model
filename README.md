@@ -82,6 +82,10 @@ A character can match the painting and still look stiff when the prop comes out 
 
 Thumbs and fingers must keep their natural size. The workflow measures each digit against the palm and checks how much remains visible in profile after posing and export. A thumb can look cut short even when its bones are unchanged. The assistant checks the pose and skin deformation before accepting the result.
 
+The [paint and outline review](painted-character-3d/references/review.md#paint-and-outline-continuity) checks for color jumps and abrupt line-weight changes across joints in close-ups, at game size and in motion.
+
+A [four-view hand sheet](painted-character-3d/references/hands.md#four-view-proportion-sheet) shows the back, thumb side, little finger side and palm at the same scale. Comparing these views at blockout and after export helps catch a flat palm or a thumb that disappears in profile.
+
 The [hand shape checks](painted-character-3d/references/hands.md#finger-taper-and-webbing) look for fingers that stay the same thickness from base to tip, ink seams across knuckles and pinching between fingers. Finger fullness follows the individual’s build and hand references. When fingertip shape changes, the workflow checks nail coverage again in motion.
 
 The [fingernail guide](painted-character-3d/references/nails.md) covers adult and child proportions, natural trims, manicures, Blender modeling and YouTube demonstrations. For adult men, the default is a short, natural trim without polish unless the artwork or brief specifies otherwise. Each nail must fit its own fingertip and stay attached through a turn and a grip.
@@ -110,6 +114,8 @@ Use **same-size, aligned sRGB PNGs** with matching pose, camera, scale and floor
 | `metrics.json` | Mask overlap, pixel counts and mean RGB error on shared foreground when available. |
 
 To inspect a region, append `--crop 100 80 350 310` and choose another output folder. These example coordinates select the same rectangle in both images, measured from the top left with the right and bottom boundaries excluded. Use `--threshold` to change the alpha cutoff from 128. Keep it consistent across revisions.
+
+For a character build or likeness revision, the [refinement loop](painted-character-3d/references/overlay.md#refinement-loop) requires at least **99.5% silhouette overlap (IoU) in each matched reference view**. The assistant keeps correcting and rendering, changes approach if progress stalls and tracks the best version with a persistent goal where available or local notes otherwise. A blocked or unmeasurable view stays incomplete. Face, paint, hand detail and movement still need visual review.
 
 **A score cannot approve a model.** A silhouette can overlap perfectly while the eyes point in different directions. Inspect the actual images and motion. The helper only compares two images and cannot judge hidden geometry or certify likeness.
 

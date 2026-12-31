@@ -45,7 +45,8 @@ def main():
              "difference":C.difference(left,right)}
     report = dict(reference=args.reference.name, render=args.render.name,
                   size=a.size, crop=args.crop, threshold=args.threshold,
-                  iou=None, shared_rgb_mae=None)
+                  iou=None, shared_rgb_mae=None, minimum_iou=0.995,
+                  silhouette_check="crop_only" if args.crop else "unverified")
     if valid:
         m,n = masks
         shared = C.darker(m,n)
@@ -54,6 +55,8 @@ def main():
         both,miss,over = [im.histogram()[255] for im in (shared,missing,extra)]
         total = both+miss+over
         report.update(shared=both, missing=miss, extra=over, iou=both/total if total else None)
+        if not args.crop and total:
+            report["silhouette_check"] = "threshold_met" if both*1000 >= total*995 else "revise"
         if both:
             delta = C.difference(a.convert("RGB"),b.convert("RGB"))
             report["shared_rgb_mae"] = sum(ImageStat.Stat(delta,shared).mean)/3

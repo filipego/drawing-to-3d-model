@@ -45,3 +45,11 @@ python3 scripts/check_surface.py before.glb after.glb
 ```
 
 The JSON lists added, missing and changed meshes. Exit code 0 means the named triangle surfaces match exactly in mesh-local coordinates. A difference returns 1 with a report. Treat errors or absent reports as unverified. After an intentional edit, compare the changed list against the intended regions. A paint-only pass should leave the surface unchanged. Reordered triangles and duplicate vertices at UV seams are allowed. Tiny rounding changes and retriangulation can flag a difference. This check ignores winding, transforms, materials, normals, UVs, skinning and morph targets. Check those independently, then compare actual poses in the engine.
+
+## Paint and outline continuity
+
+- At every visible join, compare the final render at game scale and close up. Include the forearm to wrist to hand, neck to face, ankles, modular clothing and mechanical parts. Preserve intentional seams, cuffs, paint boundaries and changes of material.
+- Inspect the front, profiles and shadow side with the same pose, camera, lighting and color transform. Check a neutral unlit pass and an ink-free pass to isolate geometry, painted color and outlines. Verify texture versus vertex color, color space, normals, material settings and painted light direction before changing scene lighting.
+- For continuous skin, compare neighboring samples on the same plane on both sides of the join. Match highlights and shadows separately. Blend locally across a narrow region that follows the joint. Preserve the skin tone, painted form, brushwork and nail contrast. Avoid flat color bands, visible seams and shading that slides during rotation.
+- Compare the outer contour with neighboring forms. If a thick arm meets faint fingers, test a softer forearm, a stronger hand and a gradual taper. Pick the treatment that connects the silhouette while preserving finger gaps and delicate nail edges. Keep values character-specific.
+- Repeat the matched comparison in the target viewer during the full turn, wrist twist, walk and contact poses. Check for flicker, double outlines or a visible jump. Record whether the fix lives in the asset or the viewer. Retest any other required export path independently.

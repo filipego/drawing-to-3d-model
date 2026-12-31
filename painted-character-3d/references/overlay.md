@@ -31,6 +31,14 @@ Follow the user’s recorded choice for each flagged feature. If they chose the 
 
 A verified, user-approved correction counts as intentional. Preserve it through later fitting, explain it briefly at delivery and avoid claiming pixel identity. Investigate any unrelated drift under the usual likeness rules.
 
+## Refinement loop
+
+1. Record the requested scope, matched reference views, camera settings, mask source, milestone checks and what counts as done. Use the host’s goal feature when available. Reuse a relevant active goal and preserve unrelated goals. If unavailable, save the same criteria and progress in the working notes. Never imply work continues after the session unless it actually does.
+2. Compare each complete registered view independently. Require shared foreground pixels divided by the union to be at least 0.995, before rounding. The helper reports a silhouette decision only. A 96% or 97% result requires another pass. Never average views, substitute a crop, pad the background, warp the view, or change thresholds to pass. Validate masks visually. If alpha is unusable, obtain a clean render mask and trace or segment the original faithfully. If no trustworthy comparison can be made, mark the view unverified. Do not invent a score.
+3. Inspect the largest visible mismatch and the highest-impact identity detail. Record the cause, fix the model or pose, render again at the locked camera, inspect the overlay and remeasure. Compare the face, hands, nails, outline, hair, color and clothing even above the threshold. Retest other angles and motion. Keep the best verified revision and revert regressions.
+4. If a method stalls, change the approach. Check registration and pose before proportions, inspect geometry without paint, isolate weights and outlines, then research the specific issue or rebuild the failing region if authorized. Continue in the same task. A progress report or a plan alone does not finish it.
+5. Preserve the best revision, per-view scores, residuals, failed approaches and next concrete test at each checkpoint. Resume from that evidence after interruptions. Stop incomplete only on user direction or a concrete constraint that prevents further authorized progress, such as incompatible approved references after pose and camera checks. Finish independent work first. State the blocker and smallest decision or input needed. Never quietly lower the threshold or override approved anatomy. A review-only request reports findings without changing a model.
+
 ## Required decision before presentation
 
 For every approved view, inspect the actual half-opacity overlay, toggle between layers and inspect the difference image. Generating files alone does not count. Check the whole figure and matching crops of the face, hair, hands, clothing, footwear and signature details. Recheck color, paint, line weight and expression with the overlay hidden. Confirm the model renders independently with reference planes disabled.

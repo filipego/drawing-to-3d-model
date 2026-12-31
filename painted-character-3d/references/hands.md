@@ -22,6 +22,21 @@ Save the approved model, rig, paint, animations and contacts. Capture a matched 
 4. Shape a transverse arch across the palm, with a shallow cup, raised pads and a distinct mobile thumb base and web. Preserve the volume from the edge view. Give each digit its own length, thickness, joint spacing and natural gaps. Stagger knuckle heights and fingertip endpoints.
 5. Establish a relaxed cascade. Start with a softer bend in the index and increase the curl toward the little finger. Vary the middle and tip joints individually. Avoid straight parallel fingers, cloned bends, rigid spacing and a splayed fan. Check the silhouette during a rough turn before finishing the skin.
 
+## Four-view proportion sheet
+
+At blockout and after export, capture each hand separately in a comfortably open measurement pose. Lock the pose and orthographic scale. Orbit around the wrist-to-middle-knuckle axis. Align the wrist center and baseline across all four panels, fingertips up. Label the character’s left or right. Never stretch a panel, mirror one profile to create the other or count a cuff as palm length.
+
+| Panel order | Compare |
+| --- | --- |
+| 1. Back | Wrist width, palm breadth across the knuckles, staggered joint heights, finger taper and nail coverage |
+| 2. Thumb side | Thumb base depth, opposition, visible tip reach relative to the index knuckle and wrist alignment |
+| 3. Little finger side | Palm thickness and cup, outer edge, little finger offset, overlapping fingertips and pad depth |
+| 4. Palm | Thumb mound, web depths, pad volume, gaps and the arc across the finger bases |
+
+Carry guides for the wrist, middle knuckle and fingertip heights across the sheet. For revisions, overlay each panel on its matching baseline. Verify any apparent shortening against the 3D joint chain and adjacent angles. Use the character’s actual hand references for proportions. Mechanical hands can illustrate the camera setup. Their pivots, shell gaps and cuff dimensions apply only to the corresponding design.
+
+Restore the relaxed pose and repeat the turn and contact checks. Keep the open measurement pose separate from idle animation.
+
 ## Mandatory digit measurements
 
 1. Before detailing, compare each hand with real hands of similar build in an open pose and a relaxed pose. Use matched front, side and oblique views at the same scale. Record palm length and width, each digit’s joint positions, segment lengths, pad thickness and tip shape. Compare each finger with its neighbors and palm. Check the thumb’s distinct base, web, two phalanges and tip reach relative to the index knuckle. Preserve individual variation and approved mechanical designs. Avoid universal ratios.

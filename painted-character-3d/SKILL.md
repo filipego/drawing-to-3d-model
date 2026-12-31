@@ -7,9 +7,13 @@ description: Build, refine, rig or animate a 3D character from generated concept
 
 ## Mandatory before showing any model
 
+**Keep revising until the likeness passes.** For character builds and likeness revisions, set a completion goal before modeling. Require at least **99.5% silhouette intersection over union (IoU) on every matched reference view**, plus verified visual likeness, the full turn and required motion checks. When the host supports a persistent task goal, use it within the authorized scope. Otherwise maintain a project-local progress record and resume it on continuation. Follow [the refinement loop](references/overlay.md#refinement-loop) after every failure. A low score, stalled approach, elapsed effort or iteration count never completes the task. Keep working while a useful authorized correction remains. Respect user stops and genuine blockers. Never claim a percentage for overall likeness.
+
 **Inspect the source before any modeling, including the first blockout or revision.** Use the [ear and neck checks](references/model.md#ear-and-neck-checks). If ear placement or neck proportions look questionable after accounting for pose, ask the user whether to match the image exactly or correct the specific feature. Wait for their choice before building or editing the model. Only ask about flagged features and respect any decision already given. If neither is flagged, proceed without asking. Record the choice and verify it at blockout and after export.
 
-**Review hand shape and nails together.** Check [finger taper and webbing](references/hands.md#finger-taper-and-webbing) with final outlines enabled. Reject cylindrical fingers, dark seams across knuckles and undersized nail beds. Match fullness to the individual’s build, palm, wrist and reference. If the user requests slimmer fingers, preserve joint lengths and refit each nail to the revised pad.
+**Check [paint and outline continuity](references/review.md#paint-and-outline-continuity) across visible joins.** Inspect both lit and shadow sides at close range and game size, including moving wrists. Preserve intentional material changes.
+
+**Review hand shape and nails together.** Make a [four-view proportion sheet](references/hands.md#four-view-proportion-sheet) for each hand at blockout and after export. Check [finger taper and webbing](references/hands.md#finger-taper-and-webbing) with final outlines enabled. Reject cylindrical fingers, dark seams across knuckles and undersized nail beds. Match fullness to the individual’s build, palm, wrist and reference. If the user requests slimmer fingers, preserve joint lengths and refit each nail to the revised pad.
 
 **Check every exposed fingernail.** Follow the [nail guide](references/nails.md) from blockout through export. Fit each plate to its own fingertip. Check profiles, surface attachment and nail contact during motion before delivery.
 
