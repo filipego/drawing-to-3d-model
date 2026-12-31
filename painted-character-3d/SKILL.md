@@ -5,6 +5,20 @@ description: Build, refine, rig or animate a 3D character from generated concept
 
 # Painted character in 3D
 
+## Keep the screen free
+
+Never take over Filipe's screen while working on a model. Do all the work in the background. Only open a window when Filipe asks to see something.
+
+- Always run Blender in the background with `blender -b file.blend --python script.py`.
+- For every Godot render, test or video, use the bundled [background runner](scripts/run.sh). Keep [listener.py](scripts/listener.py) beside it. Set `SKILL_DIR` to the directory containing this SKILL.md, independent of the project. The helper uses the GPU on macOS and requires zsh, Python 3 and Godot at `/Applications/Godot.app`. Set the size as needed.
+
+  ```sh
+  SIZE=1200x1200 zsh "$SKILL_DIR/scripts/run.sh" --path "/path/to/project" res://Scene.tscn
+  ```
+
+- Have the scene or script save its own images or frames and quit when finished. Never use Godot’s `--headless` for pictures because it disables rendering. If the helper fails, keep the screen free and diagnose the failure without launching a visible window.
+- Inspect saved images by reading the files directly. Do not open a viewer or bring an application to the foreground.
+
 ## Mandatory at every step
 
 **Before each workflow step, subtask and correction**, reopen this SKILL.md, [the stage checks](references/turnaround.md#checks-at-every-step) and the linked guides for that work. Do this again after a resume, context reset or handoff. Identify the current revision, the last verified step and what must be visible to pass this one. A prior read or summary cannot clear a step.
