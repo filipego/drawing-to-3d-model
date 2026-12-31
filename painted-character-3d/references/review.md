@@ -36,9 +36,18 @@ Copy into working notes and fill only applicable rows.
 
 Keep numerical tolerances tied to character scale, intended stretch and visible pixel error. Report unresolved differences plainly. Preserve earlier approvals and promote only reusable findings into shared guidance.
 
+## Revision checks
+
+1. **Set the baseline before editing.** Keep the approved source, exported asset, front painting and rendered clips intact. Work on a copy. Record the requested changes, allowed parts and shared dependencies. Preserve the last approved appearance per pose. If approval is unclear, keep the supplied starting version as a separate baseline and label it accurately.
+2. **Contain the change.** Isolate shared materials, shaders and rig controls before editing them. Compare the source and export against the baseline after each pass. Run the surface check below when supported. Otherwise compare evaluated geometry in the authoring tool. Also check transforms, normals, UVs, textures, shader code and parameters, weights, joints, constraints, shape keys, animation curves, timing and runtime overrides. Automate these diffs where possible. Review every difference against the allowed parts. Restore unrelated changes in the working copy, then repeat the checks.
+3. **Compare identical shots.** Render before and after in the delivery engine with the same camera, lighting, pose, scale and time. Include the approved front pose with props and a separate relaxed front. Compare each with its own baseline and the applicable original painting. Inspect color and detail inside the silhouette, including facial hair, cloth folds, stitching, shadows and outlines. Check the full body at game scale and affected areas at full resolution.
+4. **Check the angles between poses.** Inspect a continuous turn, both profiles and the views just behind each ear. Review the ear rim and lobe, hairline, brow, eyelids, nose, lips, facial hair, neck and collar. Look for slivers, gaps, disconnected contours, texture stretching and visible intersections. Trace both wrists and knees through their clothing. Use unlit and outline-free views to isolate faults, then verify with final paint and ink. A single contact point cannot establish a natural anatomical join.
+5. **Check animation separately.** Play each affected performance alongside its baseline at normal speed. Step through transitions, peak bends, abrupt changes and the loop. Inspect close-ups at matching times. Check hair roots and ties relative to the skull, loose ends through follow-through, cloth layers during movement and grip contact. Compare motion between consecutive frames locally on each affected part. A smooth standing turn, constant frame rate or unchanged rest mesh cannot clear a moving pose.
+6. **Keep evidence and stop regressions.** Record matched frame paths, changed parts, measurements, visual findings and untested cases. Separate pre-existing defects from new ones. A visible regression blocks release even if numerical checks pass. Restore the last verified state of affected parts and retry the scoped edit. Never mark a check passed based on a different pose, revision or region.
+
 ## Did an export silently change the surface?
 
-For two uncompressed GLB 2.0 files with unique mesh names, embedded positions and triangle lists, run the optional local check from the skill directory with Python 3 and NumPy.
+For two uncompressed GLB 2.0 files with unique mesh names, embedded positions and triangle lists, run the required local check from the skill directory with Python 3 and NumPy.
 
 ```sh
 python3 scripts/check_surface.py before.glb after.glb
