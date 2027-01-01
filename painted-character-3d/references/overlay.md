@@ -1,5 +1,6 @@
 # Register once, compare repeatedly
 
+**Scope.** Tracing, registration, masks, differences, overlays and scores in this guide apply only to the approved front. Use [unblended depth guides](../SKILL.md#front-lock-and-depth-guides) for profiles and intermediate angles. The back follows the same rule. Never overlay a rear reference.
 At blockout, near completion and after export, save the original, render, camera settings, pose and revision. Keep reference left, render right. For a painted action pose, make a dedicated pose and include the correct props. Keep a separate relaxed rig pose. Exclude scenery, guides, shadows and overlays from both masks. Preserve holes between fingers and curls. Check transparency against black and white. A painted checkerboard is opaque.
 
 ## Match the camera
@@ -8,13 +9,24 @@ At blockout, near completion and after export, save the original, render, camera
 - Set uniform scale from the approved height with the same endpoints. For a square-pixel portrait camera using vertical fit, world height in frame equals subject height in world units times canvas height divided by subject height in pixels. Confirm with a render. Translate the planted sole and a stable horizontal landmark into register. Use a third landmark to detect error. Do not stretch axes, align each feature separately or auto-fit each new bounding box.
 - If all edges double in the same direction, check registration. Opposing drift above and below the anchor suggests scale. A near hand too large with the far hand too small suggests lens or pose. Once calibrated, freeze the camera. If the camera must change, re-render the baseline too.
 
+## Authorized differences
+
+For a [user-approved change to anatomy](../SKILL.md#authorized-anatomy-corrections), retain the original unmasked comparison. Identify the intended feature and its occlusion changes. Compare the rest of the face and body independently for regressions. Do not fit the feature back to an acknowledged error to improve a score. Record the user's decision, version and revised front separately. A candidate cannot be its own approval reference.
+
+## Side-by-side shape review
+
+1. **Start with two unobstructed views.** Place the approved source on the left and a fresh render of the assembled model on the right. Use the registered camera, pose, scale, floor and canvas. No transparency blending, outlines, tracing or masks in this pair. Judge the whole figure at full resolution and at game size. Record where it reads taller, wider, heavier, stiffer or differently balanced before looking at the overlay.
+2. **Scan from top to bottom.** Make overlapping paired crops covering the whole character, including both sides, attachments, gaps and the ground. Use identical crop coordinates and magnification in each pair. Never recenter or resize one part to fit. Inspect face and hair, neck, every garment and fastening, arms, hands, held or hanging objects, legs and footwear. Include neighboring parts so a locally plausible piece cannot hide a bad fit. Review other angles separately, without aligning, fitting, tracing or blending guides.
+3. **Write down the differences.** For each region compare the entire form, apparent bulk, proportions, slope, curvature, thickness, interior relief, how much of each layer is exposed, and how the parts meet. Check a whole assembly such as lower leg, ankle, heel, shoe opening, toe, sole and floor together. Measure both ends of a discrepancy. An aligned upper edge can still hide too much height below it. Mark inferred depth and separate it from observed shape.
+4. **Diagnose, correct and repeat.** Now use the overlay, difference view, individual masks, depth sections and obliques to locate the cause. Fix the shared mesh or pose as appropriate. Reopen the saved assembly and repeat the unblended comparison against the original, with the previous version available as a regression check. Save the full pair, matching regional pairs and a record of observed, corrected and outstanding differences. Generating the files alone does not count as visual inspection. An unexplained shape difference stays open even when alignment scores pass.
+
 ## Compare
 
 In an editor, stack the render over the original at half opacity. Blink the top layer, inspect Difference mode and toggle back to normal color. Or use Python 3 with Pillow installed in an isolated environment. From the skill folder, substitute your own paths and a fresh output directory.
 
 ```sh
-python3 scripts/overlay.py original.png render.png checks/v1
-python3 scripts/overlay.py original.png render.png checks/v1-face --crop 100 80 350 310
+python3 scripts/overlay.py --view front original.png render.png checks/v1
+python3 scripts/overlay.py --view front original.png render.png checks/v1-face --crop 100 80 350 310
 ```
 
 Use same-size sRGB PNGs. Crop coordinates run from top left to exclusive bottom right and apply to both. The helper preserves registration. Inspect pair.png, overlay.png and difference.png on neutral gray. For usable alpha masks, silhouette.png shows missing shape in red and excess in cyan. Black includes both shared shape and empty space. metrics.json reports pixel counts, intersection divided by union and mean absolute RGB channel error on shared foreground in 8-bit values. Null means unavailable. Opaque inputs still give visual comparisons. Check masks manually for stray marks and use the same --threshold across revisions (default 128). Color error includes lighting and stroke changes.
@@ -39,13 +51,30 @@ Before locking the front, compare matched close-ups of the original, the unpaint
 
 Save the local comparison and record the largest mismatch for each feature. Wrong direction, missing layers, misplaced bends, changed gaps or extra ridges block approval even when the part mask matches. Correct the geometry, then repeat the local and overall checks after depth edits and after returning from motion to neutral.
 
+## Two-way comparison
+
+Use this check at every gray revision, before any paint. Work from the unaltered drawing in the locked camera. Inspect each connected assembly as a whole and then each of its pieces at the same magnification.
+
+1. **Drawing to mesh.** Follow the outside and inside boundaries all the way around. Trace each opening, gap, return, folded surface and connector. Follow the attachment from one end through every intermediate link to the other end. Record what fills the opening, what passes behind, and what remains visible in front.
+2. **Measure each occurrence.** Give each repeated part a separate identity even when it shares a mesh. Record its width, height, thickness, curvature, angle and spacing. Compare the relative sizes, gaps and order with the drawing. Verify the difference between consecutive pieces before reusing geometry.
+3. **Mesh to drawing.** Hide the painting and account for every visible projection, bar, prong, ridge, extra edge and hole in the rendered gray model. Toggle the drawing back on. Remove invented forms. Keep inferred support behind visible surfaces and mark ambiguous details as unresolved.
+4. **Verify correspondence.** Compare each complete visible region to its own trace in both directions. Inspect missing and excess areas separately. Check the gray surface and the plain part pass beside the source, plus both obliques for thickness and contact. Matching a sample to the nearest edge anywhere in a group can pair unrelated parts. Never use samples, a score or an overlay alone as evidence of a pass.
+5. **Recheck the assembly.** Record the evidence for each occurrence and unresolved differences in both directions. After every change inspect the connected pieces and the whole figure again. Any unchecked or conflicting feature stays open and blocks paint.
+
+## Verify relief and retest the assembly
+
+1. **Read the source before judging the mesh.** Mark each crest, hollow, flat transition, overhang, opening and contact. Follow the feature from its start through the deepest or highest point to where it fades. Check neighboring surfaces on both sides. Distinguish a cast shadow from a crease with other views and material context. Record uncertain depth as inferred.
+2. **Test the direction of the bend.** Hide paint and reference planes. Inspect the assembled gray model at the locked camera and from both obliques under light from opposite sides. Take depth sections across the feature near its start, middle and end. Compare the middle with the surrounding surface on either side, allowing for the larger body's curvature. A valley should recede, a ridge should project. Inspect the complete form for reversed relief, sharp spikes, unwanted bulges and crossing folds. Correct geometry even if the outer edges coincide.
+3. **Count what is visible.** Verify every repeated layer individually and together at close range and at game scale. Follow the overlap order and the gap or contact between layers. Two modeled wraps that read as a single crossing fail. For a joint, distinguish the visible bony landmark from the pivot inside it. Check the contour below the landmark, the bend axis, contact and return to rest.
+4. **Keep a revision record.** For every region record the source crop, expected form, observed form, evidence, revision and result (open, failed or verified). Inspect the entire figure for other instances of each fault. The user's examples are a starting point. A correction in isolation stays open until it is applied to the assembled file, saved, reopened and checked against its neighbors, the original, the full turn and the affected motions. Recheck previously accepted parts. If any check fails, continue the refinement loop. Report a study as a study and reserve completion for the verified scope.
+
 ## Compare each physical part
 
 Before blockout, inventory the elements in the approved drawing. Trace them at original resolution over the large gray masses for each stage. Give every visible physical feature its own entry, including repeated items and the gaps between them. Mark which edge belongs to which surface and which part passes in front. Separate physical forms from color, motifs, painted light and cast shadows. Keep the original visible beside the traces. Never derive the target from the model itself.
 
 1. Record left and right separately. Measure locations, widths, heights, tilt, spacing, curve changes and counts. Trace internal boundaries such as the opening between chin and scarf, individual straps and each buckle bar, trouser folds against coat lining, and the toe cap against the boot. Mark uncertain or hidden depth as inferred.
 2. From the registered camera, render the actual visible surfaces in neutral gray and a separate flat ID pass. Give each physical part or region a distinct solid color in this diagnostic pass only. Keep occlusion intact. Compare its visible mask to the corresponding trace. A part hidden behind another surface must not pass just because it exists in the file.
-3. Inspect the half-opacity overlay, differences, then the gray image alone. Check silhouettes within the body, negative spaces, gaps, layer order and each landmark. Examine folds, sockets and curved surfaces in soft light, grazing light and near-front views from both sides. Use sections or depth views to verify thickness, clearance, bends and contact. A flat ID mask cannot prove volume.
+3. On the front, inspect the half-opacity overlay, differences, then the gray image alone. Check silhouettes within the body, negative spaces, gaps, layer order and each landmark. Examine folds, sockets and curved surfaces in soft light, grazing light and near-front views from both sides. Use sections or depth views to verify thickness, clearance, bends and contact. A flat ID mask cannot prove volume.
 4. Record one result per feature. A missing, doubled, buried, floating, wrongly angled or visibly misshapen part fails even with a perfect whole-body mask. Fix its geometry, retest the neighboring parts, then check the complete front and rotation again. Keep the full-image thresholds and all other checks.
 
 `feature and side | art trace | visible mesh region | count and measurements | path, bends, taper and gaps | opening and overlap | depth and contact | evidence | pass or correction`
@@ -64,7 +93,7 @@ Keep camera, crop, pose, expression, scale and landmark registration identical. 
 
 Trace residuals in order of impact. Compare head, negative spaces, shoulder slope and stance, then lids, mouth corners, wrist creases, finger gaps, hems, curl hooks and sole thickness. Record region, direction, size in pixels, suspected cause, change and retest. For example, a red strip above a cuff and cyan below may mean a low cuff. Check the wrist center before shortening the arm. A black silhouette with a doubled pupil calls for a face check.
 
-When side and back pictures exist, get the front right first, face included. Then fit the same shape to the sides and back as guides while the front stays exact, and use the in-between angles of the turn as the independent check. Otherwise keep a profile or rear three-quarter out of the fit. Review it after each large correction and again in motion. If used for tuning, reserve another angle. Without independent art, judge volume, construction and continuity there and call the hidden design inferred. Always compare revisions back to the approved original.
+Once the front is locked, use the remaining pictures beside the turn to assess volume by eye. Reserve an intermediate angle for independent inspection of construction, support and continuity. If used for tuning, reserve another angle. Label inferred depth and compare every revision to the unchanged front.
 
 ## Account for anatomy corrections
 
@@ -75,18 +104,18 @@ A verified, user-approved correction counts as intentional. Preserve it through 
 ## Refinement loop
 
 1. Record the requested scope, matched reference views, camera settings, mask source, milestone checks and what counts as done. Use the host’s goal feature when available. Reuse a relevant active goal and preserve unrelated goals. If unavailable, save the same criteria and progress in the working notes. Never imply work continues after the session unless it actually does.
-2. Compare each complete registered view independently. The following threshold applies to the front and other exact targets. Use the [guide thresholds](side-views.md#the-check-on-all-eight-views) for side, back and intermediate drawings. During head work examine registered head boundaries separately and reserve whole-body scores for the assembled character. Require shared foreground pixels divided by the union to be at least 0.995, before rounding. The helper reports a silhouette decision only. A 96% or 97% result requires another pass. Never average views, substitute a crop, pad the background, warp the view, or change thresholds to pass. Validate masks visually. If alpha is unusable, obtain a clean render mask and trace or segment the original faithfully. If no trustworthy comparison can be made, mark the view unverified. Do not invent a score.
+2. Score only the complete registered front. Use the [visual review](side-views.md#the-check-on-all-eight-views) elsewhere. During head work examine registered head boundaries separately and reserve whole-body scores for the assembled character. Require shared foreground pixels divided by the union to be at least 0.995, before rounding. The helper reports a silhouette decision only. A 96% or 97% result requires another pass. Never average views, substitute a crop, pad the background, warp the view, or change thresholds to pass. Validate masks visually. If alpha is unusable, obtain a clean render mask and trace or segment the original faithfully. If no trustworthy comparison can be made, mark the view unverified. Do not invent a score.
 3. Inspect the largest visible mismatch and the highest-impact identity detail. Record the cause, fix the model or pose, render again at the locked camera, inspect the overlay and remeasure. Compare the face, hands, nails, outline, hair, color and clothing even above the threshold. Retest other angles and motion. Keep the best verified revision and revert regressions.
 4. If a method stalls, change the approach. Check registration and pose before proportions, inspect geometry without paint, isolate weights and outlines, then research the specific issue or rebuild the failing region if authorized. Continue in the same task. A progress report or a plan alone does not finish it.
-5. Preserve the best revision, per-view scores, residuals, failed approaches and next concrete test at each checkpoint. Resume from that evidence after interruptions. Stop incomplete only on user direction or a concrete constraint that prevents further authorized progress, such as incompatible approved references after pose and camera checks. Finish independent work first. State the blocker and smallest decision or input needed. Never quietly lower the threshold or override approved anatomy. A review-only request reports findings without changing a model.
+5. Preserve the best revision, front score, per-view observations, residuals, failed approaches and next concrete test at each checkpoint. Resume from that evidence after interruptions. Stop incomplete only on user direction or a concrete constraint that prevents further authorized progress, such as incompatible approved references after pose and camera checks. Finish independent work first. State the blocker and smallest decision or input needed. Never quietly lower the threshold or override approved anatomy. A review-only request reports findings without changing a model.
 
 ## Required decision before presentation
 
 The following checks govern final delivery. For the earlier gray reviews, use the [three panels](#three-panel-gray-review) and check the current scope without paint.
 
-For every approved view and every checked [side or back picture](side-views.md), inspect the actual half-opacity overlay, toggle between layers and inspect the difference image. Generating files alone does not count. Check the whole figure and matching crops of the face, hair, hands, clothing, footwear and signature details. Recheck color, paint, line weight and expression with the overlay hidden. Confirm the model renders independently with reference planes disabled.
+For the approved front, inspect the half-opacity overlay, toggle the layers and inspect the difference image. Check head-to-toe pairs and details again without blending. For other angles review the complete geometry, paint and continuity side by side. Confirm the model renders independently with reference planes disabled.
 
-Keep a private record for each view with the revision, original, render, overlay, difference image, regions inspected and unresolved discrepancies. Repeat after any change affecting appearance. If a comparison is missing or an unintended visible discrepancy remains, withhold the model and all previews. No percentage authorizes presentation. Only show a verified visual match after the other requested delivery checks pass.
+Record the revision, reference, render, regions inspected and unresolved discrepancies for each view. Include the overlay and difference image for the front only. Repeat after appearance changes. Withhold final delivery until the required visual checks pass.
 
 ## Locate a silhouette error by height
 

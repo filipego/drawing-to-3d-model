@@ -6,7 +6,7 @@
 
 A front render can match the drawing while the profile reveals a flat cheek, the back has stretched paint, or a hand is missing a finger. The workflow checks four things separately.
 
-- **Likeness** — Superimpose the render on the original at 50% opacity. Inspect the outline, face, hands, colors and brushwork.
+- **Likeness** — Compare the whole figure and matching close-ups [side by side](painted-character-3d/references/overlay.md#side-by-side-shape-review) before and after edits. Then overlay only the approved front at 50% opacity.
 - **Anatomy** — Before modeling, the assistant checks ear placement and neck proportions. If either looks unusual after accounting for the pose, it asks whether to keep the drawing exactly as shown or adjust the flagged feature. It waits for your choice and uses it during the final overlay review.
 - **Volume** — Inspect both sides, the back and the transitions between them. Check geometry without paint, then watch the finished model rotate. Side and back pictures guide one solid model, so the turn stays smooth.
 - **Movement** — Follow weight, gaze, hair, feet and hands through an action. Check the exported character in the intended viewer.
@@ -96,6 +96,12 @@ The [fingernail guide](painted-character-3d/references/nails.md) covers adult an
 
 For a finished character, try “Use the painted-character-3d nail guide on this character. Refine only exposed fingernails. Preserve the hands, animation and approved design. Compare matching close-ups and check the full turn and prop contacts after export.”
 
+## Check the bare head and every attachment
+
+Inspect [skull width, depth and height](painted-character-3d/references/model.md#separate-skull-depth-from-hair-volume) with the hair hidden. Check the [ear attachment and tilt](painted-character-3d/references/model.md#place-each-ear-on-the-skull) in profile, then the distance from the scalp from above and behind. Restore the hair and accessories. Check what remains visible from the front and during a head turn. Preserve the approved front except for [explicitly authorized corrections](painted-character-3d/SKILL.md#authorized-anatomy-corrections).
+
+[Compare in both directions](painted-character-3d/references/overlay.md#two-way-comparison) to find missing parts and invented details. Count repeated pieces and follow each connector to both ends. Check whether every [fold rises or recedes](painted-character-3d/references/overlay.md#verify-relief-and-retest-the-assembly). Repeat the check on the assembled model after every fix.
+
 ## Run the overlay helper yourself
 
 The written workflow can use an image editor. For reproducible comparisons, the included script uses Python 3 and Pillow. Run these commands from the repository root on macOS or Linux. Substitute your own image paths.
@@ -104,7 +110,7 @@ The written workflow can use an image editor. For reproducible comparisons, the 
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install Pillow
-python painted-character-3d/scripts/overlay.py original.png render.png checks/v1
+python painted-character-3d/scripts/overlay.py --view front original.png render.png checks/v1
 ```
 
 Use **same-size, aligned sRGB PNGs** with matching pose, camera, scale and floor. The script preserves the alignment you give it. It refuses unequal canvas sizes and requires a new output directory for each run. Use genuine transparent backgrounds for silhouette measurements.
@@ -119,13 +125,13 @@ Use **same-size, aligned sRGB PNGs** with matching pose, camera, scale and floor
 
 To inspect a region, append `--crop 100 80 350 310` and choose another output folder. These example coordinates select the same rectangle in both images, measured from the top left with the right and bottom boundaries excluded. Use `--threshold` to change the alpha cutoff from 128. Keep it consistent across revisions.
 
-For a character build or likeness revision, the [refinement loop](painted-character-3d/references/overlay.md#refinement-loop) requires at least **99.5% silhouette overlap (IoU) from the front**. Side and back pictures are guides. The 90 degree sides and the back need 95%, the angles in between 90%. The assistant keeps correcting and rendering, changes approach if progress stalls and tracks the best version with a persistent goal where available or local notes otherwise. A blocked or unmeasurable view stays incomplete. Face, paint, hand detail and movement still need visual review.
+For a character build or likeness revision, the [refinement loop](painted-character-3d/references/overlay.md#refinement-loop) requires at least **99.5% silhouette overlap (IoU) from the front**. Only the registered front is scored. Never trace, overlay, fit or score side, oblique or rear guides. The assistant keeps correcting and rendering, changes approach if progress stalls and tracks the best version with a persistent goal where available or local notes otherwise. A blocked or unmeasurable view stays incomplete. Face, paint, hand detail and movement still need visual review.
 
 **A score cannot approve a model.** A silhouette can overlap perfectly while the eyes point in different directions. Inspect the actual images and motion. The helper only compares two images and cannot judge hidden geometry or certify likeness.
 
 ## Use side and back pictures as a guide
 
-The character has to look like the pictures all the way around. That's different from matching each picture. Pictures of the sides and back help a lot, but they never agree with each other perfectly. A model that tries to copy every one of them ends up changing its shape or paint as it turns, so it jumps from picture to picture and tears when it moves. The skill builds [one solid model](painted-character-3d/references/side-views.md) with one shape and one paint, and takes from each picture what it shows best. The front stays the exact target. The two sides and the back guide the profile, hair, clothes and body. Use halfway angles to catch errors in depth and attachment. The result should look like [one real 3D person](painted-character-3d/SKILL.md#the-goal-one-real-3d-person).
+The character has to look like the pictures all the way around. That's different from matching each picture. Pictures of the sides and back help a lot, but they never agree with each other perfectly. A model that tries to copy every one of them ends up changing its shape or paint as it turns, so it jumps from picture to picture and tears when it moves. The skill builds [one solid model](painted-character-3d/references/side-views.md) with one shape and one paint, and takes from each picture what it shows best. Keep the approved front fixed except for changes you authorize. The two sides and the back guide the profile, hair, clothes and body. Use halfway angles to catch errors in depth and attachment. The result should look like [one real 3D person](painted-character-3d/SKILL.md#the-goal-one-real-3d-person).
 
 Two scripts help check this. They need Pillow and NumPy, and the first one needs ffmpeg to read a video.
 
@@ -135,7 +141,7 @@ python painted-character-3d/scripts/smooth_turn.py name-turn.mp4
 python painted-character-3d/scripts/all_views.py pictures renders checks/sides
 ```
 
-`smooth_turn.py` finds sudden jumps in the 360° turn. It can't see a slow blend between two shapes, so watch the turn as well. `all_views.py` compares eight pictures with eight renders, named `000.png` to `315.png` in steps of 45.
+`smooth_turn.py` finds sudden jumps in the 360° turn. It can't see a slow blend between two shapes, so watch the turn as well. `all_views.py` compares eight pictures with eight renders, named `000.png` to `315.png` in steps of 45. It writes unblended pairs to `sides.png` and a review checklist to `sides.json`. Inspect each pair visually and record any unresolved differences.
 
 ## Check a GLB revision locally
 

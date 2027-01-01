@@ -33,7 +33,7 @@ At blockout and after export, capture each hand separately in a comfortably open
 | 3. Little finger side | Palm thickness and cup, outer edge, little finger offset, overlapping fingertips and pad depth |
 | 4. Palm | Thumb mound, web depths, pad volume, gaps and the arc across the finger bases |
 
-Carry guides for the wrist, middle knuckle and fingertip heights across the sheet. For revisions, overlay each panel on its matching baseline. Verify any apparent shortening against the 3D joint chain and adjacent angles. Use the character’s actual hand references for proportions. Mechanical hands can illustrate the camera setup. Their pivots, shell gaps and cuff dimensions apply only to the corresponding design.
+Carry guides for the wrist, middle knuckle and fingertip heights across the sheet. For revisions, compare each panel beside its baseline and overlay only the approved front. Verify any apparent shortening against the 3D joint chain and adjacent angles. Use the character’s actual hand references for proportions. Mechanical hands can illustrate the camera setup. Their pivots, shell gaps and cuff dimensions apply only to the corresponding design.
 
 Restore the relaxed pose and repeat the turn and contact checks. Keep the open measurement pose separate from idle animation.
 
@@ -86,5 +86,5 @@ Move from rest into a reach by aiming the palm and shaping the opening for the o
 - Inspect each hand from front, rear, both profiles, front and rear three-quarter angles, above and below. Move a limb temporarily for diagnosis if the body hides a digit, then restore the actual pose. Distinguish natural occlusion from missing or fused fingers.
 - Watch the complete 360° turn twice, once with close-ups of both hands and once at full-body game scale. Inspect the loop seam, passing silhouettes and transitions between angles. Repeat in the exported viewer. A sheet of selected angles cannot establish continuous behavior.
 - Scrub idle, walk reversals, approach, first touch, loaded grip, release and recovery. Check finger intersections, thumb collisions, wrist pinching, knuckle collapse, cuff seams, clothing penetration and prop collisions on the evaluated surfaces. Separate deliberate contact from penetration.
-- For revisions compare matched before-and-after renders at the same camera, pose, light and time. Overlay every applicable approved drawing at half opacity. Verify that likeness, paint, proportions, rig behavior and existing interactions survived. Record left and right results, faults, repairs and retests.
+- For revisions compare matched before-and-after renders at the same camera, pose, light and time. Overlay only the approved front at half opacity. Keep angle guides beside the renders. Verify that likeness, paint, proportions, rig behavior and existing interactions survived. Record left and right results, faults, repairs and retests.
 - Withhold completion and presentation until every hand reads convincingly through the whole turn and tested movements. Missing evidence remains an open check. Keep working until they pass.

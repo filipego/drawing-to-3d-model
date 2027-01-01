@@ -1,4 +1,4 @@
-"""Compare two registered images without fitting or resampling either."""
+"""Compare the registered approved front with its front render. Only the front may be overlaid."""
 import argparse
 import json
 from pathlib import Path
@@ -16,6 +16,7 @@ def matte(im):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--view", required=True, choices=["front"], help="Confirm this pair is the approved front. Inspect all other angles side by side.")
     p.add_argument("reference", type=Path)
     p.add_argument("render", type=Path)
     p.add_argument("out", type=Path, help="new directory")

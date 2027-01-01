@@ -25,7 +25,7 @@ During bending, check the exposed plate separately from its tucked edge and unde
 
 ## Mandatory nail check
 
-- Compare matched before and after close-ups from the back of the hand, both profiles, fingertip end, palm and oblique angles. Overlay any usable nail reference. Rotate through 360° at close range and game scale. A nail hidden by perspective can be correct. Verify it on the isolated digit.
+- Compare matched before and after close-ups from the back of the hand, both profiles, fingertip end, palm and oblique angles. Overlay only the approved front. Inspect other nail references separately. Rotate through 360° at close range and game scale. A nail hidden by perspective can be correct. Verify it on the isolated digit.
 - Check a section through the center and both side margins. The buried underside and root of a closed mesh are expected. Inspect the exposed face separately for disappearing patches, skin breaking through, gaps or flickering. Never judge fit by counting all vertices inside the finger.
 - Include nail geometry explicitly in collision checks. Exclude intentional bed attachment only. Test neighboring fingertips, thumb opposition, clothing, props and palm during open hand, relaxed idle, walk, fist, grasp and release. Preserve existing contact timing. Check the free edge at maximum curl and scrub adjacent frames.
 - Record each hand and any untested poses. Block completion on missing, misplaced, floating, clipping or visually oversized nails. Confirm unchanged finger dimensions and approved gestures after export.
