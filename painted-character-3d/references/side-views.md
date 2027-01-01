@@ -101,7 +101,7 @@ Outlines and lighting may react to the camera as in any drawn style, as long as 
 
 1. Keep all the pictures beside the model from the first blockout. Match crown, eyes, nose base, chin, shoulders, waist, knees and soles in height.
 2. Before shaping or painting a side, open its picture again. Take its shapes, profile, hair, clothes, folds and details from it. Don't flatten it, simplify it or keep an old wrong shape because it's already there.
-3. Render the model at the same angle, pose, height and scale. Lay it over the picture at half opacity with the [overlay procedure](overlay.md), first in plain gray and then painted. Do this for all the views, for the whole body and for the head up close.
+3. Render the model at the same angle, pose, height and scale. Lay it over the picture at half opacity with the [overlay procedure](overlay.md), in plain gray. Do this for all the views, for the whole body and for the head up close. After the [gray turn passes](turnaround.md#before-the-first-paint), repeat on the painted model.
 4. Fix the biggest difference in the one shared shape. Then check the neighboring views, the front and the turn, because every change shows from all sides.
 5. **When two pictures disagree,** the front wins, then what a real body and real clothes would do. Choose one shape that sits believably between them. Small differences from the pictures are fine. A jump, tear or double isn't.
 6. Do the proportion double check below.
@@ -114,7 +114,7 @@ If the model already switches shapes or paintings as it turns, don't patch it. R
 
 ### The smooth turn check
 
-This one comes first. Run it on the first painted version, after every round and on the final file:
+Begin on the unpainted model. Run this check on the complete gray turn before any paint, after each round, on the first painted version and on the final file.
 
 ```sh
 python3 "$SKILL_DIR/scripts/smooth_turn.py" TURN
@@ -153,8 +153,8 @@ The turn is smooth, the front matches, and every side clearly shows the same per
 ### Work in big steps first
 
 1. Set up one locked camera per picture, all around the same model and floor line.
-2. Shape the one model until it fits in all the cameras together. Do the large forms first, then the head, hair, hands and clothes. Small edits can't save a wrong large form, so rebuild it.
-3. Paint one fixed set of textures. Take each surface from the picture that sees it most directly, and settle the places where two pictures meet in the texture itself. Make sure no paint is stretched, smeared or doubled there. The finished paint never changes with the angle.
+2. Verify each part of the [gray front](overlay.md#compare-each-physical-part). Fit one continuous volume around the locked front using the other cameras as guides. Do the large forms first, then the head, hair, hands and clothes. Small edits can't save a wrong large form, so rebuild it.
+3. Complete the [unpainted rotation checks](turnaround.md#before-the-first-paint) first. Then paint one fixed set of textures. Take each surface from the picture that sees it most directly, and settle the places where two pictures meet in the texture itself. Make sure no paint is stretched, smeared or doubled there. The finished paint never changes with the angle.
 4. Go through the cameras one by one, always fixing the worst view next, and turn the model after each fix.
 
 ### The first look test
@@ -163,7 +163,7 @@ Put each render next to its picture at normal viewing size, whole body and head,
 
 ## Way B: with only the front
 
-Work as this skill always has. Design the sides and back yourself from the front, anatomy and research, following [model](model.md) and the [360° inspection](turnaround.md). Hold them to the same standard as the front, and do the same proportion double check. Say plainly in the report that the sides are invented.
+Use the same [gray front and turn checks](turnaround.md#before-the-first-paint) before paint. Design the sides and back yourself from the front, anatomy and research, following [model](model.md) and the [360° inspection](turnaround.md). Hold them to the same standard as the front, and do the same proportion double check. Say plainly in the report that the sides are invented.
 
 ## Proportion double check
 

@@ -44,13 +44,17 @@ Before detailing either arm, complete the [hand blockout and rest checks](hands.
 
 ## Build the volume
 
-1. Set scale, axes, floor and camera. Establish a neutral bind pose with space for skinning, then pose a duplicate or controls to the source. Start from pelvis, rib cage, skull and feet. Block negative spaces under arms, between legs and under hat brims. Run the early overlay.
+Make the [feature traces](overlay.md#compare-each-physical-part) first. Reconstruct the actual forms using neutral material. Keep reference art separate from the render, including any projection or vertex colors copied from the drawing. A diagnostic ID pass helps locate boundaries. It never substitutes for the sculpt.
+
+1. Set scale, axes, floor and camera. Establish a neutral bind pose with space for skinning, then pose a duplicate or controls to the source. Start from pelvis, rib cage, skull and feet. Block negative spaces under arms, between legs and under hat brims. Run the early overlay. Build and check the front at part level before fitting the rest of the volume.
 2. Shape cross sections at changes of direction and thickness. Rotate through both profiles and the rear. Round the back of the skull, jaw, seat, heels and underside of the toe. Build real rim thickness, recesses and overlaps. Check eye sockets, nose projection and ear height in silhouette. Preserve designed asymmetry after mirroring.
 3. Place loops around lids, mouth, armpits, elbows, groin, knees and knuckles. Give the compression side room to fold and the outer bend enough spans to maintain volume. Join exposed skin across wrist and palm, shape thumb webbing and separate finger bases. For modular pieces, extend surfaces under sleeves and cuffs throughout the bend. Remove internal ink caps. Keep props detachable.
-4. Test bends before detail. Add load-bearing seams, garment thickness, compressed folds, contact shadows and worn edges where they explain the form. Check the clothing against the body with accessories hidden and restored.
+4. Test bends before detail. Add load-bearing seams, garment thickness, compressed folds and worn edges where they explain the form. Check the clothing against the body with accessories hidden and restored.
 5. For a small screen-space correction, project the visible vertices in the matched pose. Unproject corrected pixels at each original camera depth and transform back through the part's pose into local space. For skinned regions sculpt a corrective or transfer the displacement back through deformation. Feather into neighboring rings. Recheck the rest mesh and holdout angle before committing.
 
 ## Carry the painting around the model
+
+Begin only after the [gray front and complete gray turn](turnaround.md#before-the-first-paint) pass. Preserve the verified mesh. Add contact shading where forms already meet. Never fill missing volume with a painted edge or shadow.
 
 Unwrap with seams in hidden folds. Check texel density and orientation using a grid, especially palms, eyelids, ear rims and narrow straps. Reserve distinct islands for asymmetric markings. Bake approved visible color into UV space using nearest visible depth and front-facing coverage. Mask occluders and grazing angles. Never project a front hand onto the shirt behind it. Paint newly exposed areas around the form, extend island borders for mipmaps and inspect the back under rotation. Disable all reference planes before judging.
 
