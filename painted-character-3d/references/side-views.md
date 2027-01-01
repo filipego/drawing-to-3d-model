@@ -1,6 +1,6 @@
 # Side and back views
 
-Ask for these before anything else when a character will be built or its likeness revised. A model made from a front picture alone tends to get a flat profile and a plain back.
+Check supplied references and previous decisions before requesting missing views. A model made from a front picture alone tends to get a flat profile and a plain back.
 
 ## Ask first
 
@@ -11,12 +11,12 @@ Count the views the user supplied. If there is only a front view, make this one 
 Skip the question if the views were already supplied or the user already answered. If only some exist, ask only for the missing ones.
 
 - **They have them:** follow way A below.
-- **They don't, and you have an image generator they already use:** make the views yourself with the prompt below, check them, fix the mistakes, then follow way A. Sending the art to a service they haven't used needs their permission.
-- **They don't, and you can't make pictures:** offer the filled-in prompt once. If they come back with pictures, follow way A. If they can't or don't want to, follow way B.
+- **They want extra views and generation is authorized:** make the views yourself with the prompt below, check them, fix the mistakes, then follow way A. Sending the art to a service they haven't used needs their permission.
+- **They want extra views but generation is unavailable:** offer the filled-in prompt once. If they come back with pictures, follow way A. If they can't or don't want to, follow way B.
 
-A front picture alone never stops the build. Record which way you follow.
+If extra views are declined, use way B. A front picture alone never stops the build. Record which way you follow.
 
-Ask only for the pictures. Don't ask the user to judge anatomy or fix a profile.
+Ask for missing references once. Diagnose the anatomy yourself. For an unresolved design choice, follow the [conflict procedure](../SKILL.md#when-two-rules-pull-in-different-directions) before any affected edit.
 
 ## The prompt
 
@@ -25,7 +25,7 @@ Fill in the picture, any distinctive features and where to save. Ask for both pi
 ```text
 # This character from all sides
 
-Use the attached picture as the only design. Paint the same character from the sides and from behind. A 3D model will be built from these, so every side needs to be as good as the front. Keep the attached picture unchanged.
+Use the attached picture as the only design. Apply the anatomy examples only where those features exist. Preserve deliberate proportions, asymmetry and nonhuman anatomy. Paint the same character from the sides and from behind. A 3D model will be built from these, so every side needs to be as good as the front. Keep the attached picture unchanged.
 
 Keep: [the 6 to 10 things that make this character who they are]
 
@@ -54,7 +54,7 @@ The same eight views in the same order, in two rows of four.
 - One eye only, shaped like a wedge, set back behind the bridge of the nose, looking straight ahead.
 - The forehead curves, dips at the bridge, then the nose clearly sticks out with its own bridge, tip and nostril. It has the same size and character as in the front.
 - Upper lip, lower lip and chin each stick out on their own. Under the chin the line goes back to the neck.
-- Light and shadow make the cheekbone, cheek and jaw round. The ear sits behind the middle of the head, and the back of the skull is full.
+- Light and shadow make the cheekbone, cheek and jaw round. Place each ear relative to the jaw hinge and skull, following the design. Preserve the volume behind it.
 - Chest, belly, lower back, seat, thighs, calves and heels have depth.
 
 ## The same person all around
@@ -79,11 +79,11 @@ If a nose looks flat, a 90 degree view shows two eyes, it looks like somebody el
 - Hair, clothes and seams agree from one view to the next.
 - The views fit one solid body. The outlines of 0 and 180 degrees, and of the two 90 degree views, mirror each other apart from real differences in the design. A 3D model can't match views that contradict each other, so settle this before building.
 
-Redo only the views that fail, naming the fault in the prompt. If you can't make pictures, tell the user which views to redo and give them that short prompt. The approved front wins every conflict. The user doesn't need to approve views that pass.
+Redo only the views that fail, naming the fault in the prompt. If you can't make pictures, tell the user which views to redo and give them that short prompt. Keep the approved front unless the user has authorized a specific correction. The user doesn't need to approve views that pass.
 
-If a real problem remains, such as a body no human could have, show the user that picture, name the problem in one sentence and ask whether to follow it or correct it. Do the same if you find one during the build, and carry on with the other views while you wait. Being hard to model isn't a problem with the picture.
+If a real problem remains, such as a joint that cannot perform the intended motion, show the user that picture, name the problem in one sentence and ask whether to follow it or correct it. Do the same if you find one during the build, and carry on with the other views while you wait. Being hard to model isn't a problem with the picture.
 
-A view that passes these checks is now a **guide** for the shape and look of that side. The front stays the exact target.
+A view that passes these checks is now a **guide** for the shape and look of that side. The approved front remains the target, subject only to documented authorized corrections.
 
 ## Way A: with side and back pictures
 
@@ -120,7 +120,7 @@ Begin on the unpainted model. Run this check on the complete gray turn before an
 python3 "$SKILL_DIR/scripts/smooth_turn.py" TURN
 ```
 
-It finds sudden jumps. It can't see a slow blend, so also:
+It flags unusually large frame changes, including the loop seam. Inspect each flagged transition before diagnosing the cause. A flag alone cannot prove a mesh swap. A clean scan can miss a gradual change. Also do the following.
 
 - Watch the whole turn at normal speed and then slowly, whole body and head. Follow the nose, one buckle, one lock of hair and one hand all the way around. Each stays the same object with the same shape. Nothing doubles, fades, slides or changes size.
 - Look halfway between the pictures' angles, at 22, 67, 112, 157, 202, 247, 292 and 337 degrees. They have to look as good as the pictures' own angles.
@@ -129,7 +129,7 @@ It finds sudden jumps. It can't see a slow blend, so also:
 
 ### The check on all eight views
 
-Put the eight pictures and eight new renders of the current model in two folders, named by angle, and run:
+When all eight independent pictures exist, put them and eight fresh renders in two folders named by angle, then run the helper below. For incomplete sets, inspect available pairs and all eight model views manually. Label inferred areas. Never invent reference evidence to fill a slot.
 
 ```sh
 python3 "$SKILL_DIR/scripts/all_views.py" PICTURES RENDERS OUT
@@ -141,7 +141,7 @@ Use [the registered front procedure](overlay.md) separately for the approved fro
 
 ### When it's done
 
-Require one stable turn and an unchanged approved front. Keep a row per angle for face and hair volume, torso and pelvis depth, clothing, hands, contacts, surface continuity and discrepancies. Recheck after every fix.
+Require one stable turn and an approved front that is unchanged, apart from [explained balance changes](../SKILL.md#when-two-rules-pull-in-different-directions). Keep a row per angle for face and hair volume, torso and pelvis depth, clothing, hands, contacts, surface continuity and discrepancies. Recheck after every fix.
 
 ### Work in big steps first
 
@@ -152,7 +152,7 @@ Require one stable turn and an unchanged approved front. Keep a row per angle fo
 
 ### The first look test
 
-Put each render next to its picture at normal viewing size, whole body and head, and watch the turn. Look at it as somebody who sees it for the first time. **If anything looks wrong right away, or anything jumps, it isn't ready to show.** Where the host allows it, have a fresh helper who hasn't seen the work do this look.
+Put each render next to its available reference at normal viewing size, whole body and head, and watch the turn. Look at it as somebody who sees it for the first time. **If anything looks wrong right away, or anything jumps, it isn't ready to show.** Where authorized, have a fresh helper who hasn't seen the work do this look.
 
 ## Way B: with only the front
 

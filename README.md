@@ -13,6 +13,15 @@ A front render can match the drawing while the profile reveals a flat cheek, the
 
 [Read the skill](painted-character-3d/SKILL.md) · [Review the 360° checklist](painted-character-3d/references/turnaround.md) · [See the delivery format](painted-character-3d/references/presentation.md)
 
+## Before making a part
+
+Start with the [construction order for the task](painted-character-3d/SKILL.md#before-building-any-part), even on a single repair. Establish the supporting forms, attachment, thickness and movement envelope in gray before working on detail. A physical feature must read without paint. A stripe or color change can remain a surface detail.
+
+- [Shape the entire head in profile](painted-character-3d/references/face-profile.md) including the dental arch, lips, chin, jaw and throat. Only trace the approved front.
+- [Plan hair growth and flow](painted-character-3d/references/hair.md#plan-growth-and-flow) with independent regions and editable guides. Position the roots and main locks before adding density.
+- [Plan contact](painted-character-3d/references/review.md#plan-contact-before-modeling) for any parts that can meet, including the environment. Reserve clearance and test combined movements before detailing.
+- [Resolve conflicts before editing](painted-character-3d/SKILL.md#when-two-rules-pull-in-different-directions). Explain why the rules compete, what would go wrong and what the smallest adjustment changes. Preserve approved choices and ask before a consequential change outside their scope.
+
 ## What you need
 
 The skill supplies instructions, review checklists and local image and mesh comparison scripts. Your assistant needs access to the reference images, a working folder and the software required for the task. The modeling instructions use Blender and the runtime checks cover Godot. The skill does not install those applications or generate a mesh on its own.
@@ -92,7 +101,7 @@ A [four-view hand sheet](painted-character-3d/references/hands.md#four-view-prop
 
 The [hand shape checks](painted-character-3d/references/hands.md#finger-taper-and-webbing) look for fingers that stay the same thickness from base to tip, ink seams across knuckles and pinching between fingers. Finger fullness follows the individual’s build and hand references. When fingertip shape changes, the workflow checks nail coverage again in motion.
 
-The [fingernail guide](painted-character-3d/references/nails.md) covers adult and child proportions, natural trims, manicures, Blender modeling and YouTube demonstrations. For adult men, the default is a short, natural trim without polish unless the artwork or brief specifies otherwise. Each nail must fit its own fingertip and stay attached through a turn and a grip.
+The [fingernail guide](painted-character-3d/references/nails.md) covers adult and child proportions, natural trims, manicures, Blender modeling and YouTube demonstrations. The approved design determines nail shape and grooming. Each nail must fit its own fingertip and stay attached through a turn and a grip.
 
 For a finished character, try “Use the painted-character-3d nail guide on this character. Refine only exposed fingernails. Preserve the hands, animation and approved design. Compare matching close-ups and check the full turn and prop contacts after export.”
 
@@ -125,7 +134,7 @@ Use **same-size, aligned sRGB PNGs** with matching pose, camera, scale and floor
 
 To inspect a region, append `--crop 100 80 350 310` and choose another output folder. These example coordinates select the same rectangle in both images, measured from the top left with the right and bottom boundaries excluded. Use `--threshold` to change the alpha cutoff from 128. Keep it consistent across revisions.
 
-For a character build or likeness revision, the [refinement loop](painted-character-3d/references/overlay.md#refinement-loop) requires at least **99.5% silhouette overlap (IoU) from the front**. Only the registered front is scored. Never trace, overlay, fit or score side, oblique or rear guides. The assistant keeps correcting and rendering, changes approach if progress stalls and tracks the best version with a persistent goal where available or local notes otherwise. A blocked or unmeasurable view stays incomplete. Face, paint, hand detail and movement still need visual review.
+For a character build or likeness revision, the [refinement loop](painted-character-3d/references/overlay.md#refinement-loop) uses **99.5% front silhouette overlap (IoU)** as the default numerical threshold. A [documented, user-authorized source correction](painted-character-3d/references/overlay.md#source-error-review) may justify accepting a lower raw score for one model. Record it as an exception and keep the original measurement. Only the registered front is scored. Never trace, overlay, fit or score side, oblique or rear guides. The assistant keeps correcting and rendering, changes approach if progress stalls and tracks the best version with a persistent goal where available or local notes otherwise. A blocked or unmeasurable view stays incomplete. Face, paint, hand detail and movement still need visual review.
 
 **A score cannot approve a model.** A silhouette can overlap perfectly while the eyes point in different directions. Inspect the actual images and motion. The helper only compares two images and cannot judge hidden geometry or certify likeness.
 
@@ -141,7 +150,7 @@ python painted-character-3d/scripts/smooth_turn.py name-turn.mp4
 python painted-character-3d/scripts/all_views.py pictures renders checks/sides
 ```
 
-`smooth_turn.py` finds sudden jumps in the 360° turn. It can't see a slow blend between two shapes, so watch the turn as well. `all_views.py` compares eight pictures with eight renders, named `000.png` to `315.png` in steps of 45. It writes unblended pairs to `sides.png` and a review checklist to `sides.json`. Inspect each pair visually and record any unresolved differences.
+`smooth_turn.py` screens every frame of the turn, including the loop seam, for abrupt changes or holds. Inspect flagged transitions in context. It can't see a slow blend between two shapes, so watch the turn as well. `all_views.py` compares eight pictures with eight renders, named `000.png` to `315.png` in steps of 45. It writes unblended pairs to `sides.png` and a review checklist to `sides.json`. Inspect each pair visually and record any unresolved differences.
 
 ## Check a GLB revision locally
 
@@ -156,7 +165,7 @@ Use uncompressed GLB 2.0 files with embedded triangle geometry and unique mesh n
 
 ## What a finished presentation contains
 
-Each complete delivery uses the character's name in place of `name`. The two required gray comparisons precede painting and are separate from final delivery. Other unfinished visuals stay private.
+Each complete delivery uses the character's name in place of `name`. The two required gray comparisons precede painting and are separate from final delivery. Unfinished visuals stay private unless requested or needed for a design decision. Label them as previews.
 
 | Group | Files | Content |
 | --- | --- | --- |
@@ -168,6 +177,6 @@ Each complete delivery uses the character's name in place of `name`. The two req
 | 6 | `name-5.png` | Lineup using approved scale references |
 | 7 | `name-moves.mp4` | A character-specific performance at normal speed |
 
-With side and back pictures, the set also includes `name-sides.png`, which shows each picture above the model.
+With additional reference angles, include a supplemental `name-sides.png` showing the available references beside their corresponding renders. Mark any missing angles. This sheet is additional to the eight core files.
 
 Each video is **8 seconds at 60 fps**, with 480 rendered frames. The additional 24-angle inspection sheet is for internal review. The [presentation checklist](painted-character-3d/references/presentation.md) explains how to adapt the poses and props to different characters.

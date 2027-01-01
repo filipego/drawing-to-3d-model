@@ -1,8 +1,18 @@
 # Export and review
 
-Show the verified [three-panel gray reviews](overlay.md#three-panel-gray-review) during construction. Keep final delivery captures private until the final [mandatory overlay check](overlay.md) and [complete presentation checklist](presentation.md) both pass. If likeness remains unresolved, keep working and show nothing.
+Show the verified [three-panel gray reviews](overlay.md#three-panel-gray-review) during construction. Keep final delivery captures private, apart from explicitly requested diagnostics or evidence needed for a decision, until the final [mandatory overlay check](overlay.md) and [complete presentation checklist](presentation.md) both pass. While likeness remains unresolved, continue working. Limit interim visuals to required reviews, requested previews and decisions.
 
 Require an independent [full-turn inspection](turnaround.md) in the delivery renderer. Log incomplete regions and transition faults even if the original-image comparison passed.
+
+## Plan contact before modeling
+
+Every solid part needs a place to sit and room to move. This applies to any pair of objects, to nonadjacent surfaces within a mesh and to contact with the environment. A clean outline or a hidden crossing cannot establish clearance.
+
+1. **Before either part is detailed**, list each pair that can meet through its range. Record the supporting surface, the supported part, the intended relation (clear, touching, sliding, hinged or joined), thickness, pivot and closest pose. Check the space swept between poses. Include hidden surfaces, closures, fasteners, seams, raised details and props.
+2. **Build the support first.** Fit the inner surface of the next part to that support, then add the actual thickness. Form openings for anything passing through a layer. Route straps and strands from root to end. Use section cuts along and across contact. Design a join as a shared boundary, socket or real opening. A hidden crossing through solid material is still a failure.
+3. **While blocking in gray**, move one part at a time, then combine the motions. Test rest, approach, contact, maximum bend, reversal, release and return. Check both sides, underneath and the full turn with every neighboring part restored. Correct pressure by shaping the contact surfaces or deformation. Keep intentional air gaps and avoid floating supports.
+4. **Before advancing**, inspect evaluated meshes in one coordinate system. Test triangle crossings, self-intersections between nonadjacent faces and containment. Distinguish touching from penetration with sections and signed clearance where surface orientation is reliable. A missed ray is unknown. Use actual scale and justify numerical tolerances. Check all delivered frames and the loop boundary for moving contacts. Subdivide fast transitions where a part could pass through between samples. Report untested ranges explicitly.
+5. **After changing either part**, repeat the affected pairs and assembled movement with final modifiers, thickness and export. Record the pair, pose or frame, contact evidence, worst clearance and outcome. A failed pair blocks dependent work. Fix construction, weights or motion and retest. Never hide a breach with paint, framing, outlines or a disabled mesh.
 
 ## From Blender to Godot
 
@@ -15,7 +25,7 @@ Require an independent [full-turn inspection](turnaround.md) in the delivery ren
 
 - Match the original camera for the final overlay. Compare the reserved view and turntable. Then hold the camera fixed while the character turns. Inspect both profiles, rear three-quarter and low angles that reveal palm or sole surfaces.
 - Watch the whole shot unguided at game size and normal speed. Can you identify the thought, supporting foot, effort and stop? Compare rhythm against footage. Replay the same captured frames slowly. Follow one chain at a time from eyes to shoulders, sleeve to fingers, belt to sole and root to curl tip.
-- Scrub before, at and after each contact, reversal, cut and control switch. Plot evaluated paths beside visible skin. Test suspected mesh pairs in common coordinates with triangle intersection checks. Narrow a sparse scan to every intervening frame around hits. Check containment, near misses, ink seams and apparent detachment visually. A sampled pass cannot certify unsampled frames.
+- Scrub before, at and after each contact, reversal, cut and control switch. Plot evaluated paths beside visible skin. Apply the [contact plan](#plan-contact-before-modeling) to all pairs that can meet. Use sparse scans only for diagnosis. Check containment, near misses, ink seams and apparent detachment visually. A sampled pass cannot certify unsampled frames.
 - Loop several cycles with no duplicated terminal sample. Compare pose and velocity across the seam. Interrupt mid-step, reverse, resume, stop on a slope and wait past the expected idle. Check the actual interactive path separately from recorded playback.
 - For video delivery decode the result. Check fps, duration, frame count, framing and unexpected freezes or jumps. Inspect flagged frames and watch the encoded result. Distinguish decoded counts, sampled visual checks and full-speed viewing.
 
