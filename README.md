@@ -2,6 +2,8 @@
 
 **Painted Character 3D** is a skill for Codex, Claude Code, and other assistants that can read a skill folder. It guides an assistant through turning a drawing or generated character image into a fully modeled, rigged character, then checking the result from every angle and in motion.
 
+**Required before painting** — Build the gray head first, then the body. [Test movement in gray](painted-character-3d/references/rig.md#test-motion-in-gray) and show the [original, gray sculpt and flat-color model together](painted-character-3d/references/overlay.md#three-panel-gray-review) at both stages. A feature that needs paint to look like the right shape goes back to modeling.
+
 A front render can match the drawing while the profile reveals a flat cheek, the back has stretched paint, or a hand is missing a finger. The workflow checks four things separately.
 
 - **Likeness** — Superimpose the render on the original at 50% opacity. Inspect the outline, face, hands, colors and brushwork.
@@ -72,9 +74,9 @@ Attach your own files or give the assistant their paths. Use the invocation for 
 The skill requires a [fresh review at every step](painted-character-3d/references/turnaround.md#checks-at-every-step), including retries and resumed work. The agent rereads the relevant guides before each change and checks the result afterward. Starting at blockout, it records both profiles, the back and how hair rests on the body. Even a perfect front overlay cannot clear a flat profile, unfinished back or floating hair. Failed or missing checks keep the step open until corrected and verified.
 
 1. [Trace the physical parts and openings](painted-character-3d/references/overlay.md#compare-each-physical-part) against the original drawing. [Match proportions and build the volume](painted-character-3d/references/model.md). Establish the floor, scale, camera and pose. Measure both sides independently. Separate the visible edges of garments from the joints underneath.
-2. Sculpt the front in gray with projection and ink disabled. Check each visible shape against the drawing, using separate flat colors to identify individual parts. Lock the verified front. [Compare against the original](painted-character-3d/references/overlay.md) at blockout, during refinement and after export. Correct registration before reshaping the model. Inspect details at full resolution and game size.
-3. [Verify the full gray turn before painting](painted-character-3d/references/turnaround.md#before-the-first-paint). Apply paint to the verified geometry and repeat the comparisons. [Check the complete turn](painted-character-3d/references/turnaround.md). Inspect the front, back, both sides, crown and underside. Compare the facial contour against each available profile drawing. Inspect 24 angles at 15° intervals and watch the continuous rotation, including the loop seam. Examine both hands digit by digit and check hidden areas with props removed.
-4. [Test the rig and acting](painted-character-3d/references/rig.md). Coordinate eyes, head, neck and shoulders. Check joint paths against visible skin, then test [walking, weight transfer and object contacts](painted-character-3d/references/action.md).
+2. Build the gray head from the front, starting with the main volumes. [Trace each feature under the overlay](painted-character-3d/references/overlay.md#fit-the-mesh-to-the-tracing). Hide the drawing, check thickness and attachment from halfway views and lock the front. Complete the sides and back. Test gaze, blink and jaw opening with the teeth, tongue and mouth interior in place. Show the three-panel head comparison.
+3. Repeat for the body. Place joints beneath clothing, bend each one and inspect for clipping, tears and holes. [Verify the full gray turn](painted-character-3d/references/turnaround.md#before-the-first-paint). Show the three-panel comparison again with a face close-up. Apply paint to the verified geometry and repeat the comparisons. [Check the complete turn](painted-character-3d/references/turnaround.md). Inspect the front, back, both sides, crown and underside. Compare the facial contour against each available profile drawing. Inspect 24 angles at 15° intervals and watch the continuous rotation, including the loop seam. Examine both hands digit by digit and check hidden areas with props removed.
+4. [Retest the rig and acting](painted-character-3d/references/rig.md). Coordinate eyes, head, neck and shoulders. Check joint paths against visible skin, then test [walking, weight transfer and object contacts](painted-character-3d/references/action.md).
 5. [Fit hair, fur and accessories](painted-character-3d/references/hair.md). Establish the resting shape against the finished clothing before adding lag, lift and settling. Use the [movement studies](painted-character-3d/references/studies.md) to choose references.
 6. [Verify the export](painted-character-3d/references/review.md). Compare the source and runtime at the same times. Watch the encoded performance and inspect contacts frame by frame.
 
@@ -123,7 +125,7 @@ For a character build or likeness revision, the [refinement loop](painted-charac
 
 ## Use side and back pictures as a guide
 
-The character has to look like the pictures all the way around. That's different from matching each picture. Pictures of the sides and back help a lot, but they never agree with each other perfectly. A model that tries to copy every one of them ends up changing its shape or paint as it turns, so it jumps from picture to picture and tears when it moves. The skill builds [one solid model](painted-character-3d/references/side-views.md) with one shape and one paint, and takes from each picture what it shows best. The front stays the exact target. The two sides and the back guide the profile, hair, clothes and body. The angles in between are only for looking. The result should look like [one real 3D person](painted-character-3d/SKILL.md#the-goal-one-real-3d-person).
+The character has to look like the pictures all the way around. That's different from matching each picture. Pictures of the sides and back help a lot, but they never agree with each other perfectly. A model that tries to copy every one of them ends up changing its shape or paint as it turns, so it jumps from picture to picture and tears when it moves. The skill builds [one solid model](painted-character-3d/references/side-views.md) with one shape and one paint, and takes from each picture what it shows best. The front stays the exact target. The two sides and the back guide the profile, hair, clothes and body. Use halfway angles to catch errors in depth and attachment. The result should look like [one real 3D person](painted-character-3d/SKILL.md#the-goal-one-real-3d-person).
 
 Two scripts help check this. They need Pillow and NumPy, and the first one needs ffmpeg to read a video.
 
@@ -148,7 +150,7 @@ Use uncompressed GLB 2.0 files with embedded triangle geometry and unique mesh n
 
 ## What a finished presentation contains
 
-Each complete delivery uses the character's name in place of `name`. The assistant keeps unfinished visuals private and gives text-only progress if the likeness, rotation or delivery checks remain unresolved.
+Each complete delivery uses the character's name in place of `name`. The two required gray comparisons precede painting and are separate from final delivery. Other unfinished visuals stay private.
 
 | Group | Files | Content |
 | --- | --- | --- |

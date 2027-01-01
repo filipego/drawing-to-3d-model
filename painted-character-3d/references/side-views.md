@@ -99,9 +99,9 @@ A view that passes these checks is now a **guide** for the shape and look of tha
 
 Outlines and lighting may react to the camera as in any drawn style, as long as nothing pops. Shape corrections for bent joints are fine, because they follow the pose and not the viewing angle.
 
-1. Keep all the pictures beside the model from the first blockout. Match crown, eyes, nose base, chin, shoulders, waist, knees and soles in height.
+1. Keep all the pictures beside the model. Work on the head front, sides and back first. After its gray review, repeat for the body. Hold the front heights of crown, eyes, nose base, chin, shoulders, waist, knees and soles as their forms are built.
 2. Before shaping or painting a side, open its picture again. Take its shapes, profile, hair, clothes, folds and details from it. Don't flatten it, simplify it or keep an old wrong shape because it's already there.
-3. Render the model at the same angle, pose, height and scale. Lay it over the picture at half opacity with the [overlay procedure](overlay.md), in plain gray. Do this for all the views, for the whole body and for the head up close. After the [gray turn passes](turnaround.md#before-the-first-paint), repeat on the painted model.
+3. Render the model at the same angle, pose, height and scale. Lay it over the picture at half opacity with the [overlay procedure](overlay.md), in plain gray. Check all views of the head first and the whole body once assembled. Repeat on the painted model after the [gray turn, movement and comparison checks](turnaround.md#before-the-first-paint).
 4. Fix the biggest difference in the one shared shape. Then check the neighboring views, the front and the turn, because every change shows from all sides.
 5. **When two pictures disagree,** the front wins, then what a real body and real clothes would do. Choose one shape that sits believably between them. Small differences from the pictures are fine. A jump, tear or double isn't.
 6. Do the proportion double check below.
@@ -135,7 +135,7 @@ Put the eight pictures and eight new renders of the current model in two folders
 python3 "$SKILL_DIR/scripts/all_views.py" PICTURES RENDERS OUT
 ```
 
-The front needs 99.5%. Both 90 degree sides and the back need 95%. The four angles in between only need 90%, because they follow from the others. These numbers catch a flat face, a wrong profile or missing volume. They aren't a target to push up. Run it for the whole body, at the first blockout, after each round and on the final file. If there are eight head pictures, run it for the head too.
+The front needs 99.5%. Both 90 degree sides and the back need 95%. The four angles in between only need 90%, because they follow from the others. These numbers catch a flat face, a wrong profile or missing volume. They aren't a target to push up. Use the head pictures for the head stage if available. Start whole-body checks at the body blockout. Repeat applicable checks after each round and on the final file.
 
 If a view stays under its number only because the pictures disagree with each other, keep the solid shape, leave the number as it is and tell the user which view and why. Never add an angle trick to pass.
 
@@ -153,8 +153,8 @@ The turn is smooth, the front matches, and every side clearly shows the same per
 ### Work in big steps first
 
 1. Set up one locked camera per picture, all around the same model and floor line.
-2. Verify each part of the [gray front](overlay.md#compare-each-physical-part). Fit one continuous volume around the locked front using the other cameras as guides. Do the large forms first, then the head, hair, hands and clothes. Small edits can't save a wrong large form, so rebuild it.
-3. Complete the [unpainted rotation checks](turnaround.md#before-the-first-paint) first. Then paint one fixed set of textures. Take each surface from the picture that sees it most directly, and settle the places where two pictures meet in the texture itself. Make sure no paint is stretched, smeared or doubled there. The finished paint never changes with the angle.
+2. Verify each part of the [gray front](overlay.md#compare-each-physical-part). Fit one continuous volume around the locked front using the other cameras as guides. Finish the gray head front, sides and back and show its comparison before building the body. Within each stage work from large volumes to individual parts. Small edits can't save a wrong large form, so rebuild it.
+3. Complete the [gray turn, movement tests and three-panel reviews](turnaround.md#before-the-first-paint) first. Then paint one fixed set of textures. Take each surface from the picture that sees it most directly, and settle the places where two pictures meet in the texture itself. Make sure no paint is stretched, smeared or doubled there. The finished paint never changes with the angle.
 4. Go through the cameras one by one, always fixing the worst view next, and turn the model after each fix.
 
 ### The first look test
@@ -163,7 +163,7 @@ Put each render next to its picture at normal viewing size, whole body and head,
 
 ## Way B: with only the front
 
-Use the same [gray front and turn checks](turnaround.md#before-the-first-paint) before paint. Design the sides and back yourself from the front, anatomy and research, following [model](model.md) and the [360° inspection](turnaround.md). Hold them to the same standard as the front, and do the same proportion double check. Say plainly in the report that the sides are invented.
+Follow the same [head-first sequence, gray turns, movement tests and three-panel reviews](turnaround.md#checks-at-every-step) before paint. Design the sides and back yourself from the front, anatomy and research, following [model](model.md) and the [360° inspection](turnaround.md). Hold them to the same standard as the front, and do the same proportion double check. Say plainly in the report that the sides are invented.
 
 ## Proportion double check
 

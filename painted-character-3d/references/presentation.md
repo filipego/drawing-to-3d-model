@@ -1,5 +1,7 @@
 # Standard character presentation
 
+During construction, show the [three-panel gray reviews](overlay.md#three-panel-gray-review) before painting. These are separate from the final set and its file count.
+
 Use this format every time a completed character is shown, including revised deliveries. Plan the shots early and assemble them privately. Only present the complete set after the [likeness check](overlay.md) and [delivery review](review.md) pass. A request for an internal check or text update alone does not require a presentation.
 
 Use the project's character filename stem in place of NAME throughout. If none exists, use a short lowercase character name with hyphens. Keep the filenames stable inside separate revision folders. Use the same final model, materials, ink and rig throughout. Adapt acting, anatomy, equipment and scale references to the subject. Follow explicit user overrides.
