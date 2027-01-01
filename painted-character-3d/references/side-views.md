@@ -108,7 +108,7 @@ Outlines and lighting may react to the camera as in any drawn style, as long as 
 
 ### Changing a model that already exists
 
-New pictures of the sides mean the sides get rebuilt with them as the guide. Compare every view first and list all the differences. If a part has the wrong shape, rebuild that part. Small tweaks or new paint on the old shape won't get there. Keep the approved front as it is.
+First complete the [painted and gray front check](turnaround.md#lock-the-front-before-depth-work) on the unchanged approved model. Only then compare the other views and identify what the front leaves unknown. Use the side and rear pictures together to guide that depth. Recheck the locked front after every edit. If a part has the wrong shape, rebuild that part. Small tweaks or new paint on the old shape won't get there. Keep the approved front as it is.
 
 If the model already switches shapes or paintings as it turns, don't patch it. Rebuild it as one solid model, and use its best views as extra guides.
 

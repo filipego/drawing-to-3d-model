@@ -23,7 +23,7 @@ Use same-size sRGB PNGs. Crop coordinates run from top left to exclusive bottom 
 
 Trace residuals in order of impact. Compare head, negative spaces, shoulder slope and stance, then lids, mouth corners, wrist creases, finger gaps, hems, curl hooks and sole thickness. Record region, direction, size in pixels, suspected cause, change and retest. For example, a red strip above a cuff and cyan below may mean a low cuff. Check the wrist center before shortening the arm. A black silhouette with a doubled pupil calls for a face check.
 
-When side and back pictures exist, fit one shared shape to all of them together, with the front exact and the others as guides, and use the in-between angles of the turn as the independent check. Otherwise keep a profile or rear three-quarter out of the fit. Review it after each large correction and again in motion. If used for tuning, reserve another angle. Without independent art, judge volume, construction and continuity there and call the hidden design inferred. Always compare revisions back to the approved original.
+When side and back pictures exist, get the front right first, face included. Then fit the same shape to the sides and back as guides while the front stays exact, and use the in-between angles of the turn as the independent check. Otherwise keep a profile or rear three-quarter out of the fit. Review it after each large correction and again in motion. If used for tuning, reserve another angle. Without independent art, judge volume, construction and continuity there and call the hidden design inferred. Always compare revisions back to the approved original.
 
 ## Account for anatomy corrections
 
