@@ -1,5 +1,9 @@
 # Hair, fur and other secondary motion
 
+## Fit the hair in gray
+
+Apply the [feature comparison](overlay.md#verify-shape-spacing-and-direction) at rest before testing motion. Check both brow and facial hair groups against the original from roots to tips. Preserve local changes in direction, layering and thickness in the actual geometry. Inspect the gray front and both obliques before any shading.
+
 ## Diagnose the resting shape first
 
 Freeze the body in profile and rear three-quarter with finished clothes and ink. Trace the nape, shoulder, raised seams and back. Offset the guide by the lock's inward thickness. Check the inside surface against the garment. A gap already present on the first frame needs a fit change. Preserve deliberate air under free ends.

@@ -10,6 +10,17 @@
 6. **Exercise every joint in gray.** Test each joint separately, then in combination on both sides. Include head, neck, spine, shoulders, elbows, forearm twist, wrists, every digit, hips, knees, ankles and toes. Test reach, fist, spread, pinch, thumb opposition, release and supported leg bends. Repeat with hair, cuffs, belts, clothing, footwear and equipment restored. Inspect the head-to-shoulder connection when the body is assembled.
 7. **Verify before paint.** Test rough forms and repeat with detailed geometry. Save neutral, intermediate, extreme and return frames per movement. Watch the transitions. Reject clipping, tearing, unintended holes, slipping attachments or collapsed volume at any frame. Fix, retest and compare the restored neutral against the locked front. Record each joint, tested range, evidence and result. A static turn cannot certify motion. During a head-only stage test every head control and leave body tests pending until assembly. Any untested required movement blocks paint. Repeat with final controls, weights and exported assets later.
 
+## Facial performance test
+
+**Before the gray head review**, save a short, reusable test action on the actual rig. Keep it separate from approved performances and the still turntable. Use the character’s intended range and anatomy. Record any inapplicable movement and why. A missing control for an intended movement is a failure.
+
+1. Start in the locked neutral pose. Key each brow independently, then test a squint, blink, gaze change, smile, frown, lip curl, pucker and cheek puff. Test tongue movement when the design or performance calls for it. Use bones or shape keys as appropriate.
+2. Combine controls into a readable expression. For example, look sideways, raise one brow, lift one corner of the mouth and let the cheek push up the lower lid. Hold briefly, release in stages and return to neutral. Watch at speed and step through the transitions from the front and both three-quarter views.
+3. Check lid and lip contact, cheek volume, wrinkles, teeth, tongue, facial hair and attached hardware. Reject clipping, gaps, sliding, popping, unintended asymmetry or loss of likeness. Fix the rig or geometry and replay the same action. Compare the final neutral frame with the locked front. Repeat on the assembled gray character with clothing and hair present before painting.
+4. Save the action, rig revision, camera settings, frame rate, frame range and gray renders. Mark the onset, peak and release of each expression. Record the result and any corrections. Keep the test private unless requested.
+
+**After painting**, replay the saved action on the same rig with identical keys, interpolation, timing, cameras and framing. Inspect gray and painted footage side by side at matching frames. Check expression timing, silhouette, contact and whether painted features stay attached through the motion. Fix any drift and repeat both passes after a geometry or rig change. Repeat the comparison on the exported character in the target runtime. Generated video is optional for visual exploration and cannot verify rig motion or timing.
+
 ## Bind and stress test
 
 On a working copy settle object scale and axes before binding. Record rest transforms, bone roll, forward direction and handedness. Separate travel root, pelvis, spine, rib cage, clavicles, neck and head. Provide independent eye aim, lids, jaw, wrists, foot roll and attachment sockets. Match the project's skeleton names through a map. Keep control bones distinct from deform bones.

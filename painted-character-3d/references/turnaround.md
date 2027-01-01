@@ -4,6 +4,8 @@ Every exposed surface must hold up at the same viewing distance as the front. Ap
 
 ## Checks at every step
 
+For every applicable row, verify [shape, spacing and direction](overlay.md#verify-shape-spacing-and-direction) against the original. Require matched detail crops before each front lock, after depth edits and on return to neutral. A correct overall silhouette cannot clear a failed feature.
+
 Use the matching row before starting and again before advancing. Split combined steps into separate checks. Apply the same process to revisions within the requested scope.
 
 | Workflow step | Evidence needed to advance |
@@ -12,13 +14,13 @@ Use the matching row before starting and again before advancing. Split combined 
 | 1a. Map the reference | Inventory visible forms, openings, moving parts and hidden joint landmarks from the original. Preserve the unchanged painted and gray pair for existing models. Set the scale, floor and camera. |
 | 2a. Head front | Block the skull, jaw and major hair volumes first. [Trace every feature](overlay.md#fit-the-mesh-to-the-tracing) over the gray head. Hide the painting, infer thickness and inspect halfway views. Fit provisional controls. [Lock the verified front](#lock-the-front-before-depth-work). |
 | 2b. Head sides and back | Complete both profiles and rear around the fixed front. Inspect the skull under the hair, then restore all layers. Check attachment, relief, occlusion and a continuous gray turn. |
-| 2c. Head motion and review | Pass the [gray facial tests](rig.md#test-motion-in-gray), including gaze, lid closure and mouth interior. Restore neutral. Show the [head comparison](overlay.md#three-panel-gray-review) before body work. |
+| 2c. Head motion and review | Pass the [gray facial tests](rig.md#test-motion-in-gray), including gaze, lid closure and mouth interior. Save the [facial performance test](rig.md#facial-performance-test) and verify the combined expressions. Restore neutral. Show the [head comparison](overlay.md#three-panel-gray-review) before body work. |
 | 3a. Body in gray | Fit large body masses, anatomical joints and rough bends first. Repeat the front trace, depth checks and lock. Complete the body turn, hands, hair contact, costume and hardware. Pass the [assembled gray turn](#before-the-first-paint). |
-| 3b. Movement and review | [Exercise every joint](rig.md#test-motion-in-gray) on the assembled gray mesh. Check the face again. Verify restored neutral and show the [full comparison](overlay.md#three-panel-gray-review) including a face close-up. |
-| 3c. Paint and ink | Require all preceding checks including 3b on this revision. Apply paint to the verified surfaces, toggle back to gray and repeat the full turn. |
+| 3b. Movement and review | [Exercise every joint](rig.md#test-motion-in-gray) on the assembled gray mesh. Replay the saved facial action with hair and clothing in place. Verify restored neutral and show the [full comparison](overlay.md#three-panel-gray-review) including a face close-up. |
+| 3c. Paint and ink | Require all preceding checks including 3b on this revision. Apply paint to the verified surfaces, compare [matching gray and painted performances](rig.md#facial-performance-test) frame by frame and repeat the full turn in both materials. |
 | 4. Rig and acting | Inspect neutral, extremes and recovery from both sides and behind. Watch the jaw, neck, shoulders and back through turns and reaches. Check for collapsing volume or newly exposed holes. |
 | 5. Hair and secondary motion | Follow each supported lock from root to tip over the dressed shoulders and down the back. Check gravity, clearance and contact during a nod, head turn, shoulder lift and release. Require believable settling without hovering, clipping or sliding as one rigid shell. |
-| 6. Export | Repeat the checks on the actual runtime asset. Inspect all 24 angles, the continuous turn, holdout and moving contacts at close range and game size. Verify the overlay separately. |
+| 6. Export | Repeat the checks on the actual runtime asset, including the saved facial action at matching times. Inspect all 24 angles, the continuous turn, holdout and moving contacts at close range and game size. Verify the overlay separately. |
 | 7. Presentation | Watch the encoded files and verify that every image and clip comes from the cleared revision. Any stale result or failed angle reopens the affected step. |
 
 For the current stage only (head first, assembled character later), after every visible change render a fixed-scale sheet with front, both true profiles, back and all four three-quarter views. Inspect the intervening angles in rotation, especially where features disappear or locks meet clothing. Add close-ups of affected areas. Keep the full turn checks below. Judge the forms due at this stage, reserving finish checks for surfaced geometry. Use the actual design for bald, mechanical or intentionally planar forms.

@@ -29,6 +29,16 @@ For each stage, block the large masses first. Place the front painting over the 
 4. Hide the painting in the modeling view. Put the traced lines beside the untouched original. Use its light and shadow, overlaps and side pictures to infer the depth of each element. Check how far the brows project, how deeply the eyes sit, how full the lips are and how each lock and fold turns away. Give each form its own thickness, curvature and attachment. Join continuous surfaces where they bend together. Inspect both halfway views at ±45°, both profiles and the angles between them under neutral and grazing light. Check sections for support and clearance. Keep purely painted accents for the paint pass. Never leave flat cutouts or camera-dependent geometry.
 5. Re-render through the locked camera. Inspect the fresh half-opacity overlay, the difference, the isolated visible edges and gray alone. Correct the largest mismatch, then retest adjacent features and the whole front. Save the trace, comparison, depth evidence and unresolved discrepancies. Do not advance with a visible shape error or an unverified feature.
 
+## Verify shape, spacing and direction
+
+Before locking the front, compare matched close-ups of the original, the unpainted render and the flat part colors at the same scale. Use the original to mark starts, bends, peaks, ends and the gaps to neighboring landmarks. Measure those points on the render independently. Check the direction at each end and through the bend. Compare widths and relief along the path. Use the obliques to confirm depth and attachment. Keep one camera registration throughout.
+
+- **Hair.** Trace from root to tip on each side. Follow the sweep, individual tapered hairs, split tips, crossings, gaps and which lock lies on top. Include eyebrows, the upper lip, short tufts below the lip and stray hairs visible in the design. Model distinct overlapping strands wherever they define structure. Reject a single smooth lump or uniform parallel grooves that lose the original flow. Leave mere color strokes for paint.
+- **Skin.** Follow both sides of each crease and the volume it bounds. Check the distance from each inner brow to its nearest crease as well as the gap between creases. Check the lower lid and the separate soft fold beneath it, cheek fullness, ear size, inner ear bends and lobe attachment. Match where each fold starts, deepens and fades. Preserve continuous skin. Never extend a nearby rim into a circular groove on the cheek without evidence.
+- **Clothing and hardware.** Trace the bend and return of each fold, thickness of edges, and the spacing, size, tilt and count of each repeated detail. Preserve uneven construction. Distinguish a physical edge from a glint by checking the surrounding form and other views. Record unresolved marks instead of inventing or dropping parts.
+
+Save the local comparison and record the largest mismatch for each feature. Wrong direction, missing layers, misplaced bends, changed gaps or extra ridges block approval even when the part mask matches. Correct the geometry, then repeat the local and overall checks after depth edits and after returning from motion to neutral.
+
 ## Compare each physical part
 
 Before blockout, inventory the elements in the approved drawing. Trace them at original resolution over the large gray masses for each stage. Give every visible physical feature its own entry, including repeated items and the gaps between them. Mark which edge belongs to which surface and which part passes in front. Separate physical forms from color, motifs, painted light and cast shadows. Keep the original visible beside the traces. Never derive the target from the model itself.
@@ -38,7 +48,7 @@ Before blockout, inventory the elements in the approved drawing. Trace them at o
 3. Inspect the half-opacity overlay, differences, then the gray image alone. Check silhouettes within the body, negative spaces, gaps, layer order and each landmark. Examine folds, sockets and curved surfaces in soft light, grazing light and near-front views from both sides. Use sections or depth views to verify thickness, clearance, bends and contact. A flat ID mask cannot prove volume.
 4. Record one result per feature. A missing, doubled, buried, floating, wrongly angled or visibly misshapen part fails even with a perfect whole-body mask. Fix its geometry, retest the neighboring parts, then check the complete front and rotation again. Keep the full-image thresholds and all other checks.
 
-`feature and side | art trace | visible mesh region | count and measurements | opening and overlap | depth and contact | evidence | pass or correction`
+`feature and side | art trace | visible mesh region | count and measurements | path, bends, taper and gaps | opening and overlap | depth and contact | evidence | pass or correction`
 
 ## Three-panel gray review
 
