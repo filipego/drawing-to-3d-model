@@ -13,6 +13,14 @@ A front render can match the drawing while the profile reveals a flat cheek, the
 
 [Read the skill](painted-character-3d/SKILL.md) · [Review the 360° checklist](painted-character-3d/references/turnaround.md) · [See the delivery format](painted-character-3d/references/presentation.md)
 
+## Which parts should move independently?
+
+The [illustrated construction guide](painted-character-3d/references/parts.md) covers the face, hair, joints, hands, footwear, clothing and equipment. Keep skin continuous across a bending joint. Give each eye its own aim. Build a changeable garment separately and keep the body it can reveal.
+
+![A camera releases from a mounting plate and moves on its own](painted-character-3d/references/parts/release.svg)
+
+Use the [part record and Blender inspector](painted-character-3d/references/parts-checks.md) to check what moves, what stays fixed and what appears underneath. Repeat each transfer after export. The [research notes](painted-character-3d/references/parts-sources.md) link to production examples and tutorials.
+
 ## Before making a part
 
 Start with the [construction order for the task](painted-character-3d/SKILL.md#before-building-any-part), even on a single repair. Establish the supporting forms, attachment, thickness and movement envelope in gray before working on detail. A physical feature must read without paint. A stripe or color change can remain a surface detail.

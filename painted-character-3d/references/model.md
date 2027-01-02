@@ -56,6 +56,8 @@ Before detailing either arm, complete the [hand blockout and rest checks](hands.
 
 ## Build the volume
 
+Keep the [part map](parts.md) beside the model. Resolve each anatomical join and build what every removable layer reveals. Log the source and export tests in the [part record](parts-checks.md#part-record).
+
 Identify every physical feature in the drawing. Make the [feature traces](overlay.md#fit-the-mesh-to-the-tracing) over the large gray forms of each stage. Reconstruct the actual forms using neutral material. Keep reference art separate from the render, including any projection or vertex colors copied from the drawing. A diagnostic ID pass helps locate boundaries. It never substitutes for the sculpt.
 
 1. Set scale, axes, floor and camera. Establish a neutral bind pose with space for skinning, then pose a duplicate or controls to the source. Start with the skull and jaw. Fit the gray head front, then complete its sides and back. Pass the [head turn, motion and comparison](turnaround.md#checks-at-every-step) before building body geometry. Then block the rib cage, pelvis, limbs and feet. Check negative spaces under arms, between legs and under hat brims. For each stage lock the verified front before fitting the remaining volume.

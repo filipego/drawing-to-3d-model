@@ -2,6 +2,8 @@
 
 ## Plan growth and flow
 
+Start with the [bare support and wearable states](parts.md#hair-and-headwear). Record which roots follow skin, which tips have their own controls and what is revealed when headwear comes off.
+
 Use this before making hair, fur or facial hair, including a revision to one lock. Keep the reference hairstyle and its intentional asymmetry.
 
 1. **Map roots on the bare support.** Mark the hairline, crown, partings, ear clearances, direction changes and tie points. Use independent growth masks or vertex groups for the regions present. Separate brows, lashes, scalp sections, beard and moustache. Plan clear skin and trim boundaries around lips and lids.

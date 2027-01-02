@@ -77,6 +77,8 @@ The JSON lists added, missing and changed meshes. Exit code 0 means the named tr
 
 ## Compare the export against an inventory
 
+Compare [the part record](parts-checks.md#part-record) with the reimport. Test each combination of layers that the brief requires and each change of owner. Verify a released item stays independent while its former support moves.
+
 Record expected dimensions, rig hierarchy, deform groups, material and image assignments, sockets, morphs, triangle budget and required clips before export. Inspect a fresh import in an empty scene. Compare counts and names with allowance for documented splits, merges and external runtime clips. Calculate clip time with the effective frame rate and verify events at matched seconds. Report unexpected differences even if the importer succeeds.
 
 For skinned meshes, count zero-weight vertices, weights outside the project's normalization tolerance, orphaned groups and vertices exceeding the target influence limit. Count only groups bound to deforming bones. Separate rigid attachments and intentional masks. Inspect suspect vertices before changing weights. Repeat after export since importers can prune or normalize them. Even perfect sums require visual tests at maximum flexion, twist and reach.

@@ -1,5 +1,7 @@
 # Optional studies by question
 
+For mesh separation, functional layers, attachment changes and role-specific exceptions, see [production cases and Blender tutorials](parts-sources.md).
+
 Use actual footage of the requested action for timing and contact. These links are starting points for observation. The workflow works offline.
 
 - **Where does weight go?** Compare front and side with lines enabled in [BioMotionLab Walker](https://www.biomotionlab.ca/Demos/bmlwalker/). Use [Human in Motion](https://human-in-motion.ai/) as a simulated bones-and-skin comparison. Pause at load, deepest bend and release.

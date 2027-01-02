@@ -2,6 +2,8 @@
 
 ## Test motion in gray
 
+Use [isolated control tests](parts-checks.md#gray-checks) before combined acting. Test the eye centers, lid corners, upper-lip support and dental arches directly. A correct expression produced by shape keys can conceal an unused or misplaced pivot.
+
 Follow the [contact plan](review.md#plan-contact-before-modeling) before setting pivots or weights. Use the actual anatomy. Apply the examples below only to features in the design.
 
 1. **Plan before detailing.** Map each physical feature to its intended movement, neighbors and attachment. Record which parts move rigidly, bend continuously, slide, rotate independently or stay fixed. Identify the pivot, axis, range, clearance and support each requires. Preserve asymmetry, uneven spacing, wear and handmade shapes from the drawing. Compare local thickness in front sections and obliques. Label hidden thickness as inferred. Ask when the design leaves a consequential movement ambiguous.
@@ -28,6 +30,15 @@ Follow the [contact plan](review.md#plan-contact-before-modeling) before setting
 On a working copy settle object scale and axes before binding. Record rest transforms, bone roll, forward direction and handedness. Separate travel root, pelvis, spine, rib cage, clavicles, neck and head. Provide independent eye aim, lids, jaw, wrists, foot roll and attachment sockets. Match the project's skeleton names through a map. Keep control bones distinct from deform bones.
 
 Start with rigid assignments for hardware and blended weights for skin. Inspect unweighted vertices, unintended influences from nearby limbs, normalized sums and the target's influence limit. Rotate one joint at a time, then combine extreme poses. Smooth across successive loops, pin stable borders, spread twist along the limb and restore lost volume with a helper or pose corrective. Check the reverse bend and intermediate angles. A half-angle helper can distribute a sharp fold. Ensure it runs once after export.
+
+**Choose helpers by the visible failure.** Check pivots, edge loops, existing drivers and weights first. On a rig copy, drive extra deform bones from the solved pose. Keep them out of the control chain so reach and contacts stay fixed. Use only as many as the mesh needs.
+
+- **Forearm.** Isolate rotation around the forearm’s long axis from wrist flexion. Increase the share of twist from elbow to wrist. Test palm up and down with a straight and a bent elbow. Check for pinching under the cuff and doubled hand roll.
+- **Elbow or knee.** Try three influences across the fold using the upper segment, a helper at the pivot following half the relative bend in a common rest frame, and the lower segment. Weight the middle loops to hold the outer point while the inside compresses. Check shallow and deep bends.
+- **Shoulder.** Establish clavicle and shoulder blade motion first. If the cap still caves in, test a local helper or pose corrective for the affected lift direction. Sweep forward, sideways and across the chest with arm rotation. Check the armpit and sleeve.
+- **Fingers.** Where a knuckle rounds off, try one local bend helper at that joint. Support the outer corner and leave room for the inner fold. Check open hand, partial curl, fist, prop grip and release. Preserve pad contact and keep rigid plates on their hinges.
+
+Compare against a well-weighted baseline at identical poses. Document weight changes, inspect intermediate frames and verify the exported result with only one source driving each helper.
 
 For each frame evaluate the dependency graph after constraints. Transform bone heads and tails into a common space. For each rigid segment log rest distance, maximum absolute fractional change and its frame. Measure intended coincident parent tail to child head independently. Exclude designed offsets and document stretch. Flag missing chains and zero lengths. Draw front and side paths over skin for eye, socket, elbow, wrist, pelvis, knee and sole. Use the project's skeleton checker when available. A bone endpoint may lie inside the glove. Inspect the surface too.
 

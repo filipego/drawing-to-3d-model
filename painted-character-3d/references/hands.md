@@ -6,6 +6,8 @@ Apply the [fingernail workflow](nails.md) before fingertip detailing and repeat 
 
 ## Before implementation
 
+For [gloves or removable hand equipment](parts.md#clothing-and-equipment), verify the actual hand underneath, the worn state and any requested partial pull, removal and return on each side.
+
 Study real standing people from the front and side in relaxed poses and consult Blender hand-rigging references before modeling or changing the rig. Record the sources, viewing angles and observations. Use footage of the actual action for timing. Compare palm orientation, thumb direction, wrist line and finger curvature separately. If research is unavailable, record the missing evidence and keep the check open.
 
 - Compare a real standing photo or clip with the [standing posture illustration](https://www.dst.defence.gov.au/sites/default/files/publications/documents/DST-Group-TR-3564_0.pdf#page=141). Use the illustration for orientation. Scan poses often straighten the digits deliberately.
